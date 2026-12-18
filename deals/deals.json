@@ -1,10 +1,63 @@
 {
   "channel": "@Ggul_zip",
   "site": "오늘의 꿀템 모음",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
   "days": [
+    {
+      "date": "2026-12-18",
+      "label": "12월 18일 (금)",
+      "title": "오늘의 쿠팡 골드박스",
+      "shortsUrl": "https://youtube.com/shorts/zGMuHfvN48U",
+      "items": [
+        {
+          "rank": 1,
+          "tag": "겨울 패션",
+          "name": "페이퍼플레인 여성용 겨울 방한 털 숏 부츠 PP1546",
+          "shortName": "방한 털 숏 부츠",
+          "listPrice": 59900,
+          "price": 17010,
+          "regularPrice": 17280,
+          "discount": 71,
+          "point": "겨울 출퇴근·등하교",
+          "note": "리뷰 1,407 · 평점 4.5 · 기모 안감",
+          "image": "img/2026-12-18-1.jpg",
+          "url": "https://www.coupang.com/vp/products/6943001110?itemId=16842376963&vendorItemId=93468732278",
+          "shortUrl": ""
+        },
+        {
+          "rank": 2,
+          "tag": "여행·아웃도어",
+          "name": "오슬로 아웃백 트래블 텀블러 900ml, 아이보리",
+          "shortName": "아웃백 텀블러 900ml",
+          "listPrice": 71250,
+          "price": 23200,
+          "regularPrice": 29000,
+          "discount": 67,
+          "point": "보온보냉 대용량",
+          "note": "리뷰 9,999+ · 평점 5.0 · 900ml",
+          "image": "img/2026-12-18-2.jpg",
+          "url": "https://www.coupang.com/vp/products/6796099330?itemId=16025015756&vendorItemId=83229303948",
+          "shortUrl": ""
+        },
+        {
+          "rank": 3,
+          "tag": "주방가전",
+          "name": "필립스 토스터기 데일리 컬렉션 HD2582/90",
+          "shortName": "필립스 토스터기",
+          "listPrice": 57100,
+          "price": 23900,
+          "regularPrice": 27900,
+          "discount": 58,
+          "point": "아침 토스트 2장 동시에",
+          "note": "리뷰 4,701 · 평점 5.0 · 역대 최저가",
+          "image": "img/2026-12-18-3.jpg",
+          "url": "https://www.coupang.com/vp/products/6586088385?itemId=14841160985&vendorItemId=82080425221",
+          "shortUrl": ""
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "label": "12월 17일 (목)",
