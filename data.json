@@ -5,11 +5,27 @@
     "url": "https://ggulzip.github.io/",
     "description": "성수·서울 팝업스토어 예약 정보, 오늘 마감인 무료 경품·설문·퀴즈, 의왕시 청년 구직활동지원금 등 청년·지자체 지원금을 한 페이지에서 확인하세요. 매일 자동 갱신됩니다."
   },
-  "updatedAt": "2026-12-17T10:20:16+09:00",
-  "updatedDate": "2026-12-17",
-  "updatedLabel": "2026.12.17 10:20",
-  "dataNote": "2026-12-17 기준 공식 공고와 검증된 목록을 바탕으로 정리한 참고용 정보입니다. 신청 전 공식 사이트에서 최신 내용을 확인하세요.",
+  "updatedAt": "2026-12-18T10:19:04+09:00",
+  "updatedDate": "2026-12-18",
+  "updatedLabel": "2026.12.18 10:19",
+  "dataNote": "2026-12-18 기준 공식 공고와 검증된 목록을 바탕으로 정리한 참고용 정보입니다. 신청 전 공식 사이트에서 최신 내용을 확인하세요.",
   "popups": [
+    {
+      "id": "chiikawa-shop-yongsan",
+      "status": "open",
+      "area": "용산·잠실",
+      "title": "치이카와샵 용산점 크리스마스 예약입장",
+      "period": "2026.12.18(금) ~ 12.25(금)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-25",
+      "hours": "10:30 ~ 22:00 (30분 단위 22회차)",
+      "place": "용산 아이파크몰 리빙파크 3층 도파민 스테이션",
+      "fee": "무료 (입장 예약 0원 · 상품은 매장 결제)",
+      "platform": "네이버 예약 (12/14 15:00 오픈)",
+      "tip": "오늘(12/18)부터 재입고 · 이 기간은 예약 확정 고객만 입장하고 현장 웨이팅은 운영하지 않아요. 1인 1매·본인만 입장, 실물/모바일 신분증 필수. 12/18 재입고: 한복 마스코트 3종 28,000원, 크리스마스 정령 마스코트 25,500원.",
+      "bookUrl": "https://booking.naver.com/booking/12/bizes/1595334",
+      "bookLabel": "네이버 예약"
+    },
     {
       "id": "velvetbunny-seongsu",
       "status": "open",
@@ -22,7 +38,7 @@
       "place": "성수동 연무장길 81 (무신사 뷰티 스페이스 1)",
       "fee": "무료",
       "platform": "네이버 사전예약",
-      "tip": "12/16 오픈 · 네이버 예약 방문 시 퍼퓸 샤워시트 2장 + 핸드세럼 본품 혜택 · 대왕 산타 베티 포토존.",
+      "tip": "네이버 예약 방문 시 퍼퓸 샤워시트 2장 + 핸드세럼 본품 혜택 · 대왕 산타 베티 포토존. 크리스마스 주말(12/19~20)은 예약이 빨리 찹니다.",
       "bookUrl": "https://m.booking.naver.com/search?query=%EB%B2%A8%EB%B2%B3%EB%B0%94%EB%8B%88%20%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EB%B7%B0%ED%8B%B0",
       "bookLabel": "네이버 예약 검색"
     },
@@ -34,11 +50,11 @@
       "period": "2026.12.17(목) ~ 12.20(일)",
       "startDate": "2026-12-17",
       "endDate": "2026-12-20",
-      "hours": "17~18일 13:00~20:00 / 19~20일 11:00~20:00",
-      "place": "성수동 연무장5길 20 (복합문화공간 쎈느)",
+      "hours": "11:00 ~ 20:00",
+      "place": "성수동 연무장5길 20 (복합문화공간 쎈느 · 성수역 4번 출구 4분)",
       "fee": "무료",
       "platform": "네이버 지도 예약",
-      "tip": "오늘(12/17) 오픈! 1인 1회 예약 · 미예약 시 현장 선착순 등록. 무료 요금제 방문객 조건부 ChatGPT Plus 1개월 무료 이용권·유료 구독자 한정 기념품.",
+      "tip": "오늘(12/18)부터 '닷생 토크' 하루 2회(크리에이터 조니아·잇섭 등 6명) · 12/20 마감이라 이번 주말이 마지막. 1인 1회 예약, 미예약자는 현장 선착순 등록.",
       "bookUrl": "https://map.naver.com/p/search/ChatGPT%20%EB%8B%B7%EC%83%9D%EB%B3%B8%EB%B6%80",
       "bookLabel": "네이버 지도 예약"
     },
@@ -50,11 +66,11 @@
       "period": "2026.12.18(금) ~ 12.20(일)",
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
-      "hours": "11:00 ~ 20:00 (입장마감 19:30)",
+      "hours": "11:00 ~ 20:00",
       "place": "성수동 서울숲2길 42 (피앤알 성수 1층)",
       "fee": "무료",
       "platform": "인스타 프로필 사전예약(선착순)",
-      "tip": "12/14~12/20 사전예약 진행 중 · 이용 1시간 전까지 예약 가능, 현장 대기 입장도 병행.",
+      "tip": "오늘(12/18) 11:00 오픈! 신제품 '비타 글로우' 바디라인 최초 공개 · 사전예약 12/20 20:00까지, 놓치면 현장 대기로 입장.",
       "bookUrl": "https://www.instagram.com/whitetowel.official/",
       "bookLabel": "인스타 예약 링크"
     },
@@ -118,7 +134,7 @@
       "place": "성수동 서울숲2길 32-14 (더서울라이티움 B2)",
       "fee": "유료 (일반 35,000원)",
       "platform": "NOL 티켓 · 카카오·티켓링크",
-      "tip": "오늘(12/17) 개막! 영화 개봉 25주년 공식 라이선스 특별전 · 관람 약 60분, 휴관일 없음.",
+      "tip": "(12/17) 개막! 영화 개봉 25주년 공식 라이선스 특별전 · 관람 약 60분, 휴관일 없음.",
       "bookUrl": "https://nol.yanolja.com/ticket/products/26015306",
       "bookLabel": "NOL 티켓 예매"
     },
@@ -149,8 +165,8 @@
       "hours": "10:30 ~ 20:00 (금~일 20:30)",
       "place": "여의도 더현대 서울 B1 아이코닉존",
       "fee": "무료",
-      "platform": "네이버 예약 (2차)",
-      "tip": "12/23 이후 일부 회차 잔여 가능 · 매일 09:00 B2 연결통로 현장 접수.",
+      "platform": "네이버 예약 (2차 · 12/21~31)",
+      "tip": "2차 사전예약(12/21~12/31 입장분)이 열려 있어요 · 매일 09:00 B2 지하철 연결통로에서 현장 접수(1인 1회). 호출 후 10분 내 미입장 시 자동 취소.",
       "bookUrl": "https://m.booking.naver.com/search?query=%EA%B0%80%EB%82%98%EB%94%94%20%EC%9A%B0%EC%B2%B4%EA%B5%AD",
       "bookLabel": "네이버 예약 검색"
     },
@@ -181,8 +197,8 @@
       "hours": "10:30 ~ 19:00 (2부제)",
       "place": "용산 아이파크몰 6층 더코너",
       "fee": "무료",
-      "platform": "네이버 예약 (2차 ~12/18)",
-      "tip": "12/19(토) 매진 외 날짜 예약 가능 · 2차 예약자 카운터 엽서 증정.",
+      "platform": "네이버 예약 (2차 · 12/18까지)",
+      "tip": "오늘(12/18) 개막! 2차 사전예약은 오늘까지 · 12/19(토)는 매진, 나머지 날짜는 예약 가능 · 2차 예약자에게 마음우체국 카운터 엽서 증정(ID당 1장). 예약 없이도 현장 예약으로 입장.",
       "bookUrl": "https://m.booking.naver.com/search?query=%EA%B3%B0%EB%8F%8C%EC%B0%9C%20%ED%86%A0%EB%81%BC%EC%B0%8C",
       "bookLabel": "네이버 예약 검색"
     },
@@ -214,7 +230,7 @@
       "place": "잠실 롯데월드몰 B1 팝업스토어",
       "fee": "무료",
       "platform": "네이버 예약 / PLVE 현장 대기",
-      "tip": "오늘(12/17) 오픈! 첫날(12/17)은 현장 대기 미운영 · 본인 명의 예약 + 신분증 확인. 토요일 전 회차·매일 11:00 첫 회차는 STAY 6기 전용.",
+      "tip": "(12/17) 오픈! 첫날(12/17)은 현장 대기 미운영 · 본인 명의 예약 + 신분증 확인. 토요일 전 회차·매일 11:00 첫 회차는 STAY 6기 전용.",
       "bookUrl": "https://booking.naver.com/booking/12/bizes/581926/items/8282739",
       "bookLabel": "네이버 예약"
     },
@@ -230,7 +246,7 @@
       "place": "용산 이태원로49길 37 (한남동)",
       "fee": "무료 (예약금 3,000원)",
       "platform": "FANS 사전예약",
-      "tip": "오늘(12/17) 오픈! 토요일 전 회차·매일 첫 회차(11:00)는 STAY 6기 전용. 예약 없이도 야외 SKZOO Lucky Corner 24시간 운영.",
+      "tip": "(12/17) 오픈! 토요일 전 회차·매일 첫 회차(11:00)는 STAY 6기 전용. 예약 없이도 야외 SKZOO Lucky Corner 24시간 운영.",
       "bookUrl": "https://app.fans/shop/i/product/a4zq30lg56",
       "bookLabel": "FANS 예약"
     },
@@ -251,83 +267,35 @@
       "bookLabel": "네이버 예약 검색"
     },
     {
-      "id": "thehyundai-village-4th",
-      "status": "soon",
+      "id": "hyundai-houndpot",
+      "status": "open",
       "area": "더현대",
-      "title": "더현대 서울 크리스마스 빌리지 (4차 예약)",
-      "period": "관람: 12.24(목) ~ 12.31(목)",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-31",
-      "hours": "10:30 ~ 19:30 (1시간 단위)",
-      "place": "여의도 더현대 서울 5층 사운즈포레스트",
-      "fee": "무료",
-      "platform": "더현대Hi 앱 (오늘 12/17 11:00 오픈)",
-      "tip": "오늘(12/17) 10:00 링크 공개 → 11:00 선착순 오픈! 계정당 최대 4명 · 15분 이상 지각 시 입장 제한. 못 잡으면 매일 11:30 현장 웨이팅(300m 이내).",
-      "bookUrl": "https://www.instagram.com/thehyundai_seoul/",
-      "bookLabel": "더현대 인스타 공지"
-    },
-    {
-      "id": "luffume-hotel",
-      "status": "soon",
-      "area": "성수",
-      "title": "러퓸(LUFFUME) THE GIFT HOTEL",
-      "period": "2026.12.18(금) ~ 2027.01.10(일)",
-      "startDate": "2026-12-18",
-      "endDate": "2027-01-10",
-      "hours": "14:00 ~ 20:00",
-      "place": "성수동 연무장길 35 (STAGE35 성수)",
-      "fee": "무료",
-      "platform": "12/18(금) 오픈 · 초대장 이벤트",
-      "tip": "내일(12/18) 오픈! 온라인 초대장 지참 시 클리어런스 제품 1종 랜덤 증정 · 최대 77% 할인.",
-      "bookUrl": "https://popply.co.kr/popup/7001",
-      "bookLabel": "상세 안내 보기"
-    },
-    {
-      "id": "lotterby-village",
-      "status": "soon",
-      "area": "성수",
-      "title": "로터비의 행운 빌리지 (복권기금)",
-      "period": "2026.12.18(금) ~ 12.19(토) (이틀만)",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-19",
-      "hours": "11:00 ~ 18:00",
-      "place": "성수동 왕십리로 63 (언더스탠드에비뉴)",
-      "fee": "무료",
-      "platform": "12/18(금) 오픈 · 예약 없음",
-      "tip": "내일(12/18) 오픈! 방문객 전원 붕어빵 증정 + 스탬프 미션 선물!",
-      "bookUrl": "https://map.naver.com/p/search/%EC%96%B8%EB%8D%94%EC%8A%A4%ED%83%A0%EB%93%9C%EC%97%90%EB%B9%84%EB%89%B4",
-      "bookLabel": "위치 지도 보기"
-    },
-    {
-      "id": "makiki-wine",
-      "status": "soon",
-      "area": "성수",
-      "title": "세븐일레븐 × 하정우 마키키 와인 팝업",
-      "period": "2026.12.18(금) ~ 12.27(일)",
-      "startDate": "2026-12-18",
+      "title": "하운드팟 : 반려동물 즉석 초상화",
+      "period": "2026.11.12 ~ 12.27(일)",
+      "startDate": "2026-11-12",
       "endDate": "2026-12-27",
-      "hours": "11:00 ~ 21:00",
-      "place": "성수동 연무장길 31-1",
-      "fee": "무료",
-      "platform": "12/18(금) 오픈 · 예약 없음",
-      "tip": "내일(12/18) 오픈! 예약 없이 자유롭게 들를 수 있는 가든 파티 콘셉트 팝업.",
-      "bookUrl": "https://map.naver.com/p/search/%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8%2031-1",
-      "bookLabel": "위치 지도 보기"
+      "hours": "11:00 ~ 15:00 / 17:00 ~ 21:00 (20분 단위)",
+      "place": "여의도 더현대 서울 5층 사운즈포레스트",
+      "fee": "유료 (작가별 상이 · 예: A3 초상화 45만원)",
+      "platform": "더현대Hi 사전예약",
+      "tip": "뉴욕·런던 작가 3인(잭 크로포드·안드레아 카사레스·제프 영)이 반려동물 사진으로 현장 제작 · 12/18~20 운영일이라 이번 주말 예약 가능.",
+      "bookUrl": "https://www.houndpot.com/",
+      "bookLabel": "하운드팟 예약"
     },
     {
-      "id": "brulee-milk-xmas",
+      "id": "year-end-homeparty",
       "status": "soon",
       "area": "성수",
-      "title": "브륄레 밀크 사르르 크리스마스 (오하요유업)",
-      "period": "2026.12.18(금) ~ 12.20(일)",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-20",
-      "hours": "12:00 ~ 20:00",
-      "place": "성수동 아차산로 120 (틸테이블)",
-      "fee": "무료 (제품 구매 별도)",
-      "platform": "12/18(금) 오픈 · 예약 없음",
-      "tip": "3.6m 크리스마스 트리·포토존 · 스탬프 랠리 완료 시 캡슐 뽑기, 엽서 우편 발송.",
-      "bookUrl": "https://map.naver.com/p/search/%ED%8B%B8%ED%85%8C%EC%9D%B4%EB%B8%94%20%EC%84%B1%EC%88%98",
+      "title": "초대합니다, 연말 홈파티에 (A2OB 전시형 팝업)",
+      "period": "2026.12.23(수) ~ 12.28(월)",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-28",
+      "hours": "10:00 ~ 18:00",
+      "place": "서울숲 언더스탠드에비뉴 A5",
+      "fee": "무료",
+      "platform": "12/23(수) 오픈 · 예약 정보 미확인",
+      "tip": "대학생 4명이 기획한 연말 전시형 팝업 · 권한솔 작가 아트굿즈와 물전사지 DIY 식기 체험, 유럽 가정집 연말 홈파티 콘셉트 포토존.",
+      "bookUrl": "https://map.naver.com/p/search/%EC%96%B8%EB%8D%94%EC%8A%A4%ED%83%A0%EB%93%9C%EC%97%90%EB%B9%84%EB%89%B4%20A5",
       "bookLabel": "위치 지도 보기"
     },
     {
@@ -395,6 +363,22 @@
       "bookLabel": "위치 지도 보기"
     },
     {
+      "id": "soju-hanjan",
+      "status": "soon",
+      "area": "성수",
+      "title": "소주한잔 팝업 (임창정 소주 브랜드)",
+      "period": "2026.12.25(금) ~ 12.31(목)",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-31",
+      "hours": "추후 공지",
+      "place": "성수동 (상세 위치 추후 공지)",
+      "fee": "무료",
+      "platform": "12/25(금) 오픈 · 예약 없이 방문",
+      "tip": "서울 첫 팝업에서 5일 만에 억대 매출을 낸 브랜드의 연말 성수 팝업 · 굿즈·의류·소주 판매.",
+      "bookUrl": "https://map.naver.com/p/search/%EC%86%8C%EC%A3%BC%ED%95%9C%EC%9E%94%20%ED%8C%9D%EC%97%85%20%EC%84%B1%EC%88%98",
+      "bookLabel": "위치 지도 보기"
+    },
+    {
       "id": "marithe-holiday",
       "status": "walk",
       "area": "성수",
@@ -406,7 +390,7 @@
       "place": "성수동 연무장길 20 (마리떼 성수 플래그십)",
       "fee": "무료",
       "platform": "예약 없이 바로 방문",
-      "tip": "오늘(12/17) 오픈! 전 상품 추가 10% 할인 · 5만원 이상 구매 시 가챠 · 방문객 전원 핫팩 증정.",
+      "tip": "(12/17) 오픈! 전 상품 추가 10% 할인 · 5만원 이상 구매 시 가챠 · 방문객 전원 핫팩 증정.",
       "bookUrl": "https://map.naver.com/p/search/%EB%A7%88%EB%A6%AC%EB%96%BC%20%EC%84%B1%EC%88%98",
       "bookLabel": "네이버 지도"
     },
@@ -422,7 +406,7 @@
       "place": "성수동 연무장길 73 (플레이엑스 스튜디오)",
       "fee": "무료",
       "platform": "예약 없음 · 자유 입장",
-      "tip": "오늘(12/17) 오픈! 향수 브랜드 디아스의 첫 뮤즈 리센느 팝업 · 신작 향수 4종 최초 공개. 혼잡 시 현장 동선 조정.",
+      "tip": "(12/17) 오픈! 향수 브랜드 디아스의 첫 뮤즈 리센느 팝업 · 신작 향수 4종 최초 공개. 혼잡 시 현장 동선 조정.",
       "bookUrl": "https://popply.co.kr/popup/7002",
       "bookLabel": "상세 안내 보기"
     },
@@ -438,7 +422,7 @@
       "place": "성수동 상원6가길 6 (오브마이온 1층)",
       "fee": "무료",
       "platform": "예약 없이 바로 방문",
-      "tip": "오늘(12/17) 오픈! 신상품 5% · 기존 재고 최대 80% 할인 + 현장 이벤트·사은품.",
+      "tip": "오늘(12/18)이 마지막 날! 11:00~19:00 · 신상품 5% · 기존 재고 최대 80% 할인 + 현장 이벤트·사은품.",
       "bookUrl": "https://map.naver.com/p/search/%EC%98%A4%EB%B8%8C%EB%A7%88%EC%9D%B4%EC%98%A8%20%EC%84%B1%EC%88%98",
       "bookLabel": "네이버 지도"
     },
@@ -550,7 +534,7 @@
       "place": "여의도 더현대 서울 B2 하이츠 익스체인지",
       "fee": "무료",
       "platform": "예약 없이 바로 방문",
-      "tip": "오늘(12/17) 오픈! 26WT 신상품 ~15% · 베스트 ~20% · 아카이브 ~40% 할인, 구매 금액별 사은품.",
+      "tip": "(12/17) 오픈! 26WT 신상품 ~15% · 베스트 ~20% · 아카이브 ~40% 할인, 구매 금액별 사은품.",
       "bookUrl": "https://map.naver.com/p/search/%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8%20%ED%95%98%EC%9D%B4%EC%B8%A0%20%EC%9D%B5%EC%8A%A4%EC%B2%B4%EC%9D%B8%EC%A7%80",
       "bookLabel": "네이버 지도"
     },
@@ -585,86 +569,185 @@
       "tip": "공식 굿즈 400여 종 · 연말 12/31까지 운영.",
       "bookUrl": "https://map.naver.com/p/search/%EC%9E%A0%EC%8B%A4%20%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C",
       "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "top-toy-jamsil",
+      "status": "walk",
+      "area": "용산·잠실",
+      "title": "TOP TOY 국내 첫 팝업 (탑토이)",
+      "period": "2026.12.18(금) ~ 2027.01.03(일)",
+      "startDate": "2026-12-18",
+      "endDate": "2027-01-03",
+      "hours": "10:30 ~ 22:00",
+      "place": "잠실 롯데월드몰 1층 아트리움",
+      "fee": "무료",
+      "platform": "예약 없음 · 현장 웨이팅",
+      "tip": "오늘(12/18) 오픈! 피규어·캐릭터 굿즈 국내 첫 팝업 · 매장 혼잡 시 현장 웨이팅(오픈 전 등록은 롯데월드몰 12번 게이트 앞) · 구매 시 스크래치 카드.",
+      "bookUrl": "https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%EB%AA%B0%20%EC%95%84%ED%8A%B8%EB%A6%AC%EC%9B%80",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "dalgu-pinkman-xmas",
+      "status": "walk",
+      "area": "성수",
+      "title": "달구 X 핑맨 팝업 : 크리스마스 마켓",
+      "period": "2026.12.18(금) ~ 12.20(일) (3일만)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "hours": "금·토 12:00~19:00 / 일 12:00~18:00",
+      "place": "성수동 상원4길 6-1 3층 (뚝섬역 4번 출구 3분)",
+      "fee": "무료",
+      "platform": "예약 없음 · 웨이팅 11:00부터",
+      "tip": "오늘(12/18) 오픈! 치이카와·다마고치·리락쿠마·산리오 캐릭터 소품을 모은 3일 한정 마켓 · 요일별 라인업·수량이 달라요.",
+      "bookUrl": "https://map.naver.com/p/search/%EC%83%81%EC%9B%904%EA%B8%B8%206-1",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "luffume-hotel",
+      "status": "walk",
+      "area": "성수",
+      "title": "러퓸(LUFFUME) THE GIFT HOTEL",
+      "period": "2026.12.18(금) ~ 2027.01.10(일)",
+      "startDate": "2026-12-18",
+      "endDate": "2027-01-10",
+      "hours": "14:00 ~ 20:00",
+      "place": "성수동 연무장길 35 (STAGE35 성수 1~3층)",
+      "fee": "무료",
+      "platform": "예약 없음 · 온라인 초대장 이벤트",
+      "tip": "오늘(12/18) 오픈! 온라인 초대장 지참 시 클리어런스 제품 1종 랜덤 증정 · 최대 77% 할인 + 추가 20%.",
+      "bookUrl": "https://popply.co.kr/popup/7001",
+      "bookLabel": "상세 안내 보기"
+    },
+    {
+      "id": "makiki-wine",
+      "status": "walk",
+      "area": "성수",
+      "title": "하정우 마키키(MAKIKI) 아트와인 팝업",
+      "period": "2026.12.18(금) ~ 12.27(일)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-27",
+      "hours": "11:00 ~ 21:00",
+      "place": "성수동 연무장길 31-1",
+      "fee": "무료 (시음·구매 별도)",
+      "platform": "예약 없음 · 자유 입장",
+      "tip": "오늘(12/18) 오픈! 웰컴 시음존·인물화 전시·메시지 월 · 작품 포스터·카드지갑·에코백 등 한정 굿즈 8종 매일 한정 수량(주말 오후 조기 품절 가능).",
+      "bookUrl": "https://map.naver.com/p/search/%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8%2031-1",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "lotterby-village",
+      "status": "walk",
+      "area": "성수",
+      "title": "로터비의 행운 빌리지 (복권기금)",
+      "period": "2026.12.18(금) ~ 12.19(토) (이틀만)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-19",
+      "hours": "11:00 ~ 18:00",
+      "place": "성수동 왕십리로 63 (언더스탠드에비뉴 아트스탠드)",
+      "fee": "무료",
+      "platform": "예약 없음 · 현장 방문",
+      "tip": "오늘(12/18) 오픈! 방문객 전원 붕어빵 증정 + 스탬프 미션 선물 · 서울숲역 3번 출구 1분, 주차 불가.",
+      "bookUrl": "https://map.naver.com/p/search/%EC%96%B8%EB%8D%94%EC%8A%A4%ED%83%A0%EB%93%9C%EC%97%90%EB%B9%84%EB%89%B4",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "brulee-milk-xmas",
+      "status": "walk",
+      "area": "성수",
+      "title": "브륄레 밀크 사르르 크리스마스 (오하요유업)",
+      "period": "2026.12.18(금) ~ 12.20(일)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "hours": "12:00 ~ 20:00",
+      "place": "성수동 아차산로 120 (틸테이블 1~2층)",
+      "fee": "무료 (제품 구매 별도)",
+      "platform": "예약 없음 · 자유 입장",
+      "tip": "오늘(12/18) 오픈! 대형 크리스마스 트리·포토존 · 스탬프 4개 미션 완료 시 캡슐 뽑기, 엽서는 현장 우체통으로 발송.",
+      "bookUrl": "https://map.naver.com/p/search/%ED%8B%B8%ED%85%8C%EC%9D%B4%EB%B8%94%20%EC%84%B1%EC%88%98",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "pdrn-blue-xmas",
+      "status": "walk",
+      "area": "성수",
+      "title": "피더린 팝업 : 블루 크리스마스",
+      "period": "2026.12.18(금) ~ 12.24(수)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-24",
+      "hours": "10:00 ~ 22:00",
+      "place": "성수동 성수이로 75 (도레미약국)",
+      "fee": "무료",
+      "platform": "예약 없음 · 자유 입장",
+      "tip": "오늘(12/18) 오픈! 순수와 함께 만든 PDRN 립밤 컬렉션 정식 출시 전 선공개 · 파란 붕어빵·폴라로이드 포토존, 거리 곳곳 블루 산타 찾기 이벤트.",
+      "bookUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%88%98%EC%9D%B4%EB%A1%9C%2075",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "lensme-awards",
+      "status": "walk",
+      "area": "성수",
+      "title": "렌즈미 연말 팝업 : LENSME AWARDS",
+      "period": "2026.12.18(금) ~ 12.30(수)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-30",
+      "hours": "매장 영업시간 내",
+      "place": "성수동 연무장길 16-2 (렌즈미 IN 성수)",
+      "fee": "무료",
+      "platform": "예약 없음 · 자유 입장",
+      "tip": "오늘(12/18) 오픈! 올해 가장 많이 찾은 베스트 렌즈를 한자리에 · 구매 후 SNS 인증 시 1-DAY 렌즈 최대 30P.",
+      "bookUrl": "https://map.naver.com/p/search/%EB%A0%8C%EC%A6%88%EB%AF%B8%20IN%20%EC%84%B1%EC%88%98",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "jesus-birthday-cafe",
+      "status": "walk",
+      "area": "성수",
+      "title": "2026 예수님 생일카페 (한국CCC)",
+      "period": "2026.12.18(금) ~ 12.25(금)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-25",
+      "hours": "11:00 ~ 21:00",
+      "place": "성수동 아차산로5길 24-14 (동원아이피)",
+      "fee": "무료",
+      "platform": "예약 정보 미확인 · 현장 방문",
+      "tip": "오늘(12/18) 오픈 · 입장 팔찌·특전 증정, 크리스마스 고사 풀기, 스탬프 이벤트, 포토존.",
+      "bookUrl": "https://map.naver.com/p/search/%EB%8F%99%EC%9B%90%EC%95%84%EC%9D%B4%ED%94%BC",
+      "bookLabel": "네이버 지도"
+    },
+    {
+      "id": "thehyundai-village-4th",
+      "status": "walk",
+      "area": "더현대",
+      "title": "더현대 서울 크리스마스 빌리지 '크리스마스 인 뉴욕 시티'",
+      "period": "2026.11.10 ~ 12.31(목)",
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-31",
+      "hours": "10:30 ~ 19:30",
+      "place": "여의도 더현대 서울 5층 사운즈포레스트",
+      "fee": "무료",
+      "platform": "사전예약 마감 · 현장 웨이팅만",
+      "tip": "1~4차 사전예약 모두 마감(4차는 12/17 당일 마감) · 매일 11:30부터 더현대Hi 앱으로 현장 웨이팅(매장 300m 이내, 호출 후 15분 내 입장). 오늘 12/18(금)은 내부 행사로 미운영!",
+      "bookUrl": "https://www.instagram.com/thehyundai_seoul/",
+      "bookLabel": "더현대 인스타 공지"
+    },
+    {
+      "id": "bezzle-xmas",
+      "status": "walk",
+      "area": "더현대",
+      "title": "베즐리 크리스마스 팝업스토어",
+      "period": "~ 2026.12.31(목)",
+      "startDate": null,
+      "endDate": "2026-12-31",
+      "hours": "10:30 ~ 20:00 (금~일 20:30)",
+      "place": "여의도 더현대 서울 5층 사운즈포레스트",
+      "fee": "무료",
+      "platform": "예약 없이 현장 입장",
+      "tip": "크리스마스 빌리지와 같은 층 · 빌리지 예약 없이 갈 때 같이 둘러보기 좋아요.",
+      "bookUrl": "https://map.naver.com/p/search/%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8%20%EC%82%AC%EC%9A%B4%EC%A6%88%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8",
+      "bookLabel": "네이버 지도"
     }
   ],
   "events": [
-    {
-      "id": "sosomarket",
-      "type": "survey",
-      "title": "[소소마켓] AI 작품 저작권 설문",
-      "prize": "네이버페이 포인트 2,000원 (20명)",
-      "deadline": "2026-12-17",
-      "announce": "2026-12-18 발표",
-      "url": "https://form.naver.com/response/KOYOPT1cmwB",
-      "access": "open",
-      "note": "폼 안내에 'AI 답변 금지' 문구가 있어 직접 작성이 필요해요."
-    },
-    {
-      "id": "nps-onair",
-      "type": "quiz",
-      "title": "국민연금 '온에어' 새 단장 초성 퀴즈",
-      "prize": "다이소 모바일 금액권 5,000원 (60명)",
-      "deadline": "2026-12-17",
-      "announce": "12월 중 발송 예정",
-      "url": "https://form.naver.com/response/Gnh9pnSDruM",
-      "access": "open",
-      "note": ""
-    },
-    {
-      "id": "mfds-gmo-ox-2612",
-      "type": "quiz",
-      "title": "식약지킴이 GMO 완전표시제 OX퀴즈",
-      "prize": "편의점 5,000원 (60명)",
-      "deadline": "2026-12-17",
-      "announce": "추후 안내",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfqhGpzJ4-7TtEMEN5UFD3PDBD8iHcHmfr3t9rkuNxVTe9P4A/viewform",
-      "access": "open",
-      "note": ""
-    },
-    {
-      "id": "kmrb-pledge",
-      "type": "survey",
-      "title": "영상물등급위원회 「우리 가족 미디어 서약」 설문",
-      "prize": "네이버페이 포인트 1만 원권 (206명)",
-      "deadline": "2026-12-17",
-      "announce": "2026-12-21 발표",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
-      "access": "open",
-      "note": ""
-    },
-    {
-      "id": "ykg-kimchi-2612",
-      "type": "survey",
-      "title": "와이케이지 김치톡톡 고객 선호도 설문",
-      "prize": "배달의민족 5,000원 (108명)",
-      "deadline": "2026-12-17",
-      "announce": "추후 안내",
-      "url": "https://form.naver.com/response/4cZ5ybWvvti",
-      "access": "open",
-      "note": ""
-    },
-    {
-      "id": "tt-vote-2612",
-      "type": "vote",
-      "title": "조세심판원 2026 우수심판례 대국민 투표",
-      "prize": "네이버페이 1만원(100명)·교보 5만원(10명)",
-      "deadline": "2026-12-17",
-      "announce": "추후 안내",
-      "url": "https://form.naver.com/response/Ab8mFY6c0tH",
-      "access": "open",
-      "note": ""
-    },
-    {
-      "id": "kicef-energy",
-      "type": "quiz",
-      "title": "한국에너지정보문화재단 에너지 퀴즈+만족도",
-      "prize": "맥북·에어팟 프로·올리브영 3만 원·커피 300명",
-      "deadline": "2026-12-17",
-      "announce": "미정",
-      "url": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EC%97%90%EB%84%88%EC%A7%80%EC%A0%95%EB%B3%B4%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4%ED%8C%9F-%ED%94%84%EB%A1%9C%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%EC%83%81%ED%92%88%EA%B6%8C%EC%BB%A4%ED%94%BC-202612/",
-      "access": "login",
-      "note": "Google 로그인 후 참여할 수 있어요. 12/17 마감."
-    },
     {
       "id": "kict-quiz",
       "type": "quiz",
@@ -739,8 +822,8 @@
       "deadline": "2026-12-18",
       "announce": "2026-12-24 발표",
       "url": "https://naver.me/xM5pVOYL",
-      "access": "login",
-      "note": "KIEP SNS 팔로우·구독 후 네이버 폼으로 제출해요."
+      "access": "open",
+      "note": ""
     },
     {
       "id": "arte-library",
@@ -752,6 +835,17 @@
       "url": "https://form.naver.com/response/GBYgnFB5Gql",
       "access": "open",
       "note": ""
+    },
+    {
+      "id": "gyeonggi-error",
+      "type": "event",
+      "title": "경기도 홈페이지 오류 찾기 이벤트",
+      "prize": "네이버페이 5,000원 (선착순 777명)",
+      "deadline": "2026-12-18",
+      "announce": "추후 안내",
+      "url": "https://www.gg.go.kr/contents/contents.do?ciIdx=987470&menuId=1534370",
+      "access": "open",
+      "note": "오늘(12/18) 18:00 선착순 마감 · 누리집에서 오류 1건을 찾아 구글폼으로 제출하는 이벤트예요."
     },
     {
       "id": "ggc-survey",
@@ -794,8 +888,8 @@
       "deadline": "2026-12-18",
       "announce": "미정",
       "url": "https://form.naver.com/response/LAkb7Ymy3v9",
-      "access": "login",
-      "note": "폼 안내에 'AI 자동응모 금지'가 명시되어 있어요."
+      "access": "open",
+      "note": "폼 안내에 'AI 자동응모 금지'가 명시되어 있어 직접 작성해야 해요."
     },
     {
       "id": "hana-etf-1-2612",
@@ -831,6 +925,17 @@
       "note": ""
     },
     {
+      "id": "gj-env-survey-2612",
+      "type": "survey",
+      "title": "광주환경공단 웹진 '함께 green 광주' 만족도 조사",
+      "prize": "모바일 커피쿠폰 (40명)",
+      "deadline": "2026-12-19",
+      "announce": "추후 안내",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+      "access": "open",
+      "note": ""
+    },
+    {
       "id": "korad-survey",
       "type": "survey",
       "title": "한국원자력환경공단 2차 누리집 만족도 조사",
@@ -851,6 +956,17 @@
       "url": "https://forms.gle/EpBw5iM7NJTMq1AS9",
       "access": "open",
       "note": ""
+    },
+    {
+      "id": "ai-bulse-quiz",
+      "type": "quiz",
+      "title": "AI 불씨 12월 4주차 AI 눈뜸 퀴즈 (세종사이버대)",
+      "prize": "기프티콘 (정답자 추첨)",
+      "deadline": "2026-12-20",
+      "announce": "12월 넷째 주",
+      "url": "https://www.sjcu.ac.kr/aispark/quiz/quiz.asp",
+      "access": "open",
+      "note": "제출할 때 휴대폰 인증번호가 필요해요."
     },
     {
       "id": "seojumon-survey",
@@ -876,7 +992,7 @@
     },
     {
       "id": "public-design",
-      "type": "survey",
+      "type": "event",
       "title": "「공공디자인 파일럿」 국민수요 발굴 캠페인",
       "prize": "편의점 5천원(150명) · 올리브영 5만 원(10명)",
       "deadline": "2026-12-20",
@@ -963,6 +1079,17 @@
       "note": ""
     },
     {
+      "id": "seocho-stat-quiz-2612",
+      "type": "quiz",
+      "title": "서초구 2026년 12월호 통계 퀴즈",
+      "prize": "커피 기프티콘 (추첨)",
+      "deadline": "2026-12-20",
+      "announce": "2026-12-21 발표",
+      "url": "https://form.naver.com/response/85YnVNpouhk",
+      "access": "open",
+      "note": ""
+    },
+    {
       "id": "mogef-survey",
       "type": "survey",
       "title": "성평등가족부 대표누리집 이용만족도 조사",
@@ -1003,8 +1130,8 @@
       "deadline": "2026-12-20",
       "announce": "2026-12-23 통지",
       "url": "https://www.koreajobworld.or.kr",
-      "access": "login",
-      "note": "폼 안내에 'AI 자동응답 제외'가 명시되어 있어요."
+      "access": "open",
+      "note": "폼 안내에 'AI 자동응답 제외'가 명시되어 있어 직접 작성해야 해요."
     },
     {
       "id": "namwon-ic",
@@ -1014,6 +1141,17 @@
       "deadline": "2026-12-21",
       "announce": "2026-12-24 16:00",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+      "access": "open",
+      "note": ""
+    },
+    {
+      "id": "hamkke-school-2612",
+      "type": "survey",
+      "title": "2026년 함께학교 이용자 만족도 조사",
+      "prize": "편의점 모바일 상품권 5,000원 (100명)",
+      "deadline": "2026-12-21",
+      "announce": "추후 안내",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw/viewform",
       "access": "open",
       "note": ""
     },
@@ -1036,7 +1174,7 @@
       "deadline": "2026-12-21",
       "announce": "미정",
       "url": "https://modu.go.kr",
-      "access": "open",
+      "access": "login",
       "note": ""
     },
     {
@@ -1062,6 +1200,17 @@
       "note": ""
     },
     {
+      "id": "gyeonggi-hot-quiz",
+      "type": "quiz",
+      "title": "경기도 뉴스레터 '나의 경기도 핫' 숨은 글자 퀴즈",
+      "prize": "네이버페이 5,000원 (총 200명)",
+      "deadline": "2026-12-21",
+      "announce": "2026-12-30 발표",
+      "url": "https://www.gg.go.kr/myggd_hot/user/event26.do",
+      "access": "open",
+      "note": "경기도 뉴스레터 구독자에게 우선 배정되는 퀴즈예요."
+    },
+    {
       "id": "ggaf-top10-2612",
       "type": "survey",
       "title": "경기도농수산진흥원 10대 사업·수요조사",
@@ -1073,13 +1222,24 @@
       "note": ""
     },
     {
+      "id": "gwangjin-culture-2612",
+      "type": "survey",
+      "title": "광진문화재단 2026년 재단 운영 만족도 조사",
+      "prize": "재단 기념품 (추첨)",
+      "deadline": "2026-12-21",
+      "announce": "추후 안내",
+      "url": "https://form.naver.com/response/89KyPoBzCby",
+      "access": "open",
+      "note": ""
+    },
+    {
       "id": "thesool-at-2612",
       "type": "survey",
       "title": "더술닷컴(aT) 2026 채널 이용자 만족도 조사",
       "prize": "네이버페이 5,000원 (120명)",
       "deadline": "2026-12-21",
       "announce": "추후 안내",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform",
       "access": "open",
       "note": ""
     },
@@ -1106,6 +1266,17 @@
       "note": ""
     },
     {
+      "id": "yongin-culture-2612",
+      "type": "vote",
+      "title": "2026 용인문화재단 5대사업 투표",
+      "prize": "이디야 밀크티 (50명)",
+      "deadline": "2026-12-22",
+      "announce": "2026-12-28 발표",
+      "url": "https://forms.gle/dFvjs1QsS3U5oQm39",
+      "access": "open",
+      "note": ""
+    },
+    {
       "id": "earthquake",
       "type": "quiz",
       "title": "행정안전부 지진안전 누리집 12월 퀴즈",
@@ -1114,7 +1285,18 @@
       "announce": "2026-12-24 발표",
       "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
       "access": "login",
-      "note": "Google 로그인 후 참여할 수 있어요."
+      "note": ""
+    },
+    {
+      "id": "policy-k-vote",
+      "type": "vote",
+      "title": "내가 뽑은 정책소통K 4분기 국민심사",
+      "prize": "갤럭시 워치9·버즈4 프로·아이스 아메리카노 (최대 1,004명)",
+      "deadline": "2026-12-23",
+      "announce": "2026-12-29 발표",
+      "url": "https://www.xn--k-9x4fi1oswe54h.com/",
+      "access": "login",
+      "note": "네이버 로그인 후 장관급·차관급 각 1개를 고르면 돼요."
     },
     {
       "id": "mpb-mvp",
@@ -1216,6 +1398,17 @@
       "note": ""
     },
     {
+      "id": "incheon-pa-survey",
+      "type": "survey",
+      "title": "2026 인천항만공사 SNS 만족도 조사",
+      "prize": "투썸 커피&디저트 (100명)",
+      "deadline": "2026-12-27",
+      "announce": "추후 안내",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform",
+      "access": "open",
+      "note": "공지상 SNS 채널 팔로우 후 참여할 수 있어요."
+    },
+    {
       "id": "sotong-data1window",
       "type": "survey",
       "title": "[소통24] 국가통합데이터플랫폼(원-윈도우) 만족도 조사",
@@ -1260,6 +1453,17 @@
       "note": ""
     },
     {
+      "id": "ebs-satisfaction",
+      "type": "survey",
+      "title": "EBS 고객만족도 설문조사",
+      "prize": "네이버페이 5,000원 (400명)",
+      "deadline": "2026-12-28",
+      "announce": "2027-01-13~19 당첨 확인",
+      "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
+      "access": "login",
+      "note": "EBS 사이트 로그인이 필요해요 · 당첨 400명으로 규모가 커요."
+    },
+    {
       "id": "koem-ocean-2612",
       "type": "survey",
       "title": "국가해양환경교육센터 플랫폼 이용만족도 설문",
@@ -1267,6 +1471,17 @@
       "deadline": "2026-12-29",
       "announce": "2026-12-30 발표",
       "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+      "access": "open",
+      "note": ""
+    },
+    {
+      "id": "seoul-council-quiz-2612",
+      "type": "quiz",
+      "title": "월간 <서울의회> 웹진 vol.290 낱말퀴즈",
+      "prize": "투썸 떠먹는 아박+아메리카노 (10명)",
+      "deadline": "2026-12-30",
+      "announce": "추후 안내",
+      "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
       "access": "open",
       "note": ""
     },
@@ -1315,6 +1530,17 @@
       "note": ""
     },
     {
+      "id": "kepco-quiz-round2-2612",
+      "type": "quiz",
+      "title": "전력을 다해 맞혀라! 전력퀴즈 2차 (한국전력)",
+      "prize": "투썸플레이스 쿠폰 (100명)",
+      "deadline": "2026-12-31",
+      "announce": "추후 안내",
+      "url": "https://kepcoquiz.kr/",
+      "access": "open",
+      "note": ""
+    },
+    {
       "id": "ekr-webzine",
       "type": "quiz",
       "title": "한국농어촌공사 〈흙사랑 물사랑〉 11+12월호 퀴즈",
@@ -1347,7 +1573,7 @@
       "amountShort": "최대 100만 원",
       "deadline": "2026-12-18",
       "deadlineTime": "18:00",
-      "deadlineLabel": "2026.12.18(금) 18:00 마감",
+      "deadlineLabel": "오늘(2026.12.18) 18:00 마감",
       "status": "open",
       "eligibility": [
         "의왕시 계속 거주 (2026.9.4 ~ 신청일)",
@@ -1372,7 +1598,7 @@
         "지출 영수증·증빙",
         "통장사본"
       ],
-      "note": "공고문(의왕시 공고 제2026-1224호)에 재학생·졸업예정자 제외 조건은 없어요. 생계·실업급여 수급자나 내일배움카드·국취제 등 유사사업 지원 항목은 제외되고, 예산 소진 시 조기 마감될 수 있어요.",
+      "note": "공고문(의왕시 공고 제2026-1224호)에 재학생·졸업예정자 제외 조건은 없어요. 오늘 18:00까지 잡아바 어플라이로 접수하며, 생계·실업급여 수급자나 내일배움카드·국취제 등 유사사업 지원 항목은 제외되고 예산 소진 시 조기 마감될 수 있어요.",
       "source": "의왕시 공고 제2026-1224호 · 의왕시 청년포털",
       "sourceUrl": "https://www.uiwang.go.kr/youth/policy-list/view.do?policyNo=30"
     },
