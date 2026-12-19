@@ -1,10 +1,63 @@
 {
   "channel": "@Ggul_zip",
   "site": "오늘의 꿀템 모음",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
   "days": [
+    {
+      "date": "2026-12-19",
+      "label": "12월 19일 (토)",
+      "title": "오늘의 쿠팡 골드박스",
+      "shortsUrl": "https://youtube.com/shorts/VC9KVAZH9xs",
+      "items": [
+        {
+          "rank": 1,
+          "tag": "생활·욕실",
+          "name": "헤인느 먼지없는 프리미엄 호텔 수건, 10개, 말차그린",
+          "shortName": "호텔 수건 10장",
+          "listPrice": 220000,
+          "price": 24800,
+          "regularPrice": 28900,
+          "discount": 89,
+          "point": "집에서 누리는 호텔 수건",
+          "note": "리뷰 8,555 · 평점 4.5 · 역대 최저가",
+          "image": "img/2026-12-19-1.jpg",
+          "url": "https://www.coupang.com/vp/products/9037653959?itemId=26515129834&vendorItemId=93489573436",
+          "shortUrl": ""
+        },
+        {
+          "rank": 2,
+          "tag": "주방",
+          "name": "모도리 깔끔 한식 주방가위, 아이보리, 1개",
+          "shortName": "모도리 한식 주방가위",
+          "listPrice": 40000,
+          "price": 8950,
+          "regularPrice": 11600,
+          "discount": 78,
+          "point": "주방·캠핑 손질용 가위",
+          "note": "리뷰 6,191 · 평점 4.5 · 역대 최저가",
+          "image": "img/2026-12-19-2.jpg",
+          "url": "https://www.coupang.com/vp/products/7300164820?itemId=18679047852&vendorItemId=85813261294",
+          "shortUrl": ""
+        },
+        {
+          "rank": 3,
+          "tag": "뷰티",
+          "name": "AHC 바이탈 골든 콜라겐 유스 토탈 케어 5종 세트, 1세트",
+          "shortName": "AHC 5종 세트",
+          "listPrice": 119600,
+          "price": 29900,
+          "regularPrice": 32900,
+          "discount": 75,
+          "point": "선물용 토탈 케어 5종",
+          "note": "리뷰 9,999+ · 평점 5.0 · 역대 최저가",
+          "image": "img/2026-12-19-3.jpg",
+          "url": "https://www.coupang.com/vp/products/6641056251?itemId=15181053236&vendorItemId=82402320512",
+          "shortUrl": ""
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "label": "12월 18일 (금)",
