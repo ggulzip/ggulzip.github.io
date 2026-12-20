@@ -337,6 +337,17 @@
     transition:transform .16s, box-shadow .16s, border-color .16s;
   }
   .deals-cta:hover{transform:translateY(-2px); box-shadow:var(--shadow-hover); border-color:var(--gold)}
+  .alba-cta{
+    display:flex; align-items:center; gap:12px; margin-top:12px;
+    background:var(--night); border:1px solid #2a2519; border-radius:16px; padding:13px 14px;
+    transition:transform .16s, filter .16s;
+  }
+  .alba-cta:hover{transform:translateY(-2px); filter:brightness(1.1)}
+  .alba-ico{flex:0 0 auto; width:40px; height:40px; display:grid; place-items:center; font-size:17px; font-weight:900; background:rgba(255,194,26,.12); color:var(--night-gold); border:1px solid var(--night-line); border-radius:12px}
+  .alba-body{min-width:0; flex:1 1 auto; display:flex; flex-direction:column; gap:2px}
+  .alba-body strong{font-size:14.5px; font-weight:900; letter-spacing:-.02em; color:var(--night-gold)}
+  .alba-body small{font-size:12px; color:var(--night-muted); font-weight:600}
+  .alba-go{flex:0 0 auto; width:28px; height:28px; display:grid; place-items:center; border-radius:50%; background:var(--night-gold); color:#1b1508; font-size:15px; font-weight:800}
   .deals-ico{flex:0 0 auto; width:40px; height:40px; display:grid; place-items:center; font-size:19px; background:var(--gold-soft); border-radius:12px}
   .deals-body{min-width:0; flex:1 1 auto; display:flex; flex-direction:column; gap:2px}
   .deals-body strong{font-size:14.5px; font-weight:900; letter-spacing:-.02em}
@@ -390,6 +401,9 @@
   .foot-brand .brand-mark{width:26px; height:26px; border-radius:8px; font-size:12.5px}
   .foot-links{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12.5px; font-weight:700; color:var(--mint-dark)}
   .foot-links a:hover{text-decoration:underline}
+  .foot-legal{display:flex; flex-wrap:wrap; align-items:center; gap:5px 12px; font-size:11.5px; font-weight:700; color:var(--muted)}
+  .foot-legal a:hover{color:var(--mint-dark); text-decoration:underline}
+  .foot-legal .sep{color:#c3d4cb; font-weight:400}
   .foot-note{margin:0; font-size:11.5px; line-height:1.7; color:#82958c; font-weight:500}
   .foot-copy{margin:0; font-size:11px; color:#9aa8a0; font-weight:600}
 
@@ -663,6 +677,14 @@
       <span class="deals-go" aria-hidden="true">→</span>
     </a>
     <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <a class="alba-cta" href="https://ggulzip.kr/tools/alba/">
+      <span class="alba-ico" aria-hidden="true">⏱</span>
+      <span class="alba-body">
+        <strong>알바 시급·주휴수당 계산기</strong>
+        <small>2026 최저시급 10,320원 기준 · 주급·주휴수당·세후 월급 10초 계산</small>
+      </span>
+      <span class="alba-go" aria-hidden="true">→</span>
+    </a>
     <a class="home-cta" href="https://ggulzip.kr/">꿀.zip 혜택 모음 홈으로 돌아가기 →</a>
   </section>
 
@@ -708,8 +730,12 @@
     <div class="foot-links">
       <a href="https://ggulzip.kr/">혜택 모음 홈</a>
       <a href="https://ggulzip.kr/deals/">오늘의 꿀템 모음</a>
+      <a href="https://ggulzip.kr/tools/alba/">알바 시급·주휴수당 계산기</a>
       <a href="#report">내 리포트 보기</a>
     </div>
+    <nav class="foot-legal" aria-label="사이트 소개와 정책">
+      <a href="/about.html">소개</a><span class="sep" aria-hidden="true">·</span><a href="/terms.html">이용약관</a><span class="sep" aria-hidden="true">·</span><a href="/privacy.html">개인정보처리방침</a><span class="sep" aria-hidden="true">·</span><a href="/contact.html">문의·정정 요청</a>
+    </nav>
     <p class="foot-note">이 계산기는 입력값을 기준으로 한 단순 참고용 계산이며 실제 지출·절약 금액을 보장하지 않아요. 입력한 값은 내 기기의 브라우저(localStorage)에만 저장되고 서버로 전송되지 않습니다. 본 페이지에는 광고·제휴 링크가 포함될 수 있습니다.</p>
     <p class="foot-copy">© 2026 꿀.zip · ggulzip.kr</p>
   </div>

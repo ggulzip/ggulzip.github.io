@@ -1,0 +1,183 @@
+/* 꿀.zip 정책·안내 정적 페이지 공용 스타일 */
+:root{
+  --bg:#f4faf6; --surface:#fff; --surface-2:#f2f8f5;
+  --ink:#10241c; --ink-2:#31463d; --muted:#667c72;
+  --line:#e1eee7; --line-strong:#cbe2d8;
+  --mint:#12b886; --mint-dark:#0a7a58; --mint-soft:#e0f7ee;
+  --gold:#f5a300; --gold-deep:#a36a00; --gold-soft:#fff5e0; --gold-line:#f3dfb4;
+  --night:#131313; --night-2:#1c1a16; --night-gold:#ffc21a; --night-cream:#fff6e2; --night-muted:#a79f8e;
+  --shadow:0 1px 2px rgba(16,36,28,.04), 0 8px 24px rgba(16,36,28,.06);
+  --radius:20px; --max:760px; --topbar:56px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:calc(var(--topbar) + 16px); -webkit-text-size-adjust:100%}
+body{
+  margin:0; font-family:var(--font); color:var(--ink); line-height:1.65; letter-spacing:-.01em;
+  background:radial-gradient(1100px 420px at 50% -170px, rgba(18,184,134,.13), transparent 70%), var(--bg);
+  -webkit-font-smoothing:antialiased; word-break:keep-all; overflow-wrap:anywhere;
+}
+a{color:inherit; text-decoration:none}
+:focus-visible{outline:2px solid var(--mint); outline-offset:2px; border-radius:8px}
+.wrap{width:100%; max-width:var(--max); margin:0 auto; padding:0 18px}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky; top:0; z-index:60; height:var(--topbar);
+  display:flex; align-items:center; background:rgba(244,250,246,.88);
+  -webkit-backdrop-filter:saturate(180%) blur(12px); backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex; align-items:center; gap:10px; width:100%; max-width:var(--max); margin:0 auto; padding:0 18px}
+.brand{display:inline-flex; align-items:center; gap:9px; min-width:0}
+.brand-mark{
+  width:32px; height:32px; flex:0 0 auto; display:grid; place-items:center;
+  background:var(--night); color:var(--night-gold); border:1px solid #2c2618; border-radius:10px;
+  font-size:15px; font-weight:900; letter-spacing:-.04em; box-shadow:0 2px 8px rgba(19,19,19,.18);
+}
+.brand-text{display:flex; flex-direction:column; line-height:1.15; min-width:0}
+.brand-name{font-size:15px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.brand-sub{font-size:10.5px; font-weight:800; color:var(--gold-deep); letter-spacing:.07em}
+.home-link{
+  margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center; gap:4px;
+  font-size:12.5px; font-weight:800; color:var(--ink-2); background:var(--surface);
+  border:1px solid var(--line-strong); padding:7px 11px; border-radius:999px; letter-spacing:-.01em;
+}
+.home-link:hover{border-color:var(--mint); color:var(--mint-dark)}
+
+/* ---------- hero ---------- */
+.hero{padding:28px 0 4px}
+.kicker{margin:0 0 7px; font-size:11.5px; font-weight:800; letter-spacing:.11em; color:var(--gold-deep)}
+.hero h1{margin:0; font-size:clamp(26px,4.4vw,34px); line-height:1.24; letter-spacing:-.04em; font-weight:900}
+.hero h1 em{font-style:normal; color:var(--mint-dark)}
+.hero-lead{margin:10px 0 0; font-size:14px; color:var(--muted); font-weight:600; line-height:1.7; max-width:640px}
+.hero-meta{display:flex; flex-wrap:wrap; gap:7px; margin-top:14px}
+.meta-pill{
+  display:inline-flex; align-items:center; gap:5px; font-size:11.5px; font-weight:800;
+  color:var(--ink-2); background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:5px 11px;
+}
+.meta-pill.dark{background:var(--night); color:var(--night-gold); border-color:#2a2519}
+
+/* ---------- toc ---------- */
+.toc{display:flex; flex-wrap:wrap; gap:6px; margin:18px 0 0}
+.toc a{
+  font-size:12px; font-weight:800; color:var(--mint-dark); background:var(--surface);
+  border:1px solid var(--line-strong); border-radius:999px; padding:6px 11px;
+}
+.toc a:hover{border-color:var(--mint); background:var(--mint-soft)}
+
+/* ---------- doc card ---------- */
+.doc{
+  margin-top:16px; padding:6px 20px 12px; background:var(--surface);
+  border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+}
+.doc section{padding:18px 0 20px; border-top:1px solid var(--line)}
+.doc section:first-child{border-top:0}
+.doc h2{
+  display:flex; align-items:flex-start; gap:9px; margin:0 0 9px;
+  font-size:17.5px; font-weight:900; letter-spacing:-.03em; line-height:1.4;
+}
+.doc h2 .num{
+  flex:0 0 auto; min-width:26px; height:26px; padding:0 6px; border-radius:8px; display:grid; place-items:center;
+  background:var(--night); color:var(--night-gold); font-size:11.5px; font-weight:900; letter-spacing:0; margin-top:1px;
+}
+.doc h3{margin:16px 0 6px; font-size:14.5px; font-weight:900; letter-spacing:-.02em}
+.doc p{margin:0 0 9px; font-size:13.5px; line-height:1.82; color:var(--ink-2); font-weight:500}
+.doc p:last-child{margin-bottom:0}
+.doc strong{font-weight:800; color:var(--ink)}
+.doc ul,.doc ol{margin:0 0 10px; padding-left:19px; font-size:13.5px; line-height:1.82; color:var(--ink-2); font-weight:500}
+.doc li{margin:3px 0}
+.doc li::marker{color:var(--mint-dark); font-weight:800}
+.doc a:not(.btn):not(.tool-card):not(.toc a){
+  color:var(--mint-dark); font-weight:700; text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px;
+}
+.doc a:not(.btn):not(.tool-card):not(.toc a):hover{color:var(--ink)}
+
+/* 요약 박스 */
+.summary{
+  margin:16px 0 0; padding:14px 16px; border-radius:16px;
+  background:linear-gradient(180deg, #1a1813, var(--night)); color:var(--night-cream);
+  border:1px solid #2a2519; box-shadow:0 12px 30px rgba(19,19,19,.16);
+}
+.summary-title{display:flex; align-items:center; gap:7px; margin:0 0 8px; font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--night-gold)}
+.summary ul{margin:0; padding:0; list-style:none; display:grid; gap:6px}
+.summary li{position:relative; padding-left:15px; font-size:13px; line-height:1.65; color:#efe6d2; font-weight:600}
+.summary li::before{content:""; position:absolute; left:1px; top:.68em; width:5px; height:5px; border-radius:50%; background:var(--night-gold)}
+.summary li b{color:#fff; font-weight:800}
+
+/* 안내 박스 */
+.callout{
+  margin:12px 0; padding:11px 13px; border-radius:13px;
+  background:var(--gold-soft); border:1px solid var(--gold-line);
+  font-size:12.5px; line-height:1.72; color:#6d4b08; font-weight:600;
+}
+.callout.mint{background:var(--mint-soft); border-color:#c5eedd; color:var(--mint-dark)}
+.callout b{font-weight:800}
+
+/* 표 */
+.table-wrap{overflow-x:auto; margin:10px 0 4px; -webkit-overflow-scrolling:touch}
+table{width:100%; border-collapse:collapse; font-size:12.5px; line-height:1.55}
+th,td{padding:9px 10px; border:1px solid var(--line); text-align:left; vertical-align:top}
+th{background:var(--surface-2); font-weight:800; color:var(--ink); white-space:nowrap}
+td{color:var(--ink-2); font-weight:500}
+td.num, th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+
+/* 도구/페이지 카드 그리드 */
+.card-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:9px; margin:12px 0 2px}
+.tool-card{
+  display:flex; flex-direction:column; gap:4px; padding:13px 14px; border-radius:15px;
+  background:var(--surface-2); border:1px solid var(--line); transition:border-color .15s, transform .15s, box-shadow .15s;
+}
+.tool-card:hover{border-color:var(--mint); transform:translateY(-1px); box-shadow:var(--shadow)}
+.tool-card strong{font-size:13.5px; font-weight:900; letter-spacing:-.02em; color:var(--ink)}
+.tool-card span{font-size:11.5px; font-weight:600; color:var(--muted); line-height:1.55}
+.tool-card.dark{background:var(--night); border-color:#2a2519}
+.tool-card.dark strong{color:var(--night-gold)}
+.tool-card.dark span{color:var(--night-muted)}
+
+/* 버튼 */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  min-height:46px; padding:0 18px; border-radius:13px; border:1px solid var(--line-strong);
+  background:var(--surface); color:var(--ink); font-size:13.5px; font-weight:900; letter-spacing:-.02em;
+  transition:border-color .15s, background .15s, transform .06s;
+}
+.btn:hover{border-color:var(--mint)}
+.btn:active{transform:scale(.988)}
+.btn-dark{background:var(--night); color:var(--night-gold); border-color:var(--night)}
+.btn-dark:hover{border-color:var(--night); filter:brightness(1.12)}
+.btn-gold{background:linear-gradient(180deg,#ffd257,#ffbe0f); color:#1b1508; border:0; box-shadow:0 6px 16px rgba(255,194,26,.22)}
+.btn-row{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 2px}
+
+/* 문서 하단 다른 안내 링크 */
+.legal-nav{margin:18px 0 0}
+.legal-nav-title{margin:0 0 8px; font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--gold-deep)}
+.legal-nav-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr)); gap:7px}
+.legal-nav-grid a{
+  display:flex; align-items:center; justify-content:space-between; gap:6px;
+  padding:10px 12px; border-radius:12px; background:var(--surface); border:1px solid var(--line);
+  font-size:12.5px; font-weight:800; color:var(--ink-2);
+}
+.legal-nav-grid a:hover{border-color:var(--mint); color:var(--mint-dark)}
+.legal-nav-grid a[aria-current="page"]{background:var(--night); color:var(--night-gold); border-color:var(--night)}
+
+/* ---------- footer ---------- */
+.site-foot{margin-top:30px; padding:22px 0 calc(30px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); background:var(--surface)}
+.foot-inner{width:100%; max-width:var(--max); margin:0 auto; padding:0 18px; display:grid; gap:9px}
+.foot-brand{display:flex; align-items:center; gap:8px; font-size:14px; font-weight:900; letter-spacing:-.02em}
+.foot-brand .brand-mark{width:26px; height:26px; border-radius:8px; font-size:12.5px}
+.foot-links{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12.5px; font-weight:700; color:var(--mint-dark)}
+.foot-links a:hover{text-decoration:underline}
+.foot-note{margin:0; font-size:11.5px; line-height:1.7; color:#82958c; font-weight:500}
+.foot-copy{margin:0; font-size:11px; color:#9aa8a0; font-weight:600}
+
+@media (max-width:520px){
+  .wrap,.topbar-inner,.foot-inner{padding-left:14px; padding-right:14px}
+  .doc{padding:2px 15px 8px; border-radius:18px}
+  .doc h2{font-size:16.5px}
+  .hero{padding-top:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important; animation:none !important}
+}

@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>알바 시급·주휴수당 계산기 | 2026 최저시급 10,320원 · 세전·세후 월급 계산</title>
+<meta name="description" content="2026년 최저시급 10,320원(고용노동부 고시 제2025-47호) 기준. 시급·1일 근무시간·주 근무일수만 넣으면 예상 주급, 주휴수당, 월급(세전·세후 추정), 4대보험·3.3% 원천징수 공제, 최저임금 미달 여부를 바로 계산해 드려요." />
+<meta name="keywords" content="2026 최저시급, 최저시급 계산기, 알바 시급 계산기, 주휴수당 계산기, 주휴수당 계산법, 알바 월급 계산기, 세후 월급, 4대보험 계산, 3.3% 원천징수, 꿀.zip" />
+<meta name="author" content="꿀.zip" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#131313" />
+<meta name="color-scheme" content="light" />
+<link rel="canonical" href="https://ggulzip.kr/tools/alba/" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="꿀.zip" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="알바 시급·주휴수당 계산기 | 2026 최저시급 10,320원" />
+<meta property="og:description" content="시급·근무시간만 넣으면 주급·주휴수당·월급(세전/세후)을 바로 계산. 2026 최저시급 미달 여부와 4대보험·3.3% 공제까지 한 번에." />
+<meta property="og:url" content="https://ggulzip.kr/tools/alba/" />
+<meta property="og:image" content="https://ggulzip.kr/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="꿀.zip 알바 시급·주휴수당 계산기 — 2026 최저시급 10,320원 기준" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="알바 시급·주휴수당 계산기 | 꿀.zip" />
+<meta name="twitter:description" content="2026 최저시급 10,320원 기준 주급·주휴수당·세전/세후 월급 계산" />
+<meta name="twitter:image" content="https://ggulzip.kr/assets/og-image.png" />
+
+<!-- Pretendard -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://ggulzip.kr/tools/alba/#app",
+      "name": "꿀.zip 알바 시급·주휴수당 계산기",
+      "url": "https://ggulzip.kr/tools/alba/",
+      "description": "2026년 최저시급 10,320원 기준으로 시급·근무시간을 입력해 예상 주급, 주휴수당, 월급(세전·세후 추정), 최저임금 미달 여부를 계산하는 무료 도구",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": { "@type": "Organization", "name": "꿀.zip", "url": "https://ggulzip.kr/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "혜택 모음 홈", "item": "https://ggulzip.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "생활 계산기", "item": "https://ggulzip.kr/tools/" },
+        { "@type": "ListItem", "position": 3, "name": "알바 시급·주휴수당 계산기", "item": "https://ggulzip.kr/tools/alba/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ggulzip.kr/tools/alba/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "주휴수당은 어떤 알바생이 받나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "세 가지를 모두 채워야 해요. 첫째 근로기준법상 근로자일 것, 둘째 4주를 평균해 1주 소정근로시간이 15시간 이상일 것, 셋째 그 주의 소정근로일을 개근할 것. 자발적인 결근이 아니라면 대체로 요건을 채우고, 상시 5인 미만 사업장에도 근로기준법 제55조 제1항이 적용되기 때문에 주휴수당이 발생해요. 근로관계가 이번 주까지만 유지되더라도 그 주에 개근했다면 주휴수당을 받을 수 있어요." }
+        },
+        {
+          "@type": "Question",
+          "name": "주 3일, 하루 8시간 일하면 주휴수당은 얼마인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "주 24시간이면 주휴시간은 (24 ÷ 40) × 8 = 4.8시간이고, 2026년 최저시급 10,320원 기준 주휴수당은 4.8 × 10,320 = 49,536원이에요. 주급은 근무시간분 24 × 10,320 = 247,680원에 주휴수당 49,536원을 더해 297,216원이 됩니다. 계산기에 1일 8시간, 주 3일을 넣으면 그대로 확인할 수 있어요." }
+        },
+        {
+          "@type": "Question",
+          "name": "시급 10,320원만 받고 주휴수당을 따로 안 주면 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 최저시급이 시간급 10,320원이므로 시급 자체는 최저임금과 같아요. 다만 최저임금과 비교할 때는 주휴시간을 더한 시간으로 환산하므로(최저임금법 시행령 제5조), 주 40시간 일하고 시급 10,320원만 받으면 주급 412,800원을 48시간으로 나눈 8,600원이 되어 최저임금에 미달해요. 주휴수당은 별도로 받아야 하고, 주휴수당을 포함한 시급으로 계약하더라도 환산 시급이 10,320원 이상이어야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "4대보험료는 얼마나 떼나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "근로자 부담분만 떼요. 국민연금 4.75%, 건강보험 3.595%, 장기요양보험은 건강보험료의 13.14%(급여 기준 0.9448%), 고용보험 0.9%로 합계 약 9.717%예요. 산재보험은 사업주가 전액 부담해 급여에서 빠지지 않아요. 국민연금은 기준소득월액 하한 41만 원부터 상한 659만 원까지 적용되고, 주 15시간 미만 등 초단시간 근로자는 사업장 4대보험 가입 대상에서 빠질 수 있어 실제 공제액은 사업장에 확인하는 것이 정확해요." }
+        },
+        {
+          "@type": "Question",
+          "name": "3.3% 원천징수는 4대보험과 무엇이 다른가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "3.3%는 프리랜서처럼 근로자가 아닌 사업소득을 받을 때 떼는 세금이에요. 소득세 3%와 그 10%인 지방소득세 0.3%를 합친 값이고, 4대보험료는 포함되어 있지 않아요. 3.3%는 미리 내는 세금이라 다음 해 5월 종합소득세 신고 때 필요경비와 공제를 반영해 환급받거나 더 낼 수 있어요." }
+        },
+        {
+          "@type": "Question",
+          "name": "최저시급보다 적게 받으면 어떻게 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "최저임금보다 낮게 정한 근로계약 부분은 무효이고 최저임금과 같은 임금을 주기로 한 것으로 봐요(최저임금법 제6조). 차액을 청구할 수 있고, 고용노동부 고객상담센터(1350)나 관할 고용노동청에 상담·진정할 수 있어요. 근로계약서와 급여명세서, 출근기록을 남겨 두면 확인에 도움이 됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "주 40시간 넘게 일하면 연장수당은 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "주 40시간, 하루 8시간을 넘는 근무는 연장근로예요. 상시 5인 이상 사업장에서는 통상시급의 1.5배 가산수당을 지급해야 하고, 5인 미만 사업장은 가산 의무가 없지만 시급 자체는 최저임금 이상이어야 해요. 이 계산기는 주휴수당과 최저임금 확인용이라 연장 가산수당은 따로 계산하지 않습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과가 실제 월급과 다른 이유가 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "계산기는 월 환산 기준시간을 4.345주 기준으로 반올림하고 4대보험료를 급여 전액에 단순 적용해요. 실제로는 사업장이 정한 보수월액(전년도 보수 기준, 4월 정산), 비과세 식대, 지각·조퇴·결근, 국민연금과 건강보험의 상·하한, 입사·퇴사 첫 달의 일할 계산에 따라 달라질 수 있어요. 대략적인 실수령액을 가늠하는 용도로 써 주세요." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#f4faf6; --surface:#fff; --surface-2:#f2f8f5;
+    --ink:#10241c; --ink-2:#31463d; --muted:#667c72;
+    --line:#e1eee7; --line-strong:#cbe2d8;
+    --mint:#12b886; --mint-dark:#0a7a58; --mint-soft:#e0f7ee;
+    --red:#e8462f; --red-soft:#ffefec; --coral:#ff5a45;
+    --gold:#f5a300; --gold-deep:#a36a00; --gold-soft:#fff5e0; --gold-line:#f3dfb4;
+    --night:#131313; --night-2:#1c1a16; --night-line:rgba(255,194,26,.24);
+    --night-gold:#ffc21a; --night-gold-2:#ffe08a; --night-cream:#fff6e2; --night-muted:#a79f8e;
+    --night-mint:#7de8c3;
+    --shadow:0 1px 2px rgba(16,36,28,.04), 0 8px 24px rgba(16,36,28,.06);
+    --shadow-hover:0 2px 4px rgba(16,36,28,.05), 0 16px 34px rgba(16,36,28,.12);
+    --radius:18px; --max:640px; --topbar:56px;
+    --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:calc(var(--topbar) + 12px); -webkit-text-size-adjust:100%}
+  body{
+    margin:0; font-family:var(--font); color:var(--ink); line-height:1.5; letter-spacing:-.01em;
+    background:radial-gradient(1200px 420px at 50% -160px, #e3f7ee 0%, rgba(227,247,238,0) 70%), var(--bg);
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(86px + env(safe-area-inset-bottom));
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  a{color:inherit; text-decoration:none}
+  button,input{font-family:inherit; letter-spacing:inherit}
+  :focus-visible{outline:2px solid var(--gold); outline-offset:2px; border-radius:8px}
+  .wrap{width:100%; max-width:var(--max); margin:0 auto; padding:0 16px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:60; height:var(--topbar); display:flex; align-items:center;
+    background:rgba(244,250,246,.88); backdrop-filter:saturate(180%) blur(12px);
+    -webkit-backdrop-filter:saturate(180%) blur(12px); border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{display:flex; align-items:center; gap:10px; width:100%; max-width:var(--max); margin:0 auto; padding:0 16px}
+  .brand{display:inline-flex; align-items:center; gap:9px; min-width:0}
+  .brand-mark{
+    width:32px; height:32px; flex:0 0 auto; display:grid; place-items:center;
+    background:var(--night); color:var(--night-gold); border:1px solid #2c2618; border-radius:10px;
+    font-size:15px; font-weight:900; letter-spacing:-.04em; box-shadow:0 2px 8px rgba(19,19,19,.18);
+  }
+  .brand-text{display:flex; flex-direction:column; line-height:1.15; min-width:0}
+  .brand-name{font-size:15px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .brand-sub{font-size:10.5px; font-weight:800; color:var(--gold-deep); letter-spacing:.06em}
+  .home-link{
+    margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center; gap:4px;
+    font-size:12.5px; font-weight:800; color:var(--ink-2); background:var(--surface);
+    border:1px solid var(--line-strong); padding:7px 11px; border-radius:999px; letter-spacing:-.01em;
+  }
+  .home-link:hover{border-color:var(--gold); color:var(--gold-deep)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:20px 0 4px}
+  .kicker{margin:0 0 7px; font-size:11.5px; font-weight:800; letter-spacing:.1em; color:var(--gold-deep)}
+  .hero h1{margin:0; font-size:clamp(26px, 6.4vw, 31px); line-height:1.2; letter-spacing:-.04em; font-weight:900}
+  .hero h1 em{font-style:normal; color:var(--gold-deep)}
+  .hero-lead{margin:9px 0 0; font-size:13.5px; color:var(--muted); font-weight:600; line-height:1.65}
+  .hero-pills{display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 0}
+  .pill{
+    display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:800;
+    border-radius:999px; padding:5px 10px; line-height:1.35; border:1px solid var(--line);
+    background:var(--surface); color:var(--ink-2); white-space:nowrap;
+  }
+  .pill.dark{background:var(--night); color:var(--night-gold); border-color:#2a2519}
+  .pill.gold{background:var(--gold-soft); color:#7a5300; border-color:var(--gold-line)}
+  .pill.mint{background:var(--mint-soft); color:var(--mint-dark); border-color:#c5eedd}
+
+  /* ---------- report (dark gold pay stub) ---------- */
+  .report{
+    position:relative; margin:16px 0 0; padding:18px 16px 16px; color:var(--night-cream);
+    background:
+      radial-gradient(420px 220px at 100% 0%, rgba(255,194,26,.17), rgba(255,194,26,0) 70%),
+      radial-gradient(300px 200px at 0% 100%, rgba(255,90,69,.10), rgba(255,90,69,0) 70%),
+      var(--night);
+    border:1px solid #2a2519; border-radius:22px;
+    box-shadow:0 18px 40px rgba(19,19,19,.24), 0 2px 0 rgba(255,255,255,.04) inset;
+    overflow:hidden;
+  }
+  .report::before{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background-image:radial-gradient(rgba(255,194,26,.10) 1px, transparent 1px);
+    background-size:18px 18px; opacity:.55;
+  }
+  .report > *{position:relative}
+  .report-top{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px}
+  .report-badge{
+    display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:800;
+    letter-spacing:.04em; color:var(--night-gold); border:1px solid var(--night-line);
+    border-radius:999px; padding:4px 10px; background:rgba(255,194,26,.06);
+  }
+  .report-brand{font-size:10.5px; font-weight:800; letter-spacing:.1em; color:#7e765f}
+
+  /* 최저임금 상태 */
+  .minwage{
+    display:flex; align-items:flex-start; gap:9px; margin:0 0 12px; padding:10px 11px;
+    border-radius:13px; border:1px solid var(--night-line); background:rgba(255,194,26,.08);
+    transition:background .18s, border-color .18s;
+  }
+  .minwage-ico{
+    flex:0 0 auto; width:24px; height:24px; border-radius:8px; display:grid; place-items:center;
+    background:var(--night-gold); color:#1b1508; font-size:13px; font-weight:900; margin-top:1px;
+  }
+  .minwage-body{min-width:0; display:flex; flex-direction:column; gap:1px}
+  .minwage strong{font-size:12.5px; font-weight:900; letter-spacing:-.02em; color:var(--night-gold); line-height:1.35}
+  .minwage span{font-size:11px; font-weight:600; color:#cfc4ad; line-height:1.5}
+  .minwage.warn{background:rgba(255,90,69,.14); border-color:rgba(255,90,69,.42)}
+  .minwage.warn .minwage-ico{background:var(--coral); color:#fff}
+  .minwage.warn strong{color:#ffb3a8}
+  .minwage.warn span{color:#e7c3bc}
+  .minwage.ok{background:rgba(62,207,160,.11); border-color:rgba(62,207,160,.34)}
+  .minwage.ok .minwage-ico{background:#3ecfa0; color:#0d2a20}
+  .minwage.ok strong{color:var(--night-mint)}
+  .minwage.ok span{color:#c9e6db}
+
+  .totals{display:grid; gap:9px}
+  .total-row{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:11px 13px; border-radius:15px;
+    background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.07);
+  }
+  .total-row.primary{background:rgba(255,194,26,.07); border-color:var(--night-line); padding:13px 14px}
+  .total-lbl{flex:0 0 auto; font-size:11.5px; font-weight:800; color:var(--night-muted); letter-spacing:.01em; line-height:1.35}
+  .total-lbl em{display:block; font-style:normal; font-size:10px; font-weight:700; color:#8a8270; margin-top:1px}
+  .total-num{
+    font-variant-numeric:tabular-nums; font-feature-settings:"tnum";
+    font-size:22px; font-weight:900; letter-spacing:-.04em; color:#fff; line-height:1.15; text-align:right; white-space:nowrap;
+  }
+  .total-num small{font-size:13px; font-weight:800; margin-left:2px; letter-spacing:-.01em}
+  .total-row.primary .total-num{font-size:30px; color:var(--night-gold); text-shadow:0 0 26px rgba(255,194,26,.22)}
+  .total-row.primary .total-num small{font-size:15px}
+  .total-grid{display:grid; grid-template-columns:1fr 1fr; gap:9px}
+  .total-grid .total-row{flex-direction:column; align-items:flex-start; gap:4px; padding:11px 12px}
+  .total-grid .total-num{font-size:18px; text-align:left}
+  .total-grid .total-num small{font-size:11.5px}
+  .total-row.net{background:linear-gradient(180deg, rgba(62,207,160,.14), rgba(62,207,160,.05)); border-color:rgba(62,207,160,.32)}
+  .total-row.net .total-num{color:var(--night-mint); font-size:25px}
+  @media (min-width:420px){
+    .total-row.primary .total-num{font-size:33px}
+    .total-grid .total-num{font-size:20px}
+    .total-row.net .total-num{font-size:27px}
+  }
+
+  /* 영수증 디테일 (펀칭 라인) */
+  .perf{position:relative; height:1px; margin:15px -16px 14px;
+    background:repeating-linear-gradient(90deg, rgba(255,194,26,.34) 0 6px, transparent 6px 12px);}
+  .perf::before,.perf::after{
+    content:""; position:absolute; top:50%; width:18px; height:18px; border-radius:50%;
+    background:var(--bg); transform:translateY(-50%);
+  }
+  .perf::before{left:-9px}
+  .perf::after{right:-9px}
+
+  .payslip{margin-top:12px; padding:12px 13px 12px; border-radius:15px; background:rgba(255,255,255,.035); border:1px solid rgba(255,255,255,.08)}
+  .payslip-cap{display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin:0 0 9px; font-size:11px; font-weight:800; color:var(--night-muted)}
+  .payslip-cap b{color:#fff; font-weight:900; font-variant-numeric:tabular-nums}
+  .slip-row{display:flex; align-items:baseline; justify-content:space-between; gap:8px; padding:4px 0; font-size:12px; font-weight:700; color:#e3dac6}
+  .slip-row em{font-style:normal; font-size:10.5px; font-weight:700; color:#8f8773; margin-left:4px; font-variant-numeric:tabular-nums}
+  .slip-row b{font-weight:800; color:#fff; font-variant-numeric:tabular-nums; font-feature-settings:"tnum"; white-space:nowrap; letter-spacing:-.02em}
+  .slip-row.deduct{color:#f0c9c1}
+  .slip-row.deduct em{color:#a98a83}
+  .slip-row.deduct b{color:#ff9f90}
+  .slip-row.total{margin-top:7px; padding-top:9px; border-top:1px dashed rgba(255,194,26,.28); font-size:13px; font-weight:900; color:var(--night-cream)}
+  .slip-row.total b{font-size:15.5px; color:var(--night-mint); letter-spacing:-.03em}
+  .slip-row[hidden]{display:none}
+
+  .hol-note{
+    margin:10px 0 0; padding:8px 10px; border-radius:11px; font-size:11px; font-weight:700; line-height:1.55;
+    background:rgba(255,255,255,.05); border:1px dashed rgba(255,255,255,.14); color:#cfc4ad;
+  }
+  .hol-note[hidden]{display:none}
+
+  .report-actions{display:grid; grid-template-columns:1fr; gap:8px; margin-top:14px}
+  .btn-gold{
+    display:flex; align-items:center; justify-content:center; gap:8px; min-height:46px; border:0; border-radius:13px;
+    cursor:pointer; font-size:14px; font-weight:900; letter-spacing:-.02em; color:#1b1508;
+    background:linear-gradient(180deg, #ffd257, #ffbe0f);
+    box-shadow:0 6px 16px rgba(255,194,26,.22), 0 1px 0 rgba(255,255,255,.5) inset;
+    transition:transform .06s, filter .16s;
+  }
+  .btn-gold:hover{filter:brightness(1.04)}
+  .btn-gold:active{transform:scale(.988)}
+  .report-foot{margin:9px 0 0; text-align:center; font-size:10.5px; font-weight:600; color:#8d8572; line-height:1.55}
+
+  /* ---------- inputs ---------- */
+  .sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:10px; margin:26px 0 0}
+  .sec-head h2{margin:0; font-size:19px; font-weight:900; letter-spacing:-.03em}
+  .sec-desc{margin:6px 0 0; font-size:12.5px; color:var(--muted); font-weight:600; line-height:1.55}
+  .reset{
+    flex:0 0 auto; border:1px solid var(--line-strong); background:var(--surface); color:var(--ink-2);
+    font-size:12px; font-weight:800; padding:6px 10px; border-radius:999px; cursor:pointer;
+  }
+  .reset:hover{border-color:var(--gold); color:var(--gold-deep)}
+  .inputs{display:grid; gap:10px; margin-top:12px}
+  .in-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:14px 14px 14px;
+  }
+  .in-head{display:flex; align-items:center; gap:10px}
+  .in-ico{
+    flex:0 0 auto; width:38px; height:38px; border-radius:12px; display:grid; place-items:center;
+    background:var(--gold-soft); color:#8a5c00; border:1px solid var(--gold-line);
+  }
+  .in-ico svg{display:block}
+  .in-title{min-width:0; flex:1 1 auto}
+  .in-title h3{margin:0; font-size:14.5px; font-weight:900; letter-spacing:-.02em; line-height:1.3}
+  .in-title p{margin:1px 0 0; font-size:11.5px; color:var(--muted); font-weight:600; line-height:1.4}
+  .in-total{
+    flex:0 0 auto; text-align:right; font-variant-numeric:tabular-nums;
+    font-size:14px; font-weight:900; letter-spacing:-.03em; color:var(--ink); line-height:1.2;
+  }
+  .in-total small{display:block; font-size:10.5px; font-weight:800; color:var(--muted); letter-spacing:0}
+  .in-total.under{color:var(--red)}
+  .in-total.over{color:var(--gold-deep)}
+  .field{margin-top:12px}
+  .field-top{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:3px}
+  .field label,.field-lbl{font-size:12px; font-weight:800; color:var(--ink-2)}
+  .field-out{
+    font-variant-numeric:tabular-nums; font-size:12.5px; font-weight:900; color:var(--gold-deep);
+    background:var(--gold-soft); border:1px solid var(--gold-line); border-radius:999px; padding:2px 9px; white-space:nowrap;
+  }
+  .num-field{
+    display:inline-flex; align-items:center; gap:3px; background:var(--surface-2);
+    border:1px solid var(--line-strong); border-radius:10px; padding:0 9px; height:36px;
+  }
+  .num-field:focus-within{border-color:var(--gold); box-shadow:0 0 0 3px rgba(245,163,0,.14)}
+  .num-field input{
+    width:82px; border:0; background:transparent; outline:none; text-align:right;
+    font-size:14px; font-weight:900; color:var(--ink); font-variant-numeric:tabular-nums; letter-spacing:-.02em;
+    padding:0; -moz-appearance:textfield;
+  }
+  .num-field span{font-size:12px; font-weight:800; color:var(--muted)}
+  .num-field.bad input{color:var(--red)}
+
+  /* range */
+  input[type=range]{
+    -webkit-appearance:none; appearance:none; width:100%; height:28px; margin:0; padding:0;
+    background:transparent; cursor:pointer; touch-action:pan-y;
+  }
+  input[type=range]::-webkit-slider-runnable-track{
+    height:8px; border-radius:999px;
+    background:linear-gradient(90deg, var(--fill,var(--gold)) 0 var(--p,0%), var(--track,#dcebe4) var(--p,0%) 100%);
+  }
+  input[type=range]::-moz-range-track{height:8px; border-radius:999px; background:var(--track,#dcebe4)}
+  input[type=range]::-moz-range-progress{height:8px; border-radius:999px; background:var(--fill,var(--gold))}
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none; appearance:none; width:24px; height:24px; margin-top:-8px;
+    border-radius:50%; background:#fff; border:3px solid var(--fill,var(--gold));
+    box-shadow:0 2px 6px rgba(16,36,28,.22);
+  }
+  input[type=range]::-moz-range-thumb{
+    width:20px; height:20px; border-radius:50%; background:#fff; border:3px solid var(--fill,var(--gold));
+    box-shadow:0 2px 6px rgba(16,36,28,.22);
+  }
+  .quick-row{display:flex; flex-wrap:wrap; gap:6px; margin-top:9px}
+  .q-chip{
+    border:1px solid var(--line-strong); background:var(--surface); border-radius:999px;
+    padding:6px 10px; font-size:11.5px; font-weight:800; color:var(--ink-2); cursor:pointer;
+    transition:background .15s, color .15s, border-color .15s;
+  }
+  .q-chip:hover{border-color:var(--gold); color:var(--gold-deep)}
+  .q-chip[aria-pressed="true"]{background:var(--night); color:var(--night-gold); border-color:var(--night)}
+
+  /* day picker */
+  .day-picker{display:grid; grid-template-columns:repeat(7, minmax(0,1fr)); gap:5px; margin-top:12px}
+  .day-btn{
+    display:flex; align-items:baseline; justify-content:center; gap:1px; height:46px; padding:0 0 9px;
+    border:1px solid var(--line-strong); background:var(--surface); border-radius:12px;
+    font-size:15px; font-weight:900; color:var(--ink-2); cursor:pointer; align-items:center;
+    transition:background .15s, color .15s, border-color .15s, transform .06s;
+  }
+  .day-btn small{font-size:10px; font-weight:700; color:var(--muted)}
+  .day-btn:hover{border-color:var(--gold)}
+  .day-btn:active{transform:scale(.97)}
+  .day-btn[aria-pressed="true"]{background:var(--night); color:var(--night-gold); border-color:var(--night); box-shadow:0 6px 14px rgba(19,19,19,.2)}
+  .day-btn[aria-pressed="true"] small{color:rgba(255,194,26,.75)}
+  .conv{
+    margin:11px 0 0; padding:8px 10px; border-radius:11px; background:var(--surface-2);
+    border:1px dashed var(--line-strong); font-size:12px; font-weight:700; color:var(--ink-2);
+    line-height:1.55; font-variant-numeric:tabular-nums;
+  }
+  .conv b{font-weight:900; color:var(--gold-deep)}
+  .conv.warn{background:var(--red-soft); border-color:#ffd1c9; color:#9c2d1d}
+  .conv.warn b{color:#9c2d1d}
+
+  /* switch */
+  .switch-row{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:12px;
+    padding:11px 12px; border-radius:13px; background:var(--surface-2); border:1px solid var(--line); cursor:pointer;
+  }
+  .switch-row:focus-within{border-color:var(--gold); box-shadow:0 0 0 3px rgba(245,163,0,.14)}
+  .switch-text{min-width:0; display:flex; flex-direction:column; gap:2px}
+  .switch-text strong{font-size:13px; font-weight:900; letter-spacing:-.02em; color:var(--ink)}
+  .switch-text span{font-size:11px; font-weight:600; color:var(--muted); line-height:1.45}
+  .switch-input{position:absolute; opacity:0; width:1px; height:1px}
+  .switch{
+    flex:0 0 auto; position:relative; width:46px; height:28px; border-radius:999px;
+    background:#cddbd3; transition:background .16s;
+  }
+  .switch::after{
+    content:""; position:absolute; top:3px; left:3px; width:22px; height:22px; border-radius:50%;
+    background:#fff; box-shadow:0 1px 4px rgba(0,0,0,.22); transition:transform .16s, background .16s;
+  }
+  .switch-input:checked + .switch{background:var(--night)}
+  .switch-input:checked + .switch::after{transform:translateX(18px); background:var(--night-gold)}
+  .switch-input:focus-visible + .switch{outline:2px solid var(--gold); outline-offset:2px}
+
+  /* segmented (deduction) */
+  .seg{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:4px; padding:4px; background:var(--surface-2); border:1px solid var(--line); border-radius:13px}
+  .seg button{
+    min-height:42px; padding:4px 2px; border:0; border-radius:10px; background:transparent;
+    font-size:12px; font-weight:800; color:var(--muted); cursor:pointer; letter-spacing:-.02em; line-height:1.25;
+    transition:background .15s, color .15s;
+  }
+  .seg button:hover{color:var(--ink)}
+  .seg button[aria-checked="true"]{background:var(--night); color:var(--night-gold); box-shadow:0 4px 12px rgba(19,19,19,.2)}
+  .seg-note{margin:9px 0 0; font-size:11.5px; font-weight:600; color:var(--muted); line-height:1.55}
+  .seg-note b{color:var(--ink-2); font-weight:800}
+
+  .calc-note{margin:12px 0 0; padding:10px 12px; border-radius:12px; background:var(--gold-soft); border:1px solid var(--gold-line); font-size:11.5px; font-weight:600; color:#6d4b08; line-height:1.65}
+  .calc-note b{font-weight:800}
+  .privacy{
+    display:flex; align-items:center; gap:6px; margin:12px 0 0; font-size:11.5px; font-weight:700;
+    color:var(--mint-dark); background:var(--mint-soft); border:1px solid #c5eedd; border-radius:999px;
+    padding:6px 11px; width:fit-content; max-width:100%; line-height:1.4;
+  }
+  .privacy svg{flex:0 0 auto}
+
+  /* ---------- other tool + deals ---------- */
+  .other-tool{
+    display:flex; align-items:center; gap:12px; margin-top:14px; background:var(--night);
+    border:1px solid #2a2519; border-radius:16px; padding:13px 14px;
+    transition:transform .16s, filter .16s;
+  }
+  .other-tool:hover{transform:translateY(-2px); filter:brightness(1.1)}
+  .other-ico{flex:0 0 auto; width:40px; height:40px; display:grid; place-items:center; font-size:18px; font-weight:900; background:rgba(255,194,26,.12); color:var(--night-gold); border:1px solid var(--night-line); border-radius:12px}
+  .other-body{min-width:0; flex:1 1 auto; display:flex; flex-direction:column; gap:2px}
+  .other-body strong{font-size:14px; font-weight:900; letter-spacing:-.02em; color:var(--night-gold)}
+  .other-body small{font-size:11.5px; color:var(--night-muted); font-weight:600}
+  .other-go{flex:0 0 auto; width:28px; height:28px; display:grid; place-items:center; border-radius:50%; background:var(--night-gold); color:#1b1508; font-size:15px; font-weight:900}
+
+  /* ---------- article / guide ---------- */
+  .guide{
+    margin-top:14px; padding:20px 16px 18px; background:var(--surface);
+    border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+  }
+  .guide-kicker{margin:0 0 6px; font-size:11px; font-weight:800; letter-spacing:.1em; color:var(--gold-deep)}
+  .guide h2{margin:0; font-size:20px; line-height:1.32; font-weight:900; letter-spacing:-.035em}
+  .guide-lead{margin:10px 0 0; font-size:13.5px; color:var(--ink-2); font-weight:600; line-height:1.72}
+  .formula-example{
+    margin:14px 0 0; padding:12px 13px; border-radius:14px; background:var(--night); color:var(--night-cream);
+    border:1px solid #2a2519;
+  }
+  .formula-example .fe-cap{margin:0 0 6px; font-size:10.5px; font-weight:800; letter-spacing:.08em; color:var(--night-gold)}
+  .formula-example .fe-main{font-size:17px; font-weight:900; letter-spacing:-.03em; color:#fff; font-variant-numeric:tabular-nums}
+  .formula-example .fe-main b{color:var(--night-gold)}
+  .formula-example .fe-sub{margin:4px 0 0; font-size:11.5px; font-weight:600; color:#bfb59f; line-height:1.55; font-variant-numeric:tabular-nums}
+  .guide-list{list-style:none; margin:14px 0 0; padding:0; display:grid; gap:0}
+  .guide-list li{padding:14px 0; border-top:1px solid var(--line)}
+  .guide-list li:first-child{border-top:0; padding-top:4px}
+  .guide-list h3{display:flex; align-items:center; gap:8px; margin:0; font-size:14.5px; font-weight:900; letter-spacing:-.03em; line-height:1.4}
+  .guide-list h3 .step{
+    flex:0 0 auto; min-width:24px; height:24px; padding:0 5px; border-radius:8px; display:grid; place-items:center;
+    background:var(--night); color:var(--night-gold); font-size:11.5px; font-weight:900; letter-spacing:0;
+  }
+  .guide-list p{margin:6px 0 0; font-size:13px; line-height:1.78; color:var(--ink-2); font-weight:500}
+  .guide-list p b{font-weight:800; color:var(--ink)}
+  .guide-list code{
+    font-family:"Pretendard Variable",Pretendard,sans-serif; font-weight:800; color:var(--gold-deep);
+    background:var(--gold-soft); border:1px solid var(--gold-line); border-radius:6px; padding:1px 5px; font-size:12px;
+    font-variant-numeric:tabular-nums;
+  }
+  .guide-note{
+    margin:16px 0 0; padding:12px 13px; border-radius:13px; background:var(--surface-2);
+    border:1px dashed var(--line-strong); font-size:12px; line-height:1.72; color:var(--muted); font-weight:600;
+  }
+  .guide-note b{color:var(--ink-2); font-weight:800}
+
+  /* 근로기준법 기준 카드 */
+  .law-list{display:grid; gap:8px; margin:14px 0 0; padding:0; list-style:none}
+  .law-list li{
+    padding:11px 12px; border-radius:13px; background:var(--surface-2); border:1px solid var(--line);
+  }
+  .law-list strong{display:block; font-size:12.5px; font-weight:900; letter-spacing:-.02em; color:var(--ink); line-height:1.45}
+  .law-list span{display:block; margin-top:2px; font-size:12px; font-weight:600; color:var(--muted); line-height:1.62}
+  .law-list span b{color:var(--ink-2); font-weight:800}
+
+  /* FAQ */
+  .faq{margin:14px 0 0; display:grid; gap:7px}
+  .faq details{
+    background:var(--surface-2); border:1px solid var(--line); border-radius:14px; overflow:hidden;
+    transition:border-color .15s;
+  }
+  .faq details[open]{border-color:var(--gold-line); background:var(--surface)}
+  .faq summary{
+    display:flex; align-items:flex-start; gap:8px; padding:12px 13px; cursor:pointer; list-style:none;
+    font-size:13px; font-weight:900; letter-spacing:-.02em; color:var(--ink); line-height:1.5;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{
+    content:"Q"; flex:0 0 auto; width:20px; height:20px; border-radius:6px; display:grid; place-items:center;
+    background:var(--night); color:var(--night-gold); font-size:10.5px; font-weight:900; margin-top:1px;
+  }
+  .faq summary::after{
+    content:"+"; margin-left:auto; flex:0 0 auto; font-size:16px; font-weight:900; color:var(--gold-deep); line-height:1;
+    transition:transform .15s;
+  }
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq .faq-a{padding:0 13px 13px 41px; font-size:12.5px; line-height:1.8; color:var(--ink-2); font-weight:500}
+  .faq .faq-a b{font-weight:800; color:var(--ink)}
+  .faq .faq-a p{margin:0}
+  .faq .faq-a p + p{margin-top:6px}
+
+  /* disclosure / cta */
+  .disclosure{
+    margin:12px 0 0; padding:10px 12px; font-size:11.5px; line-height:1.6; color:#7a6a4a;
+    background:var(--gold-soft); border:1px solid var(--gold-line); border-radius:12px; font-weight:600;
+  }
+  .home-cta{
+    display:flex; align-items:center; justify-content:center; gap:6px; margin-top:10px; min-height:46px;
+    border-radius:13px; border:1px solid var(--line-strong); background:var(--surface);
+    font-size:13.5px; font-weight:900; color:var(--ink-2); letter-spacing:-.02em;
+  }
+  .home-cta:hover{border-color:var(--gold); color:var(--gold-deep)}
+
+  /* ---------- footer ---------- */
+  .site-foot{
+    margin-top:30px; padding:22px 16px calc(26px + env(safe-area-inset-bottom));
+    border-top:1px solid var(--line); background:var(--surface);
+  }
+  .foot-inner{width:100%; max-width:var(--max); margin:0 auto; display:grid; gap:10px}
+  .foot-brand{display:flex; align-items:center; gap:8px; font-size:14px; font-weight:900; letter-spacing:-.02em}
+  .foot-brand .brand-mark{width:26px; height:26px; border-radius:8px; font-size:12.5px}
+  .foot-links{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12.5px; font-weight:700; color:var(--gold-deep)}
+  .foot-links a:hover{text-decoration:underline}
+  .foot-legal{display:flex; flex-wrap:wrap; gap:5px 12px; font-size:11.5px; font-weight:700; color:var(--muted)}
+  .foot-legal a:hover{color:var(--gold-deep); text-decoration:underline}
+  .foot-note{margin:0; font-size:11.5px; line-height:1.7; color:#82958c; font-weight:500}
+  .foot-copy{margin:0; font-size:11px; color:#9aa8a0; font-weight:600}
+
+  /* ---------- sticky mini bar ---------- */
+  .mini-bar{
+    position:fixed; left:50%; bottom:calc(12px + env(safe-area-inset-bottom)); transform:translateX(-50%);
+    z-index:70; width:calc(100% - 24px); max-width:616px; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:10px 14px; border-radius:16px; border:1px solid #2a2519; cursor:pointer;
+    color:var(--night-cream); background:rgba(19,19,19,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+    box-shadow:0 10px 28px rgba(19,19,19,.28); text-align:left;
+  }
+  .mini-item{display:flex; flex-direction:column; line-height:1.15; min-width:0}
+  .mini-item small{font-size:10.5px; font-weight:800; color:var(--night-muted); letter-spacing:.01em}
+  .mini-item strong{font-size:15px; font-weight:900; letter-spacing:-.03em; color:#fff; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .mini-item.week strong{color:var(--night-gold)}
+  .mini-arrow{flex:0 0 auto; font-size:11.5px; font-weight:800; color:var(--night-gold)}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed; left:50%; bottom:calc(84px + env(safe-area-inset-bottom)); transform:translate(-50%, 8px);
+    z-index:80; padding:10px 16px; border-radius:999px; background:var(--ink); color:#fff;
+    font-size:12.5px; font-weight:800; box-shadow:0 8px 24px rgba(16,36,28,.3);
+    opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; max-width:calc(100% - 40px); text-align:center;
+  }
+  .toast.show{opacity:1; transform:translate(-50%, 0)}
+
+  .noscript{margin:14px 0 0; padding:12px 14px; border-radius:13px; background:var(--gold-soft); border:1px solid var(--gold-line); font-size:12.5px; font-weight:700; color:#7a5b18; line-height:1.6}
+
+  @media (max-width:380px){
+    .total-row.primary .total-num{font-size:27px}
+    .seg button{font-size:11px}
+    .faq .faq-a{padding-left:13px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important; animation:none !important}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link sr-only" href="#main">본문으로 바로가기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="https://ggulzip.kr/" aria-label="꿀.zip — 혜택 모음 홈으로">
+      <span class="brand-mark" aria-hidden="true">꿀</span>
+      <span class="brand-text">
+        <span class="brand-name">꿀.zip 알바 계산기</span>
+        <span class="brand-sub">ALBA PAY CHECK · 2026</span>
+      </span>
+    </a>
+    <a class="home-link" href="https://ggulzip.kr/tools/">도구 모음 ↗</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="hero" aria-labelledby="pageTitle">
+    <p class="kicker">GGUL.ZIP ALBA PAY STUB</p>
+    <h1 id="pageTitle">알바 <em>시급·주휴수당</em> 계산기</h1>
+    <p class="hero-lead">시급과 근무시간만 넣으면 예상 주급·주휴수당·월급(세전/세후 추정)이 바로 나와요. 2026년 최저시급 10,320원 기준으로 미달 여부도 함께 확인하세요.</p>
+    <div class="hero-pills">
+      <span class="pill dark">2026 최저시급 10,320원</span>
+      <span class="pill gold">고용노동부 고시 제2025-47호</span>
+      <span class="pill mint">입력값은 내 브라우저에만 저장</span>
+    </div>
+  </section>
+
+  <!-- ========== 결과 리포트 (다크 골드 페이스텁) ========== -->
+  <section class="report" id="report" aria-labelledby="reportTitle">
+    <div class="report-top">
+      <span class="report-badge" id="reportTitle">꿀.zip 알바 급여 리포트</span>
+      <span class="report-brand">PAY STUB · 2026</span>
+    </div>
+
+    <div class="minwage ok" id="minWageBox" role="status" aria-live="polite">
+      <span class="minwage-ico" id="minWageIco" aria-hidden="true">✓</span>
+      <span class="minwage-body">
+        <strong id="minWageTitle">2026년 최저시급 충족</strong>
+        <span id="minWageDesc">입력한 시급은 2026년 최저시급 10,320원과 같아요.</span>
+      </span>
+    </div>
+
+    <div class="totals">
+      <div class="total-row primary">
+        <span class="total-lbl">월급 · 세전<em id="monthHourLabel">209시간 기준</em></span>
+        <strong class="total-num" id="monthGross">0<small>원</small></strong>
+      </div>
+      <div class="total-grid">
+        <div class="total-row">
+          <span class="total-lbl">예상 주급<em>세전</em></span>
+          <strong class="total-num" id="weekPay">0<small>원</small></strong>
+        </div>
+        <div class="total-row">
+          <span class="total-lbl">주휴수당<em id="holidayHourLabel">8시간 분</em></span>
+          <strong class="total-num" id="holidayPay">0<small>원</small></strong>
+        </div>
+      </div>
+      <div class="total-row net">
+        <span class="total-lbl">월급 · 세후 추정<em id="netLabel">4대보험 공제 후</em></span>
+        <strong class="total-num" id="monthNet">0<small>원</small></strong>
+      </div>
+    </div>
+
+    <div class="perf" aria-hidden="true"></div>
+
+    <div class="payslip" id="payslip">
+      <p class="payslip-cap"><span>월급 명세</span><span>세전 <b id="slipGross">0</b>원 기준</span></p>
+      <div class="slip-row"><span>근무 시간분 <em id="slipBaseHours">174시간</em></span><b id="slipBase">0원</b></div>
+      <div class="slip-row"><span>주휴 시간분 <em id="slipHolidayHours">35시간</em></span><b id="slipHoliday">0원</b></div>
+
+      <div class="slip-row deduct" data-mode="insurance"><span>국민연금 <em>4.75%</em></span><b id="slipPension">-0원</b></div>
+      <div class="slip-row deduct" data-mode="insurance"><span>건강보험 <em>3.595%</em></span><b id="slipHealth">-0원</b></div>
+      <div class="slip-row deduct" data-mode="insurance"><span>장기요양보험 <em>건강보험료의 13.14%</em></span><b id="slipCare">-0원</b></div>
+      <div class="slip-row deduct" data-mode="insurance"><span>고용보험 <em>0.9%</em></span><b id="slipEmp">-0원</b></div>
+
+      <div class="slip-row deduct" data-mode="freelance"><span>소득세 <em>3%</em></span><b id="slipIncomeTax">-0원</b></div>
+      <div class="slip-row deduct" data-mode="freelance"><span>지방소득세 <em>소득세의 10%</em></span><b id="slipLocalTax">-0원</b></div>
+
+      <div class="slip-row total"><span>실수령(추정)</span><b id="slipNet">0원</b></div>
+    </div>
+
+    <p class="hol-note" id="holidayNote" hidden></p>
+
+    <div class="report-actions">
+      <button type="button" class="btn-gold" id="copyBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+        계산 결과 복사하기
+      </button>
+    </div>
+    <p class="report-foot">입력값 기준 단순 추정이에요 · 실제 급여·보험료·세금은 사업장과 공식 기관 안내를 확인하세요</p>
+  </section>
+
+  <noscript>
+    <div class="noscript">자바스크립트를 켜면 실시간 계산과 결과 복사가 작동해요. 기본값(시급 10,320원 · 1일 8시간 · 주 5일 · 4대보험) 기준으로는 주휴수당 82,560원, 주급 495,360원, 월급 세전 2,156,880원이에요.</div>
+  </noscript>
+
+  <!-- ========== 근무 조건 입력 ========== -->
+  <section aria-labelledby="inputsTitle">
+    <div class="sec-head">
+      <div>
+        <h2 id="inputsTitle">내 근무 조건 입력</h2>
+        <p class="sec-desc">처음엔 2026년 최저시급·주 5일 8시간 기준으로 채워 뒀어요. 내 조건으로 바꿔 보세요.</p>
+      </div>
+      <button type="button" class="reset" id="resetBtn">기본값</button>
+    </div>
+
+    <div class="inputs">
+
+      <!-- 1. 시급 -->
+      <div class="in-card">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="3"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>시급</h3>
+            <p>세전 1시간당 급여 · 기본값은 2026년 최저시급</p>
+          </div>
+          <div class="in-total" id="minDiffBox"><small>최저시급 대비</small><span id="minDiff">±0원</span></div>
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="hourlyNum">시급 입력</label>
+            <span class="num-field" id="hourlyField"><input type="text" inputmode="numeric" id="hourlyNum" value="10,320" autocomplete="off" aria-label="시급 (원)" /><span>원</span></span>
+          </div>
+          <input type="range" id="hourlyRange" min="8000" max="30000" step="10" value="10320" aria-label="시급 슬라이더" />
+          <div class="quick-row" role="group" aria-label="시급 빠른 선택">
+            <button type="button" class="q-chip" data-hourly="10320">2026 최저 10,320</button>
+            <button type="button" class="q-chip" data-hourly="11000">11,000</button>
+            <button type="button" class="q-chip" data-hourly="12000">12,000</button>
+            <button type="button" class="q-chip" data-hourly="15000">15,000</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 1일 근무시간 -->
+      <div class="in-card">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>1일 근무시간</h3>
+            <p>휴게시간을 뺀 실제 근무시간으로 입력하세요</p>
+          </div>
+          <div class="in-total"><small>하루</small><span id="dailyTotal">8시간</span></div>
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="dailyRange">하루 근무시간</label>
+            <span class="field-out" id="dailyOut">8시간</span>
+          </div>
+          <input type="range" id="dailyRange" min="1" max="12" step="0.5" value="8" aria-label="1일 근무시간 슬라이더" />
+        </div>
+      </div>
+
+      <!-- 3. 주 근무일수 -->
+      <div class="in-card">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17.5h2"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>주 근무일수</h3>
+            <p>일주일에 며칠 일하나요?</p>
+          </div>
+          <div class="in-total"><small>1주</small><span id="daysTotal">5일</span></div>
+        </div>
+        <div class="day-picker" id="dayPicker" role="group" aria-label="주 근무일수 선택">
+          <button type="button" class="day-btn" data-days="1" aria-pressed="false">1<small>일</small></button>
+          <button type="button" class="day-btn" data-days="2" aria-pressed="false">2<small>일</small></button>
+          <button type="button" class="day-btn" data-days="3" aria-pressed="false">3<small>일</small></button>
+          <button type="button" class="day-btn" data-days="4" aria-pressed="false">4<small>일</small></button>
+          <button type="button" class="day-btn" data-days="5" aria-pressed="true">5<small>일</small></button>
+          <button type="button" class="day-btn" data-days="6" aria-pressed="false">6<small>일</small></button>
+          <button type="button" class="day-btn" data-days="7" aria-pressed="false">7<small>일</small></button>
+        </div>
+        <p class="conv" id="hoursConv">주 40시간 근무 → 주휴 8시간 · 주휴수당 대상이에요.</p>
+      </div>
+
+      <!-- 4. 주휴수당 + 공제 -->
+      <div class="in-card">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.4-2.9 7.9-7 9.5-4.1-1.6-7-5.1-7-9.5V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>주휴수당·공제 방식</h3>
+            <p>계약 형태에 맞게 골라 주세요</p>
+          </div>
+        </div>
+
+        <label class="switch-row" for="holidayToggle">
+          <span class="switch-text">
+            <strong>주휴수당 포함해서 계산</strong>
+            <span>주 15시간 이상 + 1주 개근이면 1주마다 붙는 유급휴일 수당</span>
+          </span>
+          <input type="checkbox" class="switch-input" id="holidayToggle" checked />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <div class="field">
+          <div class="field-top"><span class="field-lbl" id="deductLabel">공제 방식</span></div>
+          <div class="seg" id="deductSeg" role="radiogroup" aria-labelledby="deductLabel">
+            <button type="button" role="radio" aria-checked="false" data-deduct="none">공제 없음</button>
+            <button type="button" role="radio" aria-checked="true" data-deduct="insurance">4대보험</button>
+            <button type="button" role="radio" aria-checked="false" data-deduct="freelance">3.3% 원천징수</button>
+          </div>
+          <p class="seg-note" id="deductNote"><b>4대보험</b> — 근로자 부담분만 공제해요. 국민연금 4.75% · 건강보험 3.595% · 장기요양 13.14% · 고용보험 0.9% (합계 약 9.717%). 산재보험은 사업주가 전액 부담해요.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="privacy">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      입력한 숫자는 내 브라우저에만 저장돼요 · 서버 전송 없음
+    </p>
+
+    <p class="calc-note">
+      <b>계산 기준</b> — 2026년 최저시급 10,320원(고용노동부 고시 제2025-47호), 2026년 4대보험 근로자 부담 요율(국민연금 4.75%, 건강보험 3.595%, 장기요양 13.14%, 고용보험 0.9%), 사업소득 원천징수 3.3%(소득세 3% + 지방소득세 0.3%). 요율과 제도는 바뀔 수 있어요.
+    </p>
+  </section>
+
+  <!-- ========== 다른 도구 ========== -->
+  <a class="other-tool" href="https://ggulzip.kr/tools/">
+    <span class="other-ico" aria-hidden="true">₩</span>
+    <span class="other-body">
+      <strong>다른 계산기 · 꿀.zip 새는 돈 체크</strong>
+      <small>OTT·배달·카페·통신비·충동 쇼핑, 1년 새는 돈 10초 계산</small>
+    </span>
+    <span class="other-go" aria-hidden="true">→</span>
+  </a>
+
+  <!-- ========== 계산 공식 ========== -->
+  <article class="guide" id="formula" aria-labelledby="formulaTitle">
+    <p class="guide-kicker">FORMULA · 2026 기준</p>
+    <h2 id="formulaTitle">알바 급여, 이렇게 계산했어요</h2>
+    <p class="guide-lead">2026년 최저시급 10,320원과 근로기준법 주휴수당 기준을 그대로 따라 계산합니다. 아래 예시는 시급 10,320원 · 1일 8시간 · 주 5일(주 40시간) 기준이에요.</p>
+
+    <div class="formula-example">
+      <p class="fe-cap">기본 예시 한눈에</p>
+      <p class="fe-main">주휴수당 <b>82,560원</b> → 주급 <b>495,360원</b> → 월 <b>2,156,880원</b></p>
+      <p class="fe-sub">8시간 × 10,320원 = 82,560원 · (40시간 × 10,320원) + 82,560원 = 495,360원 · 209시간 × 10,320원 = 2,156,880원</p>
+    </div>
+
+    <ol class="guide-list">
+      <li>
+        <h3><span class="step">1</span>주 소정근로시간 구하기</h3>
+        <p><code>1일 근무시간 × 주 근무일수</code> — 예: 8시간 × 5일 = <b>40시간</b>. 휴게시간은 빼고, 근로계약서에 적힌 소정근로시간을 기준으로 계산해요.</p>
+      </li>
+      <li>
+        <h3><span class="step">2</span>주휴시간 구하기</h3>
+        <p><code>(주 소정근로시간 ÷ 40) × 8</code> — 주 15시간 이상이고 1주 소정근로일을 개근해야 해요. 주 40시간을 넘으면 최대 8시간으로 계산합니다. 예: (40 ÷ 40) × 8 = <b>8시간</b>, 주 3일(24시간)이면 (24 ÷ 40) × 8 = <b>4.8시간</b>.</p>
+      </li>
+      <li>
+        <h3><span class="step">3</span>주휴수당 계산하기</h3>
+        <p><code>주휴시간 × 시급</code> — 예: 8시간 × 10,320원 = <b>82,560원</b>. 이 금액은 주급에 더해져요.</p>
+      </li>
+      <li>
+        <h3><span class="step">4</span>예상 주급 계산하기</h3>
+        <p><code>(주 소정근로시간 × 시급) + 주휴수당</code> — 예: 40시간 × 10,320원 = 412,800원, 여기에 주휴수당 82,560원을 더해 <b>495,360원</b>.</p>
+      </li>
+      <li>
+        <h3><span class="step">5</span>월 환산 기준시간 구하기</h3>
+        <p><code>(주 소정근로시간 + 주휴시간) × 4.345</code> 후 반올림해요. 4.345는 1년(365일 ÷ 7일 = 52.14주)을 12개월로 나눈 값이에요. 예: (40 + 8) × 4.345 = 208.56 → <b>209시간</b>. 고용노동부 고시의 월 환산 기준시간 209시간과 같은 값입니다.</p>
+      </li>
+      <li>
+        <h3><span class="step">6</span>월급(세전) 계산하기</h3>
+        <p><code>월 환산 기준시간 × 시급</code> — 예: 209시간 × 10,320원 = <b>2,156,880원</b>. 2026년 최저임금 월 환산액과 정확히 같아요.</p>
+      </li>
+      <li>
+        <h3><span class="step">7</span>세후 월급 추정하기</h3>
+        <p><b>4대보험</b>은 근로자 부담분만 뺍니다. 국민연금 4.75% + 건강보험 3.595% + 장기요양(건강보험료의 13.14%, 급여 기준 0.9448%) + 고용보험 0.9%로 합계 약 <b>9.717%</b>예요. <b>3.3% 원천징수</b>는 소득세 3% + 지방소득세 0.3%를 뺍니다. 각 보험료와 세액은 10원 미만을 버려요.</p>
+      </li>
+    </ol>
+
+    <div class="guide-note">
+      <b>알아 두세요</b> — 주 40시간, 하루 8시간을 넘겨 일한 시간(연장근로)은 상시 5인 이상 사업장에서 1.5배 가산수당을 받아요. 이 계산기는 가산수당을 뺀 기본 시급 기준으로 계산합니다. 또 국민연금은 기준소득월액 하한(410,000원)과 상한(6,590,000원)이 적용돼 월급이 아주 적거나 아주 많으면 공제액이 달라질 수 있어요.
+    </div>
+  </article>
+
+  <!-- ========== 근로기준법 기준 ========== -->
+  <article class="guide" id="law" aria-labelledby="lawTitle">
+    <p class="guide-kicker">LAW &amp; NOTICE</p>
+    <h2 id="lawTitle">근로기준법·최저임금 고시 기준</h2>
+    <p class="guide-lead">계산기에 반영한 법 조항과 2026년 공식 수치를 정리했어요. 급여가 이상하다고 느껴질 때 확인해 보세요.</p>
+
+    <ul class="law-list">
+      <li>
+        <strong>근로기준법 제55조 제1항 · 시행령 제30조 제1항 — 주휴일</strong>
+        <span>사용자는 1주에 평균 1회 이상의 유급휴일을 보장해야 하고, 이 유급휴일은 1주 동안의 소정근로일을 개근한 근로자에게 주어요. <b>상시 5인 미만 사업장에도 적용</b>됩니다.</span>
+      </li>
+      <li>
+        <strong>근로기준법 제18조 제3항 — 15시간 미만 제외</strong>
+        <span>4주를 평균해 1주 소정근로시간이 <b>15시간 미만</b>인 초단시간 근로자에게는 주휴일 규정을 적용하지 않아요. 주 15시간 이상이면 주휴수당 대상이에요.</span>
+      </li>
+      <li>
+        <strong>최저임금법 제6조 · 시행령 제5조 — 최저임금과 비교하는 방법</strong>
+        <span>월급을 최저임금 적용기준 시간 수(소정근로시간 + 제55조 제1항 유급주휴시간)로 나눠 시간급으로 바꿔 최저임금과 비교해요. 그래서 주휴수당을 따로 주지 않으면 환산 시급이 낮아져 최저임금에 미달할 수 있어요.</span>
+      </li>
+      <li>
+        <strong>고용노동부 고시 제2025-47호 — 2026년 최저임금</strong>
+        <span>모든 산업 시간급 <b>10,320원</b>, 월 환산액 <b>2,156,880원</b>(주 소정근로 40시간, 월 환산 기준시간 209시간 기준). 적용 기간은 2026년 1월 1일부터 12월 31일까지예요.</span>
+      </li>
+      <li>
+        <strong>2026년 4대보험 근로자 부담 요율</strong>
+        <span>국민연금 4.75%(노사 합계 9.5%), 건강보험 3.595%(노사 합계 7.19%), 장기요양보험 13.14%(건강보험료 기준), 고용보험 0.9%(실업급여분). 산재보험은 사업주가 전액 부담해요.</span>
+      </li>
+      <li>
+        <strong>3.3% 사업소득 원천징수</strong>
+        <span>소득세법 제129조의 사업소득 원천징수세율 3%에 지방세법 제103조의13의 지방소득세 0.3%(소득세의 10%)를 더한 값이에요. 프리랜서처럼 근로자가 아닌 사업소득에 적용되고, 4대보험료는 포함되지 않아요.</span>
+      </li>
+    </ul>
+  </article>
+
+  <!-- ========== FAQ ========== -->
+  <article class="guide" id="faq" aria-labelledby="faqTitle">
+    <p class="guide-kicker">FAQ</p>
+    <h2 id="faqTitle">자주 묻는 질문</h2>
+    <div class="faq">
+
+      <details>
+        <summary>주휴수당은 어떤 알바생이 받나요?</summary>
+        <div class="faq-a">
+          <p>세 가지를 모두 채워야 해요. 첫째 <b>근로기준법상 근로자</b>일 것, 둘째 <b>4주를 평균해 1주 소정근로시간이 15시간 이상</b>일 것, 셋째 <b>그 주의 소정근로일을 개근</b>할 것.</p>
+          <p>자발적인 결근이 아니라면 대체로 요건을 채우고, 상시 5인 미만 사업장에도 근로기준법 제55조 제1항이 적용되기 때문에 주휴수당이 발생해요. 근로관계가 이번 주까지만 유지되더라도 그 주에 개근했다면 주휴수당을 받을 수 있어요.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>주 3일, 하루 8시간 일하면 주휴수당은 얼마인가요?</summary>
+        <div class="faq-a">
+          <p>주 24시간이면 주휴시간은 (24 ÷ 40) × 8 = <b>4.8시간</b>이고, 2026년 최저시급 10,320원 기준 주휴수당은 4.8 × 10,320 = <b>49,536원</b>이에요.</p>
+          <p>주급은 근무시간분 24 × 10,320 = 247,680원에 주휴수당 49,536원을 더해 <b>297,216원</b>이 됩니다. 계산기에 1일 8시간, 주 3일을 넣으면 그대로 확인할 수 있어요.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>시급 10,320원만 받고 주휴수당을 따로 안 주면 어떻게 되나요?</summary>
+        <div class="faq-a">
+          <p>2026년 최저시급이 시간급 10,320원이므로 시급 자체는 최저임금과 같아요. 다만 최저임금과 비교할 때는 주휴시간을 더한 시간으로 환산하므로(최저임금법 시행령 제5조), 주 40시간 일하고 시급 10,320원만 받으면 주급 412,800원을 48시간으로 나눈 8,600원이 되어 최저임금에 미달해요.</p>
+          <p>주휴수당은 별도로 받아야 하고, 주휴수당을 포함한 시급으로 계약하더라도 환산 시급이 10,320원 이상이어야 합니다.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>4대보험료는 얼마나 떼나요?</summary>
+        <div class="faq-a">
+          <p>근로자 부담분만 떼요. 국민연금 4.75%, 건강보험 3.595%, 장기요양보험은 건강보험료의 13.14%(급여 기준 0.9448%), 고용보험 0.9%로 합계 약 <b>9.717%</b>예요. 산재보험은 사업주가 전액 부담해 급여에서 빠지지 않아요.</p>
+          <p>국민연금은 기준소득월액 하한 41만 원부터 상한 659만 원까지 적용되고, 주 15시간 미만 등 초단시간 근로자는 사업장 4대보험 가입 대상에서 빠질 수 있어 실제 공제액은 사업장에 확인하는 것이 정확해요.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>3.3% 원천징수는 4대보험과 무엇이 다른가요?</summary>
+        <div class="faq-a">
+          <p>3.3%는 프리랜서처럼 근로자가 아닌 <b>사업소득</b>을 받을 때 떼는 세금이에요. 소득세 3%와 그 10%인 지방소득세 0.3%를 합친 값이고, 4대보험료는 포함되어 있지 않아요.</p>
+          <p>3.3%는 미리 내는 세금이라 다음 해 5월 종합소득세 신고 때 필요경비와 공제를 반영해 환급받거나 더 낼 수 있어요.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>최저시급보다 적게 받으면 어떻게 하나요?</summary>
+        <div class="faq-a">
+          <p>최저임금보다 낮게 정한 근로계약 부분은 무효이고 최저임금과 같은 임금을 주기로 한 것으로 봐요(최저임금법 제6조). 차액을 청구할 수 있고, 고용노동부 고객상담센터(1350)나 관할 고용노동청에 상담·진정할 수 있어요.</p>
+          <p>근로계약서와 급여명세서, 출근기록을 남겨 두면 확인에 도움이 됩니다.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>주 40시간 넘게 일하면 연장수당은 어떻게 계산하나요?</summary>
+        <div class="faq-a">
+          <p>주 40시간, 하루 8시간을 넘는 근무는 연장근로예요. 상시 5인 이상 사업장에서는 통상시급의 1.5배 가산수당을 지급해야 하고, 5인 미만 사업장은 가산 의무가 없지만 시급 자체는 최저임금 이상이어야 해요.</p>
+          <p>이 계산기는 주휴수당과 최저임금 확인용이라 연장 가산수당은 따로 계산하지 않습니다.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>계산 결과가 실제 월급과 다른 이유가 있나요?</summary>
+        <div class="faq-a">
+          <p>계산기는 월 환산 기준시간을 4.345주 기준으로 반올림하고 4대보험료를 급여 전액에 단순 적용해요. 실제로는 사업장이 정한 보수월액(전년도 보수 기준, 4월 정산), 비과세 식대, 지각·조퇴·결근, 국민연금과 건강보험의 상·하한, 입사·퇴사 첫 달의 일할 계산에 따라 달라질 수 있어요.</p>
+          <p>대략적인 실수령액을 가늠하는 용도로 써 주세요.</p>
+        </div>
+      </details>
+
+    </div>
+  </article>
+
+  <p class="disclosure">이 페이지에는 쿠팡 파트너스 등 제휴·광고 링크가 포함될 수 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다. 계산 결과는 입력값 기준 단순 추정으로 법적 효력이 없습니다.</p>
+  <a class="home-cta" href="https://ggulzip.kr/">꿀.zip 혜택 모음 홈으로 돌아가기 →</a>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand"><span class="brand-mark" aria-hidden="true">꿀</span>꿀.zip 알바 시급·주휴수당 계산기</div>
+    <div class="foot-links">
+      <a href="https://ggulzip.kr/">혜택 모음 홈</a>
+      <a href="https://ggulzip.kr/deals/">오늘의 꿀템 모음</a>
+      <a href="https://ggulzip.kr/tools/">새는 돈 체크 계산기</a>
+      <a href="#report">내 리포트 보기</a>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정책 및 안내">
+      <a href="/about.html">소개</a>
+      <a href="/terms.html">이용약관</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/contact.html">문의·정정 요청</a>
+    </nav>
+    <p class="foot-note">이 계산기는 입력값을 기준으로 한 단순 참고용 계산이며 실제 급여·보험료·세금과 다를 수 있어요. 입력한 값은 내 기기의 브라우저(localStorage)에만 저장되고 서버로 전송되지 않습니다. 2026년 최저시급은 고용노동부 고시 제2025-47호(시간급 10,320원, 월 환산 2,156,880원)를 기준으로 합니다.</p>
+    <p class="foot-copy">© 2026 꿀.zip · ggulzip.kr</p>
+  </div>
+</footer>
+
+<button type="button" class="mini-bar" id="miniBar" aria-label="내 알바 급여 요약 — 리포트로 이동">
+  <span class="mini-item"><small>월 세후 추정</small><strong id="miniNet">0원</strong></span>
+  <span class="mini-item week"><small>예상 주급</small><strong id="miniWeek">0원</strong></span>
+  <span class="mini-arrow" aria-hidden="true">리포트 ↑</span>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var MIN_WAGE = 10320;              // 2026년 최저시급 (고용노동부 고시 제2025-47호)
+  var MIN_MONTH = 2156880;           // 2026년 최저임금 월 환산액 (209시간 기준)
+  var WEEKS_PER_MONTH = 365 / 7 / 12; // 4.345238... (1년 평균 주 수 ÷ 12)
+  var PENSION_RATE = 0.0475;         // 국민연금 근로자 4.75% (총 9.5%)
+  var HEALTH_RATE = 0.03595;         // 건강보험 근로자 3.595% (총 7.19%)
+  var CARE_RATIO = 0.9448 / 7.19;    // 장기요양 0.9448% ÷ 건강보험 7.19% (약 13.14%)
+  var EMP_RATE = 0.009;              // 고용보험 실업급여 근로자 0.9%
+  var PENSION_MIN_BASE = 410000;     // 기준소득월액 하한 (2026.7~2027.6)
+  var PENSION_MAX_BASE = 6590000;    // 기준소득월액 상한 (2026.7~2027.6)
+  var FREELANCE_INCOME_RATE = 0.03;  // 사업소득 소득세 3%
+  var FREELANCE_LOCAL_RATE = 0.10;   // 지방소득세 = 소득세의 10% (0.3%)
+  var STORE_KEY = 'ggulzip-alba-calc-v1';
+
+  var DEFAULTS = { hourly: 10320, dailyHours: 8, days: 5, includeHoliday: true, deduct: 'insurance' };
+  var LIMITS = { hourly: [1, 100000], dailyHours: [1, 12], days: [1, 7] };
+
+  var DEDUCT_NOTE = {
+    none: '<b>공제 없음</b> — 세전 금액을 그대로 받는다고 보고 계산했어요. 실제 4대보험·세금은 사업장 형태에 따라 달라요.',
+    insurance: '<b>4대보험</b> — 근로자 부담분만 공제해요. 국민연금 4.75% · 건강보험 3.595% · 장기요양 13.14% · 고용보험 0.9% (합계 약 9.717%). 산재보험은 사업주가 전액 부담해요.',
+    freelance: '<b>3.3% 원천징수</b> — 사업소득 원천징수예요. 소득세 3% + 지방소득세 0.3%를 공제하고, 4대보험은 포함되지 않아요.'
+  };
+
+  var state = loadState();
+
+  /* ---------- helpers ---------- */
+  function $(id){ return document.getElementById(id); }
+  function clamp(v, lo, hi){ return Math.max(lo, Math.min(hi, v)); }
+  function floor10(n){ return Math.floor(n / 10) * 10; }
+  function fmt(n){ return Math.round(n).toLocaleString('ko-KR'); }
+  function won(n){ return fmt(n) + '원'; }
+  function fmtHours(h){
+    if (Math.abs(h - Math.round(h)) < 0.001) return String(Math.round(h));
+    return String(Math.round(h * 100) / 100);
+  }
+  function num(v, fallback){
+    var n = Number(String(v).replace(/[^\d]/g, ''));
+    return isFinite(n) && String(v).replace(/[^\d]/g, '') !== '' ? n : fallback;
+  }
+
+  function loadState(){
+    var s = { hourly: DEFAULTS.hourly, dailyHours: DEFAULTS.dailyHours, days: DEFAULTS.days, includeHoliday: DEFAULTS.includeHoliday, deduct: DEFAULTS.deduct };
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      if (raw) {
+        var o = JSON.parse(raw);
+        if (o && typeof o === 'object') {
+          if (typeof o.hourly === 'number' && isFinite(o.hourly)) s.hourly = clamp(Math.round(o.hourly), LIMITS.hourly[0], LIMITS.hourly[1]);
+          if (typeof o.dailyHours === 'number' && isFinite(o.dailyHours)) s.dailyHours = clamp(Math.round(o.dailyHours * 2) / 2, LIMITS.dailyHours[0], LIMITS.dailyHours[1]);
+          if (typeof o.days === 'number' && isFinite(o.days)) s.days = clamp(Math.round(o.days), LIMITS.days[0], LIMITS.days[1]);
+          if (typeof o.includeHoliday === 'boolean') s.includeHoliday = o.includeHoliday;
+          if (o.deduct === 'none' || o.deduct === 'insurance' || o.deduct === 'freelance') s.deduct = o.deduct;
+        }
+      }
+    } catch (e) {}
+    return s;
+  }
+  function saveState(){
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  /* ---------- calculation ---------- */
+  function calculate(){
+    var hourly = state.hourly;
+    var daily = state.dailyHours;
+    var days = state.days;
+    var weeklyHours = daily * days;                         // 주 소정근로시간
+    var over15 = weeklyHours >= 15;                         // 4주 평균 15시간 기준 (주 단위로 근사)
+    var holidayActive = state.includeHoliday && over15;
+    var holidayHours = holidayActive ? (Math.min(weeklyHours, 40) / 40) * 8 : 0;
+    var weeklyWorkPay = Math.round(weeklyHours * hourly);
+    var holidayPay = Math.round(holidayHours * hourly);
+    var weekPay = weeklyWorkPay + holidayPay;
+
+    var totalWeeklyHours = weeklyHours + holidayHours;
+    var monthlyHours = Math.round(totalWeeklyHours * WEEKS_PER_MONTH);
+    var holidayMonthlyHours = totalWeeklyHours > 0 ? Math.round(monthlyHours * (holidayHours / totalWeeklyHours)) : 0;
+    var baseMonthlyHours = monthlyHours - holidayMonthlyHours;
+
+    var monthlyGross = Math.round(monthlyHours * hourly);
+    var baseMonthlyPay = Math.round(baseMonthlyHours * hourly);
+    var holidayMonthlyPay = monthlyGross - baseMonthlyPay;
+
+    // 공제 계산
+    var deduct = state.deduct;
+    var ded = { pension: 0, health: 0, care: 0, emp: 0, income: 0, local: 0, total: 0, pensionBase: 0, pensionClamped: false };
+    if (deduct === 'insurance') {
+      ded.pensionBase = clamp(monthlyGross, PENSION_MIN_BASE, PENSION_MAX_BASE);
+      ded.pensionClamped = monthlyGross < PENSION_MIN_BASE || monthlyGross > PENSION_MAX_BASE;
+      ded.pension = floor10(ded.pensionBase * PENSION_RATE);
+      ded.health = floor10(monthlyGross * HEALTH_RATE);
+      ded.care = floor10(ded.health * CARE_RATIO);
+      ded.emp = floor10(monthlyGross * EMP_RATE);
+      ded.total = ded.pension + ded.health + ded.care + ded.emp;
+    } else if (deduct === 'freelance') {
+      ded.income = floor10(monthlyGross * FREELANCE_INCOME_RATE);
+      ded.local = floor10(ded.income * FREELANCE_LOCAL_RATE);
+      ded.total = ded.income + ded.local;
+    }
+    var monthlyNet = monthlyGross - ded.total;
+
+    return {
+      hourly: hourly, daily: daily, days: days,
+      weeklyHours: weeklyHours, over15: over15, holidayActive: holidayActive,
+      holidayHours: holidayHours, weeklyWorkPay: weeklyWorkPay, holidayPay: holidayPay, weekPay: weekPay,
+      monthlyHours: monthlyHours, baseMonthlyHours: baseMonthlyHours, holidayMonthlyHours: holidayMonthlyHours,
+      monthlyGross: monthlyGross, baseMonthlyPay: baseMonthlyPay, holidayMonthlyPay: holidayMonthlyPay,
+      deduct: deduct, ded: ded, monthlyNet: monthlyNet
+    };
+  }
+
+  /* ---------- render ---------- */
+  function setRangeFill(input){
+    var min = Number(input.min || 0), max = Number(input.max || 100);
+    var p = max > min ? ((Number(input.value) - min) / (max - min)) * 100 : 0;
+    input.style.setProperty('--p', p.toFixed(2) + '%');
+  }
+
+  function render(){
+    var r = calculate();
+    var hourly = r.hourly;
+
+    // ---- inputs ----
+    var hourlyRange = $('hourlyRange');
+    var rangeMin = Number(hourlyRange.min), rangeMax = Number(hourlyRange.max);
+    hourlyRange.value = clamp(hourly, rangeMin, rangeMax);
+    setRangeFill(hourlyRange);
+    if (document.activeElement !== $('hourlyNum')) $('hourlyNum').value = fmt(hourly);
+
+    var diff = hourly - MIN_WAGE;
+    var diffBox = $('minDiffBox'), diffEl = $('minDiff');
+    diffBox.className = 'in-total' + (diff < 0 ? ' under' : (diff > 0 ? ' over' : ''));
+    diffEl.textContent = diff === 0 ? '최저시급과 동일' : (diff > 0 ? '+' + fmt(diff) + '원' : fmt(diff) + '원');
+    $('hourlyField').className = 'num-field' + (diff < 0 ? ' bad' : '');
+
+    var chips = document.querySelectorAll('.q-chip[data-hourly]');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute('aria-pressed', Number(chips[i].getAttribute('data-hourly')) === hourly ? 'true' : 'false');
+    }
+
+    var dailyRange = $('dailyRange');
+    dailyRange.value = state.dailyHours;
+    setRangeFill(dailyRange);
+    $('dailyOut').textContent = fmtHours(state.dailyHours) + '시간';
+    $('dailyTotal').textContent = fmtHours(state.dailyHours) + '시간';
+
+    var dayBtns = document.querySelectorAll('.day-btn[data-days]');
+    for (var j = 0; j < dayBtns.length; j++) {
+      dayBtns[j].setAttribute('aria-pressed', Number(dayBtns[j].getAttribute('data-days')) === state.days ? 'true' : 'false');
+    }
+    $('daysTotal').textContent = state.days + '일';
+
+    // 주 근무시간 안내
+    var conv = $('hoursConv');
+    if (!r.over15) {
+      conv.className = 'conv warn';
+      conv.innerHTML = '주 ' + fmtHours(r.weeklyHours) + '시간 근무 → 주 15시간 미만이라 <b>주휴수당이 발생하지 않아요</b>.';
+    } else if (!state.includeHoliday) {
+      conv.className = 'conv';
+      conv.innerHTML = '주 ' + fmtHours(r.weeklyHours) + '시간 근무 → 주휴수당을 빼고 계산 중이에요.';
+    } else {
+      conv.className = 'conv';
+      conv.innerHTML = '주 ' + fmtHours(r.weeklyHours) + '시간 근무 → 주휴 ' + fmtHours(r.holidayHours) + '시간 · 주휴수당 <b>' + won(r.holidayPay) + '</b> 대상이에요.';
+    }
+
+    $('holidayToggle').checked = state.includeHoliday;
+
+    var segBtns = document.querySelectorAll('#deductSeg button[data-deduct]');
+    for (var k = 0; k < segBtns.length; k++) {
+      segBtns[k].setAttribute('aria-checked', segBtns[k].getAttribute('data-deduct') === state.deduct ? 'true' : 'false');
+    }
+    $('deductNote').innerHTML = DEDUCT_NOTE[state.deduct];
+
+    // ---- report: 최저임금 상태 ----
+    var mwBox = $('minWageBox'), mwIco = $('minWageIco'), mwTitle = $('minWageTitle'), mwDesc = $('minWageDesc');
+    if (diff < 0) {
+      mwBox.className = 'minwage warn';
+      mwIco.textContent = '!';
+      mwTitle.textContent = '2026년 최저시급 미달 — ' + fmt(-diff) + '원 부족';
+      mwDesc.textContent = '2026년 최저시급은 10,320원이에요. 시급을 10,320원 이상으로 올려 받아야 하고, 차액은 청구할 수 있어요.';
+    } else if (diff === 0) {
+      mwBox.className = 'minwage ok';
+      mwIco.textContent = '✓';
+      mwTitle.textContent = '2026년 최저시급 충족';
+      mwDesc.textContent = '입력한 시급 10,320원은 2026년 최저시급과 같아요. 주휴수당은 이 시급과 별도로 계산돼요.';
+    } else {
+      mwBox.className = 'minwage ok';
+      mwIco.textContent = '✓';
+      mwTitle.textContent = '2026년 최저시급보다 +' + fmt(diff) + '원 높아요';
+      mwDesc.textContent = '2026년 최저시급 10,320원 이상을 받고 있어요.';
+    }
+
+    // ---- report: totals ----
+    $('monthHourLabel').textContent = r.monthlyHours + '시간 기준';
+    $('monthGross').innerHTML = fmt(r.monthlyGross) + '<small>원</small>';
+    $('weekPay').innerHTML = fmt(r.weekPay) + '<small>원</small>';
+    $('holidayPay').innerHTML = fmt(r.holidayPay) + '<small>원</small>';
+    $('holidayHourLabel').textContent = r.holidayHours > 0 ? fmtHours(r.holidayHours) + '시간 분' : '해당 없음';
+
+    var netLabel = { none: '공제 없음 · 세전과 동일', insurance: '4대보험 공제 후', freelance: '3.3% 원천징수 후' }[state.deduct];
+    $('netLabel').textContent = netLabel;
+    $('monthNet').innerHTML = fmt(r.monthlyNet) + '<small>원</small>';
+
+    // ---- payslip ----
+    $('slipGross').textContent = fmt(r.monthlyGross);
+    $('slipBaseHours').textContent = fmtHours(r.baseMonthlyHours) + '시간';
+    $('slipBase').textContent = won(r.baseMonthlyPay);
+    $('slipHolidayHours').textContent = fmtHours(r.holidayMonthlyHours) + '시간';
+    $('slipHoliday').textContent = won(r.holidayMonthlyPay);
+
+    var slip = $('payslip');
+    slip.setAttribute('data-mode', state.deduct);
+    var modeRows = slip.querySelectorAll('[data-mode]');
+    for (var m = 0; m < modeRows.length; m++) {
+      modeRows[m].hidden = modeRows[m].getAttribute('data-mode') !== state.deduct;
+    }
+    $('slipPension').textContent = '-' + won(r.ded.pension);
+    $('slipHealth').textContent = '-' + won(r.ded.health);
+    $('slipCare').textContent = '-' + won(r.ded.care);
+    $('slipEmp').textContent = '-' + won(r.ded.emp);
+    $('slipIncomeTax').textContent = '-' + won(r.ded.income);
+    $('slipLocalTax').textContent = '-' + won(r.ded.local);
+    $('slipNet').textContent = won(r.monthlyNet);
+
+    // ---- 주휴수당 안내 문구 ----
+    var note = $('holidayNote');
+    var noteText = '';
+    if (!r.over15) {
+      noteText = '주 소정근로시간이 ' + fmtHours(r.weeklyHours) + '시간으로 15시간 미만이라(4주 평균 기준) 근로기준법상 주휴수당이 발생하지 않아요.';
+    } else if (!state.includeHoliday) {
+      noteText = '주휴수당을 빼고 계산했어요. 주 15시간 이상·1주 개근이라면 주휴수당 ' + won(Math.round((Math.min(r.weeklyHours, 40) / 40) * 8 * hourly)) + '(주 ' + fmtHours((Math.min(r.weeklyHours, 40) / 40) * 8) + '시간)을 따로 받을 수 있어요.';
+    }
+    if (noteText) { note.hidden = false; note.textContent = noteText; }
+    else { note.hidden = true; note.textContent = ''; }
+
+    // ---- mini bar ----
+    $('miniNet').textContent = won(r.monthlyNet);
+    $('miniWeek').textContent = won(r.weekPay);
+
+    saveState();
+  }
+
+  /* ---------- input bindings ---------- */
+  var hourlyNum = $('hourlyNum');
+  hourlyNum.addEventListener('input', function(){
+    var digits = hourlyNum.value.replace(/[^\d]/g, '');
+    var v = digits === '' ? 0 : Number(digits);
+    state.hourly = clamp(v, LIMITS.hourly[0], LIMITS.hourly[1]);
+    render();
+    var formatted = digits === '' ? '' : fmt(clamp(v, 0, 100000));
+    if (formatted !== hourlyNum.value) {
+      var pos = hourlyNum.selectionStart;
+      hourlyNum.value = formatted;
+      try { hourlyNum.setSelectionRange(pos, pos); } catch (e) {}
+    }
+  });
+  hourlyNum.addEventListener('blur', function(){
+    if (!state.hourly || state.hourly < 1) state.hourly = DEFAULTS.hourly;
+    hourlyNum.value = fmt(state.hourly);
+    render();
+  });
+  hourlyNum.addEventListener('focus', function(){ hourlyNum.select(); });
+
+  $('hourlyRange').addEventListener('input', function(){
+    state.hourly = Number(this.value);
+    render();
+  });
+
+  var quickChips = document.querySelectorAll('.q-chip[data-hourly]');
+  for (var qi = 0; qi < quickChips.length; qi++) {
+    quickChips[qi].addEventListener('click', function(){
+      state.hourly = Number(this.getAttribute('data-hourly'));
+      render();
+    });
+  }
+
+  $('dailyRange').addEventListener('input', function(){
+    state.dailyHours = Number(this.value);
+    render();
+  });
+
+  var dayBtns = document.querySelectorAll('.day-btn[data-days]');
+  for (var di = 0; di < dayBtns.length; di++) {
+    dayBtns[di].addEventListener('click', function(){
+      state.days = Number(this.getAttribute('data-days'));
+      render();
+    });
+  }
+
+  $('holidayToggle').addEventListener('change', function(){
+    state.includeHoliday = this.checked;
+    render();
+  });
+
+  $('deductSeg').addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('button[data-deduct]') : null;
+    if (!btn) return;
+    state.deduct = btn.getAttribute('data-deduct');
+    render();
+  });
+
+  $('resetBtn').addEventListener('click', function(){
+    state.hourly = DEFAULTS.hourly;
+    state.dailyHours = DEFAULTS.dailyHours;
+    state.days = DEFAULTS.days;
+    state.includeHoliday = DEFAULTS.includeHoliday;
+    state.deduct = DEFAULTS.deduct;
+    $('hourlyNum').value = fmt(state.hourly);
+    render();
+    toast('2026 최저시급 기본값으로 되돌렸어요');
+  });
+
+  $('miniBar').addEventListener('click', function(){
+    var r = $('report');
+    if (r) r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  /* ---------- copy summary ---------- */
+  function buildSummary(){
+    var r = calculate();
+    var deductName = { none: '공제 없음', insurance: '4대보험 공제', freelance: '3.3% 원천징수' }[state.deduct];
+    var diff = state.hourly - MIN_WAGE;
+    var mw = diff < 0 ? ('최저시급 미달 (' + fmt(-diff) + '원 부족)') : (diff === 0 ? '2026 최저시급 충족' : ('2026 최저시급 +' + fmt(diff) + '원'));
+    var lines = [
+      '[꿀.zip 알바 시급·주휴수당 계산기]',
+      '시급 ' + fmt(state.hourly) + '원 · 1일 ' + fmtHours(state.dailyHours) + '시간 · 주 ' + state.days + '일 (주 ' + fmtHours(r.weeklyHours) + '시간)',
+      '· 예상 주급: ' + won(r.weekPay) + ' (세전)',
+      '· 주휴수당: ' + won(r.holidayPay) + (r.holidayHours > 0 ? ' (' + fmtHours(r.holidayHours) + '시간)' : ' (해당 없음)'),
+      '· 월급 세전: ' + won(r.monthlyGross) + ' (' + r.monthlyHours + '시간 기준)',
+      '· 월급 세후 추정(' + deductName + '): ' + won(r.monthlyNet),
+      '· ' + mw,
+      '※ 입력값 기준 단순 추정 · ggulzip.kr/tools/alba/'
+    ];
+    return lines.join('\n');
+  }
+
+  $('copyBtn').addEventListener('click', function(){
+    var text = buildSummary();
+    function done(){ toast('계산 결과를 복사했어요'); }
+    function fail(){ toast('복사가 안 되면 결과를 길게 눌러 복사해 주세요'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text) ? done() : fail(); });
+    } else {
+      fallbackCopy(text) ? done() : fail();
+    }
+  });
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      ta.remove();
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  var toastTimer = null;
+  function toast(msg){
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- init ---------- */
+  render();
+})();
+</script>
+</body>
+</html>
