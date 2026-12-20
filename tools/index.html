@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>꿀.zip 새는 돈 체크 계산기 | 고정비·습관 지출 1년 새는 돈 계산</title>
+<meta name="description" content="OTT 구독, 배달·야식, 카페·편의점, 통신비, 충동 쇼핑까지. 월 고정비와 습관 지출을 입력하면 1년 새는 돈과 30% 절약 시뮬레이션을 바로 계산해 드려요. 로그인 없이 브라우저에서만 저장됩니다." />
+<meta name="keywords" content="새는 돈 계산기, 고정비 계산기, 자취생 지출, 대학생 고정비, 구독 정리, 알뜰폰 비교, 배달비 계산, 절약 계산기, 꿀.zip" />
+<meta name="author" content="꿀.zip" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#12b886" />
+<meta name="color-scheme" content="light" />
+<link rel="canonical" href="https://ggulzip.github.io/tools/" />
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="꿀.zip" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="꿀.zip 새는 돈 체크 계산기 | 내 고정비·습관 지출, 1년이면 얼마일까?" />
+<meta property="og:description" content="OTT·배달·카페·통신비·충동 쇼핑을 슬라이더로 움직이면 월·연 새는 돈과 절약 시뮬레이션이 바로 나와요. 결과 카드 PNG 저장·공유까지." />
+<meta property="og:url" content="https://ggulzip.github.io/tools/" />
+<meta property="og:image" content="https://ggulzip.github.io/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="꿀.zip 새는 돈 체크 계산기" />
+<meta name="twitter:description" content="내 고정비·습관 지출, 1년이면 얼마일까? 슬라이더로 바로 계산해 보세요." />
+<meta name="twitter:image" content="https://ggulzip.github.io/assets/og-image.png" />
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://ggulzip.github.io/tools/#app",
+      "name": "꿀.zip 새는 돈 체크 계산기",
+      "url": "https://ggulzip.github.io/tools/",
+      "description": "OTT 구독, 배달·야식, 카페·편의점, 통신비, 충동 쇼핑을 입력해 월·연 고정비와 절약 시뮬레이션을 계산하는 무료 도구",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": { "@type": "Organization", "name": "꿀.zip", "url": "https://ggulzip.github.io/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "오늘의 알짜 혜택 모음", "item": "https://ggulzip.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "꿀.zip 새는 돈 체크 계산기", "item": "https://ggulzip.github.io/tools/" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#f4faf6; --surface:#fff; --surface-2:#f2f8f5;
+    --ink:#10241c; --ink-2:#31463d; --muted:#667c72;
+    --line:#e1eee7; --line-strong:#cbe2d8;
+    --mint:#12b886; --mint-dark:#0a7a58; --mint-soft:#e0f7ee;
+    --red:#e8462f; --red-soft:#ffefec;
+    --gold:#f5a300; --gold-soft:#fff5e0;
+    --night:#131313; --night-2:#1c1a16; --night-line:rgba(255,194,26,.22);
+    --night-gold:#ffc21a; --night-gold-2:#ffe08a; --night-cream:#fff6e2; --night-muted:#a79f8e;
+    --night-coral:#ff5a45;
+    --shadow:0 1px 2px rgba(16,36,28,.04), 0 8px 24px rgba(16,36,28,.06);
+    --shadow-hover:0 2px 4px rgba(16,36,28,.05), 0 16px 34px rgba(16,36,28,.12);
+    --radius:18px; --max:640px; --topbar:56px;
+    --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:calc(var(--topbar) + 12px); -webkit-text-size-adjust:100%}
+  body{
+    margin:0; font-family:var(--font); color:var(--ink); line-height:1.5; letter-spacing:-.01em;
+    background:
+      radial-gradient(1200px 420px at 50% -160px, #e3f7ee 0%, rgba(227,247,238,0) 70%),
+      var(--bg);
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(86px + env(safe-area-inset-bottom));
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  a{color:inherit; text-decoration:none}
+  button{font-family:inherit; letter-spacing:inherit}
+  input{font-family:inherit; letter-spacing:inherit}
+  :focus-visible{outline:2px solid var(--mint); outline-offset:2px; border-radius:8px}
+  .wrap{width:100%; max-width:var(--max); margin:0 auto; padding:0 16px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:60; height:var(--topbar);
+    display:flex; align-items:center;
+    background:rgba(244,250,246,.88); backdrop-filter:saturate(180%) blur(12px);
+    -webkit-backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{display:flex; align-items:center; gap:10px; width:100%; max-width:var(--max); margin:0 auto; padding:0 16px}
+  .brand{display:inline-flex; align-items:center; gap:9px; min-width:0}
+  .brand-mark{
+    width:32px; height:32px; flex:0 0 auto; display:grid; place-items:center;
+    background:var(--night); color:var(--night-gold);
+    border:1px solid #2c2618; border-radius:10px;
+    font-size:15px; font-weight:900; letter-spacing:-.04em;
+    box-shadow:0 2px 8px rgba(19,19,19,.18);
+  }
+  .brand-text{display:flex; flex-direction:column; line-height:1.15; min-width:0}
+  .brand-name{font-size:15px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .brand-sub{font-size:10.5px; font-weight:800; color:#a36a00; letter-spacing:.06em}
+  .home-link{
+    margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center; gap:4px;
+    font-size:12.5px; font-weight:800; color:var(--ink-2);
+    background:var(--surface); border:1px solid var(--line-strong);
+    padding:7px 11px; border-radius:999px; letter-spacing:-.01em;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:20px 0 4px}
+  .kicker{margin:0 0 7px; font-size:11.5px; font-weight:800; letter-spacing:.1em; color:#a36a00}
+  .hero h1{margin:0; font-size:27px; line-height:1.22; letter-spacing:-.035em; font-weight:900; word-break:keep-all}
+  .hero h1 em{font-style:normal; color:var(--mint-dark)}
+  .hero-lead{margin:9px 0 0; font-size:13.5px; color:var(--muted); font-weight:600; word-break:keep-all}
+  .privacy{
+    display:flex; align-items:center; gap:6px; margin:12px 0 0;
+    font-size:11.5px; font-weight:700; color:var(--mint-dark);
+    background:var(--mint-soft); border:1px solid #c5eedd; border-radius:999px;
+    padding:6px 11px; width:fit-content; max-width:100%; line-height:1.4;
+  }
+  .privacy svg{flex:0 0 auto}
+
+  /* ---------- report (dark gold card) ---------- */
+  .report{
+    position:relative; margin:16px 0 0; padding:18px 16px 16px;
+    color:var(--night-cream);
+    background:
+      radial-gradient(420px 220px at 100% 0%, rgba(255,194,26,.16), rgba(255,194,26,0) 70%),
+      radial-gradient(300px 200px at 0% 100%, rgba(255,90,69,.10), rgba(255,90,69,0) 70%),
+      var(--night);
+    border:1px solid #2a2519; border-radius:22px;
+    box-shadow:0 18px 40px rgba(19,19,19,.24), 0 2px 0 rgba(255,255,255,.04) inset;
+    overflow:hidden;
+  }
+  .report::before{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background-image:radial-gradient(rgba(255,194,26,.10) 1px, transparent 1px);
+    background-size:18px 18px; opacity:.55;
+  }
+  .report > *{position:relative}
+  .report-top{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:14px}
+  .report-badge{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:11px; font-weight:800; letter-spacing:.04em; color:var(--night-gold);
+    border:1px solid var(--night-line); border-radius:999px; padding:4px 10px;
+    background:rgba(255,194,26,.06);
+  }
+  .report-brand{font-size:11px; font-weight:800; letter-spacing:.06em; color:#7e765f}
+  .totals{display:grid; gap:10px}
+  .total-row{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:12px 14px; border-radius:15px;
+    background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.07);
+  }
+  .total-row.primary{background:rgba(255,194,26,.07); border-color:var(--night-line)}
+  .total-lbl{flex:0 0 auto; font-size:12px; font-weight:800; color:var(--night-muted); letter-spacing:.01em}
+  .total-num{
+    font-variant-numeric:tabular-nums; font-feature-settings:"tnum";
+    font-size:23px; font-weight:900; letter-spacing:-.04em; color:#fff; line-height:1.15; text-align:right;
+  }
+  .total-num small{font-size:14px; font-weight:800; margin-left:2px; letter-spacing:-.01em}
+  .total-row.primary .total-num{font-size:30px; color:var(--night-gold)}
+  @media (min-width:420px){
+    .total-row.primary .total-num{font-size:33px}
+    .total-num{font-size:25px}
+  }
+
+  /* savings simulator */
+  .save{
+    margin-top:12px; padding:13px 14px 14px; border-radius:15px;
+    background:linear-gradient(180deg, rgba(255,90,69,.12), rgba(255,90,69,.05));
+    border:1px solid rgba(255,90,69,.28);
+  }
+  .save-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px}
+  .save-head label{font-size:12px; font-weight:800; color:#ffb3a8; letter-spacing:.01em}
+  .save-head output{
+    font-variant-numeric:tabular-nums; font-size:14px; font-weight:900; color:#fff;
+    background:var(--night-coral); border-radius:999px; padding:2px 10px; min-width:52px; text-align:center;
+  }
+  .save-msg{margin:10px 0 0; font-size:15px; font-weight:800; line-height:1.45; color:#fff; letter-spacing:-.02em}
+  .save-msg b{font-weight:900; color:var(--night-gold); font-variant-numeric:tabular-nums; font-size:17px; letter-spacing:-.03em}
+  .save-sub{margin:4px 0 0; font-size:11.5px; font-weight:600; color:#c9b8a8; font-variant-numeric:tabular-nums}
+
+  /* range inputs */
+  input[type=range]{
+    -webkit-appearance:none; appearance:none; width:100%; height:28px; margin:0; padding:0;
+    background:transparent; cursor:pointer; touch-action:pan-y;
+  }
+  input[type=range]::-webkit-slider-runnable-track{
+    height:8px; border-radius:999px;
+    background:linear-gradient(90deg, var(--fill,var(--mint)) 0 var(--p,0%), var(--track,#dcebe4) var(--p,0%) 100%);
+  }
+  input[type=range]::-moz-range-track{height:8px; border-radius:999px; background:var(--track,#dcebe4)}
+  input[type=range]::-moz-range-progress{height:8px; border-radius:999px; background:var(--fill,var(--mint))}
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none; appearance:none; width:24px; height:24px; margin-top:-8px;
+    border-radius:50%; background:#fff; border:3px solid var(--fill,var(--mint));
+    box-shadow:0 2px 6px rgba(16,36,28,.22);
+  }
+  input[type=range]::-moz-range-thumb{
+    width:20px; height:20px; border-radius:50%; background:#fff; border:3px solid var(--fill,var(--mint));
+    box-shadow:0 2px 6px rgba(16,36,28,.22);
+  }
+  .report input[type=range]{--fill:var(--night-gold); --track:rgba(255,255,255,.14)}
+  .report input[type=range]::-webkit-slider-thumb{border-color:var(--night-gold); background:#fffdf5}
+  .report input[type=range]:focus-visible{outline-color:var(--night-gold)}
+
+  /* category bars */
+  .bars{margin-top:14px; padding-top:13px; border-top:1px dashed rgba(255,255,255,.12); display:grid; gap:9px}
+  .bar-row{display:grid; grid-template-columns:1fr auto; gap:3px 8px; align-items:center}
+  .bar-top{display:flex; align-items:baseline; justify-content:space-between; gap:8px}
+  .bar-name{font-size:12px; font-weight:800; color:#e9e0cc}
+  .bar-val{font-size:12px; font-weight:800; color:#fff; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .bar-val em{font-style:normal; color:var(--night-muted); font-weight:700; margin-left:4px; font-size:11px}
+  .bar-track{grid-column:1 / -1; height:7px; border-radius:999px; background:rgba(255,255,255,.08); overflow:hidden}
+  .bar-fill{height:100%; width:0; border-radius:999px; background:var(--c,#ffc21a); transition:width .28s ease}
+
+  /* report actions */
+  .report-actions{display:grid; grid-template-columns:1fr; gap:8px; margin-top:14px}
+  .btn-gold{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    min-height:48px; border:0; border-radius:13px; cursor:pointer;
+    font-size:15px; font-weight:900; letter-spacing:-.02em; color:#1b1508;
+    background:linear-gradient(180deg, #ffd257, #ffbe0f);
+    box-shadow:0 6px 16px rgba(255,194,26,.22), 0 1px 0 rgba(255,255,255,.5) inset;
+    transition:transform .06s, filter .16s;
+  }
+  .btn-gold:hover{filter:brightness(1.04)}
+  .btn-gold:active{transform:scale(.988)}
+  .report-foot{margin:9px 0 0; text-align:center; font-size:11px; font-weight:600; color:#8d8572}
+
+  /* card preview */
+  .preview-wrap{margin-top:14px; padding-top:13px; border-top:1px dashed rgba(255,255,255,.12)}
+  .preview-cap{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 0 8px; font-size:11.5px; font-weight:800; color:var(--night-muted)}
+  .preview-cap span:last-child{font-weight:600; color:#7e765f}
+  .preview-img{
+    display:block; width:100%; height:auto; border-radius:14px;
+    border:1px solid rgba(255,255,255,.1); background:#0d0d0d;
+  }
+
+  /* ---------- inputs ---------- */
+  .sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:10px; margin:26px 0 0}
+  .sec-head h2{margin:0; font-size:19px; font-weight:900; letter-spacing:-.03em}
+  .sec-desc{margin:6px 0 0; font-size:12.5px; color:var(--muted); font-weight:600; line-height:1.55}
+  .reset{
+    flex:0 0 auto; border:1px solid var(--line-strong); background:var(--surface); color:var(--ink-2);
+    font-size:12px; font-weight:800; padding:6px 10px; border-radius:999px; cursor:pointer;
+  }
+  .reset:hover{border-color:var(--mint); color:var(--mint-dark)}
+  .inputs{display:grid; gap:10px; margin-top:12px}
+  .in-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:14px 14px 13px;
+  }
+  .in-head{display:flex; align-items:center; gap:10px}
+  .in-ico{
+    flex:0 0 auto; width:38px; height:38px; border-radius:12px; display:grid; place-items:center;
+    background:var(--mint-soft); color:var(--mint-dark); border:1px solid #cdf0e0;
+  }
+  .in-ico svg{display:block}
+  .in-title{min-width:0; flex:1 1 auto}
+  .in-title h3{margin:0; font-size:14.5px; font-weight:900; letter-spacing:-.02em; line-height:1.3}
+  .in-title p{margin:1px 0 0; font-size:11.5px; color:var(--muted); font-weight:600; line-height:1.4}
+  .in-total{
+    flex:0 0 auto; text-align:right; font-variant-numeric:tabular-nums;
+    font-size:15px; font-weight:900; letter-spacing:-.03em; color:var(--ink); line-height:1.2;
+  }
+  .in-total small{display:block; font-size:10.5px; font-weight:800; color:var(--muted); letter-spacing:0}
+  .field{margin-top:11px}
+  .field-top{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:2px}
+  .field label{font-size:12px; font-weight:800; color:var(--ink-2)}
+  .field-out{
+    font-variant-numeric:tabular-nums; font-size:12.5px; font-weight:900; color:var(--mint-dark);
+    background:var(--mint-soft); border-radius:999px; padding:2px 9px; white-space:nowrap;
+  }
+  .num-field{
+    display:inline-flex; align-items:center; gap:3px;
+    background:var(--surface-2); border:1px solid var(--line-strong); border-radius:10px;
+    padding:0 9px; height:34px;
+  }
+  .num-field:focus-within{border-color:var(--mint); box-shadow:0 0 0 3px rgba(18,184,134,.14)}
+  .num-field input{
+    width:82px; border:0; background:transparent; outline:none; text-align:right;
+    font-size:14px; font-weight:900; color:var(--ink); font-variant-numeric:tabular-nums; letter-spacing:-.02em;
+    padding:0; -moz-appearance:textfield;
+  }
+  .num-field span{font-size:12px; font-weight:800; color:var(--muted)}
+  .conv{
+    margin:9px 0 0; padding:8px 10px; border-radius:11px;
+    background:var(--surface-2); border:1px dashed var(--line-strong);
+    font-size:12px; font-weight:700; color:var(--ink-2); line-height:1.5; font-variant-numeric:tabular-nums;
+  }
+  .conv b{font-weight:900; color:var(--mint-dark)}
+  .compare{
+    margin:9px 0 0; padding:8px 10px; border-radius:11px;
+    background:var(--gold-soft); border:1px solid #f6e3bd;
+    font-size:12px; font-weight:700; color:#7a5b18; line-height:1.55; font-variant-numeric:tabular-nums;
+  }
+  .compare b{font-weight:900; color:#8f4a00}
+  .compare.ok{background:var(--mint-soft); border-color:#c5eedd; color:var(--mint-dark)}
+  .compare.ok b{color:var(--mint-dark)}
+
+  /* ---------- tips + deals ---------- */
+  .tips{margin-top:30px}
+  .tips h2{margin:0; font-size:19px; font-weight:900; letter-spacing:-.03em}
+  .tip-list{display:grid; gap:8px; margin:12px 0 0; padding:0; list-style:none}
+  .tip-list li{
+    display:flex; align-items:flex-start; gap:10px;
+    background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:11px 12px;
+    box-shadow:0 1px 2px rgba(16,36,28,.03);
+  }
+  .tip-num{
+    flex:0 0 auto; width:22px; height:22px; border-radius:7px; display:grid; place-items:center;
+    background:var(--night); color:var(--night-gold); font-size:11.5px; font-weight:900; margin-top:1px;
+  }
+  .tip-list strong{display:block; font-size:13px; font-weight:900; letter-spacing:-.02em}
+  .tip-list span{display:block; font-size:12px; color:var(--muted); font-weight:600; line-height:1.5; margin-top:1px}
+  .deals-cta{
+    display:flex; align-items:center; gap:12px; margin-top:12px;
+    background:var(--surface); border:1px solid var(--line-strong); border-left:4px solid var(--gold);
+    border-radius:16px; padding:13px 14px; box-shadow:var(--shadow);
+    transition:transform .16s, box-shadow .16s, border-color .16s;
+  }
+  .deals-cta:hover{transform:translateY(-2px); box-shadow:var(--shadow-hover); border-color:var(--gold)}
+  .deals-ico{flex:0 0 auto; width:40px; height:40px; display:grid; place-items:center; font-size:19px; background:var(--gold-soft); border-radius:12px}
+  .deals-body{min-width:0; flex:1 1 auto; display:flex; flex-direction:column; gap:2px}
+  .deals-body strong{font-size:14.5px; font-weight:900; letter-spacing:-.02em}
+  .deals-body small{font-size:12px; color:var(--muted); font-weight:600}
+  .deals-go{
+    flex:0 0 auto; width:28px; height:28px; display:grid; place-items:center;
+    border-radius:50%; background:var(--night); color:var(--night-gold); font-size:15px; font-weight:800;
+  }
+  .disclosure{
+    margin:10px 0 0; padding:10px 12px; font-size:11.5px; line-height:1.55; color:#7a6a4a;
+    background:var(--gold-soft); border:1px solid #f6e3bd; border-radius:12px; font-weight:600;
+  }
+  .home-cta{
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    margin-top:10px; min-height:46px; border-radius:13px;
+    border:1px solid var(--line-strong); background:var(--surface);
+    font-size:13.5px; font-weight:900; color:var(--ink-2); letter-spacing:-.02em;
+  }
+  .home-cta:hover{border-color:var(--mint); color:var(--mint-dark)}
+
+  /* ---------- article ---------- */
+  .guide{
+    margin-top:30px; padding:20px 16px 18px;
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow);
+  }
+  .guide-kicker{margin:0 0 6px; font-size:11px; font-weight:800; letter-spacing:.1em; color:#a36a00}
+  .guide h2{margin:0; font-size:21px; line-height:1.32; font-weight:900; letter-spacing:-.035em}
+  .guide-lead{margin:10px 0 0; font-size:13.5px; color:var(--ink-2); font-weight:600; line-height:1.7}
+  .guide-list{list-style:none; margin:16px 0 0; padding:0; display:grid; gap:16px; counter-reset:none}
+  .guide-list li{padding-top:15px; border-top:1px solid var(--line)}
+  .guide-list h3{display:flex; align-items:center; gap:8px; margin:0; font-size:15.5px; font-weight:900; letter-spacing:-.03em; line-height:1.35}
+  .guide-list h3 span{
+    flex:0 0 auto; width:24px; height:24px; border-radius:8px; display:grid; place-items:center;
+    background:var(--night); color:var(--night-gold); font-size:12px; font-weight:900;
+  }
+  .guide-list p{margin:7px 0 0; font-size:13.5px; line-height:1.78; color:var(--ink-2); font-weight:500}
+  .guide-note{
+    margin:18px 0 0; padding:12px 13px; border-radius:13px;
+    background:var(--surface-2); border:1px dashed var(--line-strong);
+    font-size:12px; line-height:1.7; color:var(--muted); font-weight:600;
+  }
+
+  /* ---------- footer ---------- */
+  .site-foot{
+    margin-top:30px; padding:22px 16px calc(26px + env(safe-area-inset-bottom));
+    border-top:1px solid var(--line); background:var(--surface);
+  }
+  .foot-inner{width:100%; max-width:var(--max); margin:0 auto; display:grid; gap:10px}
+  .foot-brand{display:flex; align-items:center; gap:8px; font-size:14px; font-weight:900; letter-spacing:-.02em}
+  .foot-brand .brand-mark{width:26px; height:26px; border-radius:8px; font-size:12.5px}
+  .foot-links{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12.5px; font-weight:700; color:var(--mint-dark)}
+  .foot-links a:hover{text-decoration:underline}
+  .foot-note{margin:0; font-size:11.5px; line-height:1.7; color:#82958c; font-weight:500}
+  .foot-copy{margin:0; font-size:11px; color:#9aa8a0; font-weight:600}
+
+  /* ---------- sticky mini bar ---------- */
+  .mini-bar{
+    position:fixed; left:50%; bottom:calc(12px + env(safe-area-inset-bottom)); transform:translateX(-50%);
+    z-index:70; width:calc(100% - 24px); max-width:616px;
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:10px 14px; border-radius:16px; border:1px solid #2a2519; cursor:pointer;
+    color:var(--night-cream); background:rgba(19,19,19,.94);
+    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+    box-shadow:0 10px 28px rgba(19,19,19,.28);
+    text-align:left;
+  }
+  .mini-item{display:flex; flex-direction:column; line-height:1.15; min-width:0}
+  .mini-item small{font-size:10.5px; font-weight:800; color:var(--night-muted); letter-spacing:.01em}
+  .mini-item strong{font-size:15.5px; font-weight:900; letter-spacing:-.03em; color:#fff; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .mini-item.year strong{color:var(--night-gold)}
+  .mini-arrow{flex:0 0 auto; font-size:12px; font-weight:800; color:var(--night-gold)}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed; left:50%; bottom:calc(84px + env(safe-area-inset-bottom)); transform:translate(-50%, 8px);
+    z-index:80; padding:10px 16px; border-radius:999px;
+    background:var(--ink); color:#fff; font-size:12.5px; font-weight:800;
+    box-shadow:0 8px 24px rgba(16,36,28,.3); opacity:0; pointer-events:none;
+    transition:opacity .2s, transform .2s; max-width:calc(100% - 40px); text-align:center;
+  }
+  .toast.show{opacity:1; transform:translate(-50%, 0)}
+
+  .noscript{margin:14px 0 0; padding:12px 14px; border-radius:13px; background:var(--gold-soft); border:1px solid #f6e3bd; font-size:12.5px; font-weight:700; color:#7a5b18; line-height:1.6}
+</style>
+</head>
+<body>
+<a class="skip-link sr-only" href="#main">본문으로 바로가기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="https://ggulzip.github.io/" aria-label="꿀.zip — 혜택 모음 홈으로">
+      <span class="brand-mark" aria-hidden="true">꿀</span>
+      <span class="brand-text">
+        <span class="brand-name">꿀.zip 새는 돈 체크</span>
+        <span class="brand-sub">SPENDING CHECK</span>
+      </span>
+    </a>
+    <a class="home-link" href="https://ggulzip.github.io/">혜택 모음 ↗</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="hero" aria-labelledby="pageTitle">
+    <p class="kicker">GGUL.ZIP MONEY CHECK</p>
+    <h1 id="pageTitle">꿀.zip <em>새는 돈 체크</em> 계산기</h1>
+    <p class="hero-lead">내 고정비·습관 지출, 1년이면 얼마일까? 슬라이더만 움직이면 월·연 새는 돈과 절약 금액을 바로 계산해 드려요.</p>
+    <p class="privacy">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      입력한 숫자는 내 브라우저에만 저장돼요 · 서버 전송 없음
+    </p>
+  </section>
+
+  <!-- ========== 결과 리포트 (다크 골드 카드) ========== -->
+  <section class="report" id="report" aria-labelledby="reportTitle">
+    <div class="report-top">
+      <span class="report-badge" id="reportTitle">내 새는 돈 리포트</span>
+      <span class="report-brand">꿀.zip</span>
+    </div>
+
+    <div class="totals">
+      <div class="total-row">
+        <span class="total-lbl">한 달에 새는 돈</span>
+        <strong class="total-num" id="monthTotal">0<small>원</small></strong>
+      </div>
+      <div class="total-row primary">
+        <span class="total-lbl">1년이면</span>
+        <strong class="total-num" id="yearTotal">0<small>원</small></strong>
+      </div>
+    </div>
+
+    <div class="save">
+      <div class="save-head">
+        <label for="saveRate">절약 시뮬레이션 · 얼마나 줄일까?</label>
+        <output id="saveRateOut" for="saveRate">30%</output>
+      </div>
+      <input type="range" id="saveRate" min="0" max="60" step="5" value="30" aria-label="절약 비율" />
+      <p class="save-msg" id="saveMsg" aria-live="polite">딱 30%만 줄이면 1년에 <b>0원</b> 세이브</p>
+      <p class="save-sub" id="saveSub">한 달 기준 약 0원</p>
+    </div>
+
+    <div class="bars" id="bars" aria-label="항목별 월 지출 비중"></div>
+
+    <div class="report-actions">
+      <button type="button" class="btn-gold" id="shareBtn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+        결과 카드 저장·공유
+      </button>
+    </div>
+    <p class="report-foot">모바일은 공유 창, PC는 PNG 파일로 저장돼요 · 입력값 기준 단순 계산</p>
+
+    <div class="preview-wrap">
+      <p class="preview-cap"><span>결과 카드 미리보기</span><span>1080 × 1350 PNG</span></p>
+      <img class="preview-img" id="cardPreview" alt="내 새는 돈 결과 요약 카드 미리보기" width="1080" height="1350" />
+    </div>
+  </section>
+
+  <noscript>
+    <div class="noscript">자바스크립트를 켜면 슬라이더 계산과 결과 카드 저장이 작동해요. 기본값 기준으로는 한 달 약 424,900원, 1년 약 5,098,800원이에요.</div>
+  </noscript>
+
+  <!-- ========== 지출 입력 ========== -->
+  <section aria-labelledby="inputsTitle">
+    <div class="sec-head">
+      <div>
+        <h2 id="inputsTitle">내 지출 입력</h2>
+        <p class="sec-desc">처음엔 대학생·자취생 현실 기본값으로 채워 뒀어요. 내 숫자로 바꿔 보세요.</p>
+      </div>
+      <button type="button" class="reset" id="resetBtn">기본값</button>
+    </div>
+
+    <div class="inputs">
+
+      <!-- 1. OTT·구독 -->
+      <div class="in-card" data-cat="ott">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="13" rx="2.5"/><path d="m10 9 5 2.5-5 2.5z"/><path d="M8 21h8"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>OTT·구독</h3>
+            <p>넷플릭스·유튜브 프리미엄·음원·쇼핑 멤버십</p>
+          </div>
+          <div class="in-total"><small>한 달</small><span id="ottTotal">27,900원</span></div>
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="ottRange">월 구독료</label>
+            <span class="num-field"><input type="text" inputmode="numeric" id="ottNum" value="27,900" autocomplete="off" aria-label="OTT·구독 월 금액" /><span>원</span></span>
+          </div>
+          <input type="range" id="ottRange" min="0" max="120000" step="1000" value="27900" aria-label="OTT·구독 월 금액 슬라이더" />
+        </div>
+      </div>
+
+      <!-- 2. 배달·야식 -->
+      <div class="in-card" data-cat="delivery">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7"/><path d="M2 16h20v2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>배달·야식</h3>
+            <p>주 N회 × 평균 금액 → 한 달 자동 환산</p>
+          </div>
+          <div class="in-total"><small>한 달 환산</small><span id="deliveryTotal">191,180원</span></div>
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="deliveryCountRange">배달 횟수</label>
+            <span class="field-out" id="deliveryCountOut">주 2회</span>
+          </div>
+          <input type="range" id="deliveryCountRange" min="0" max="14" step="1" value="2" aria-label="배달 횟수 (주)" />
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="deliveryPriceRange">1회 평균 금액</label>
+            <span class="num-field"><input type="text" inputmode="numeric" id="deliveryPriceNum" value="22,000" autocomplete="off" aria-label="배달 1회 평균 금액" /><span>원</span></span>
+          </div>
+          <input type="range" id="deliveryPriceRange" min="0" max="60000" step="500" value="22000" aria-label="배달 1회 평균 금액 슬라이더" />
+        </div>
+        <p class="conv" id="deliveryConv">주 2회 × 22,000원 → 한 달 약 <b>191,180원</b></p>
+      </div>
+
+      <!-- 3. 카페·편의점 -->
+      <div class="in-card" data-cat="cafe">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3.5c0 1-.8 1.2-.8 2.2M12 3.5c0 1-.8 1.2-.8 2.2"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>카페·편의점</h3>
+            <p>커피·간식·생필품 소액 결제</p>
+          </div>
+          <div class="in-total"><small>한 달 환산</small><span id="cafeTotal">95,590원</span></div>
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="cafeCountRange">이용 횟수</label>
+            <span class="field-out" id="cafeCountOut">주 4회</span>
+          </div>
+          <input type="range" id="cafeCountRange" min="0" max="21" step="1" value="4" aria-label="카페·편의점 이용 횟수 (주)" />
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="cafePriceRange">1회 평균 금액</label>
+            <span class="num-field"><input type="text" inputmode="numeric" id="cafePriceNum" value="5,500" autocomplete="off" aria-label="카페·편의점 1회 평균 금액" /><span>원</span></span>
+          </div>
+          <input type="range" id="cafePriceRange" min="0" max="20000" step="500" value="5500" aria-label="카페·편의점 1회 평균 금액 슬라이더" />
+        </div>
+        <p class="conv" id="cafeConv">주 4회 × 5,500원 → 한 달 약 <b>95,590원</b></p>
+      </div>
+
+      <!-- 4. 통신비 -->
+      <div class="in-card" data-cat="telecom">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6M10 20V9M15 20v-9M20 20V5"/><rect x="3" y="18" width="18" height="3" rx="1.2"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>통신비</h3>
+            <p>알뜰폰 저가 요금제 기준 약 15,000원과 비교</p>
+          </div>
+          <div class="in-total"><small>한 달</small><span id="telecomTotal">66,000원</span></div>
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="telecomRange">월 통신 요금</label>
+            <span class="num-field"><input type="text" inputmode="numeric" id="telecomNum" value="66,000" autocomplete="off" aria-label="월 통신 요금" /><span>원</span></span>
+          </div>
+          <input type="range" id="telecomRange" min="0" max="150000" step="1000" value="66000" aria-label="월 통신 요금 슬라이더" />
+        </div>
+        <p class="compare" id="telecomCompare">알뜰폰 15,000원 기준이면 월 <b>51,000원</b>, 1년에 <b>612,000원</b> 차이가 나요.</p>
+      </div>
+
+      <!-- 5. 충동·소액 쇼핑 -->
+      <div class="in-card" data-cat="impulse">
+        <div class="in-head">
+          <span class="in-ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          </span>
+          <div class="in-title">
+            <h3>충동·소액 쇼핑</h3>
+            <p>온라인·편의점 소액 결제, 생각 없이 누른 구매</p>
+          </div>
+          <div class="in-total"><small>한 달</small><span id="impulseTotal">45,000원</span></div>
+        </div>
+        <div class="field">
+          <div class="field-top">
+            <label for="impulseRange">월 지출</label>
+            <span class="num-field"><input type="text" inputmode="numeric" id="impulseNum" value="45,000" autocomplete="off" aria-label="충동·소액 쇼핑 월 금액" /><span>원</span></span>
+          </div>
+          <input type="range" id="impulseRange" min="0" max="300000" step="1000" value="45000" aria-label="충동·소액 쇼핑 월 금액 슬라이더" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== 절약 꿀팁 + 오늘의 꿀템 ========== -->
+  <section class="tips" aria-labelledby="tipsTitle">
+    <h2 id="tipsTitle">절약 꿀팁 + 오늘의 꿀템</h2>
+    <ul class="tip-list">
+      <li>
+        <span class="tip-num" aria-hidden="true">1</span>
+        <div><strong>구독은 '최근 한 달 쓴 것'만</strong><span>안 열어 본 OTT·멤버십은 해지 후보 1순위예요.</span></div>
+      </li>
+      <li>
+        <span class="tip-num" aria-hidden="true">2</span>
+        <div><strong>약정 끝난 통신비는 요금제 재점검</strong><span>지난달 데이터 사용량을 보고 알뜰폰과 비교해 보세요.</span></div>
+      </li>
+      <li>
+        <span class="tip-num" aria-hidden="true">3</span>
+        <div><strong>배달은 주 1회만 줄여도 체감</strong><span>포장·픽업 할인 메뉴를 먼저 확인해 보세요.</span></div>
+      </li>
+    </ul>
+
+    <a class="deals-cta" href="https://ggulzip.github.io/deals/">
+      <span class="deals-ico" aria-hidden="true">🔥</span>
+      <span class="deals-body">
+        <strong>오늘의 꿀템 3종 보러가기</strong>
+        <small>@Ggul_zip이 매일 고르는 쿠팡 최저가 · 날짜별 누적</small>
+      </span>
+      <span class="deals-go" aria-hidden="true">→</span>
+    </a>
+    <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <a class="home-cta" href="https://ggulzip.github.io/">꿀.zip 혜택 모음 홈으로 돌아가기 →</a>
+  </section>
+
+  <!-- ========== 애드센스용 실제 콘텐츠 ========== -->
+  <article class="guide" id="guide" aria-labelledby="guideTitle">
+    <p class="guide-kicker">MONEY GUIDE</p>
+    <h2 id="guideTitle">대학생·자취생 고정비 새는 돈 막는 5가지 현실 체크리스트</h2>
+    <p class="guide-lead">용돈이나 첫 월급이 어디로 사라졌는지 모르겠다면, 큰 지출보다 매달 조용히 빠져나가는 고정비와 습관 지출부터 확인해야 해요. 아래 다섯 가지만 점검해도 새는 돈의 대부분을 찾을 수 있어요. 계산기 결과는 입력값을 바탕으로 한 단순 계산이며, 실제 절감액을 보장하지 않아요.</p>
+
+    <ol class="guide-list">
+      <li>
+        <h3><span aria-hidden="true">1</span>구독은 '지금 보고 있는 것'만 남기기</h3>
+        <p>OTT, 음원, 쇼핑 멤버십, 클라우드, AI 구독까지 하나씩은 작아 보여도 다섯 개만 겹치면 월 3만~5만 원이 금방 넘어요. 최근 30일 동안 실제로 열어 본 서비스만 남기고 나머지는 해지하거나, 가족·친구와 함께 쓰는 요금제(각 서비스 이용 약관이 허용하는 범위에서)로 바꾸는 것만으로도 월 1만~2만 원을 줄일 수 있어요. 무료 체험은 종료일을 캘린더에 적어 두고, '첫 달 할인'이 끝나면 자동 결제 금액이 원래 요금으로 올라간다는 점도 기억하세요.</p>
+      </li>
+      <li>
+        <h3><span aria-hidden="true">2</span>통신비는 약정·요금제부터 비교하기</h3>
+        <p>대학생·자취생이 가장 쉽게 놓치는 고정비가 통신비예요. 5G 요금제를 그대로 쓰다가 알뜰폰(MVNO)으로 번호이동하면 비슷한 데이터 수준에서 월 3만~4만 원을 아낄 수 있는 경우가 많아요. 다만 약정 할인·위약금·결합 할인 여부에 따라 실제 차이는 달라지므로, 바꾸기 전에 ① 현재 약정 종료일, ② 지난달 데이터 사용량, ③ 자주 쓰는 통화·문자 패턴을 확인하세요. 집에 Wi-Fi가 있다면 데이터를 덜 쓰는 요금제로 내리는 것도 좋은 방법이에요.</p>
+      </li>
+      <li>
+        <h3><span aria-hidden="true">3</span>배달비는 '주 1회'만 줄여도 보인다</h3>
+        <p>배달은 음식값보다 배달비·포장비·최소 주문 금액 때문에 실제 지출이 커져요. 주 2회 배달을 주 1회로 줄이면 한 달에 4~5회, 1년이면 50만 원 안팎을 아낄 수 있어요. 배달 앱의 '포장 할인'이나 '픽업' 메뉴를 쓰면 배달비를 줄일 수 있고, 장 보기는 배달보다 직접 들르는 편이 금액이 덜 나오는 경우가 많아요. 계산기에서 주 횟수를 하나씩 내려 보며 내 1년 지출이 얼마나 달라지는지 직접 확인해 보세요.</p>
+      </li>
+      <li>
+        <h3><span aria-hidden="true">4</span>카페·편의점은 '작은 결제'를 묶어서 보기</h3>
+        <p>5,000원 커피가 주 4회면 한 달 9만~10만 원, 1년이면 100만 원이 넘어요. 텀블러 할인, 카페 충전·적립, 편의점 1+1·2+1 행사를 활용하고, 집에서 간단히 챙겨 마시는 날을 정해 두면 부담 없이 줄일 수 있어요. 다만 무리한 절약은 오래가지 않으니 '하루 한 잔은 그대로, 두 번째 잔부터는 집에서'처럼 지킬 수 있는 규칙을 정하는 게 좋아요.</p>
+      </li>
+      <li>
+        <h3><span aria-hidden="true">5</span>충동·소액 쇼핑은 24시간 규칙으로</h3>
+        <p>장바구니에 담고 바로 결제하지 말고 '24시간 규칙'을 써 보세요. 하루 뒤에도 필요하면 결제하고, 아니면 비우는 것만으로 충동구매가 꽤 줄어요. 쿠팡 멤버십·카드 캐시백·포인트 적립은 실제 사용량보다 혜택이 클 때만 이득이에요. 멤버십은 월 이용 금액과 배달 횟수를 따져 보고, 카드는 전월 실적·연회비를 확인한 뒤 혜택이 부담을 넘을 때만 유지하세요. 무이자 할부와 선구매는 '할인'이 아니라 나중에 내 돈이 되는 지출이라는 점도 잊지 마세요.</p>
+      </li>
+    </ol>
+
+    <div class="guide-note">
+      <strong>마무리 한 줄</strong> — 새는 돈을 막는 핵심은 거창한 결심이 아니라, 매달 반복되는 작은 결제를 눈에 보이게 만드는 거예요. 계산기로 월·연 지출을 확인한 뒤 다섯 항목 중 하나만 골라 이번 달에 바꿔 보고, 결과 카드를 저장해 두고 한 달 뒤에 다시 계산해 보세요. 이 글은 일반적인 절약 방법을 정리한 참고 자료이며, 금융·통신 상품의 구체적인 조건과 혜택은 각 사업자의 최신 안내를 확인해 주세요.
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand"><span class="brand-mark" aria-hidden="true">꿀</span>꿀.zip 새는 돈 체크 계산기</div>
+    <div class="foot-links">
+      <a href="https://ggulzip.github.io/">혜택 모음 홈</a>
+      <a href="https://ggulzip.github.io/deals/">오늘의 꿀템 모음</a>
+      <a href="#report">내 리포트 보기</a>
+    </div>
+    <p class="foot-note">이 계산기는 입력값을 기준으로 한 단순 참고용 계산이며 실제 지출·절약 금액을 보장하지 않아요. 입력한 값은 내 기기의 브라우저(localStorage)에만 저장되고 서버로 전송되지 않습니다. 본 페이지에는 광고·제휴 링크가 포함될 수 있습니다.</p>
+    <p class="foot-copy">© 2026 꿀.zip · ggulzip.github.io</p>
+  </div>
+</footer>
+
+<button type="button" class="mini-bar" id="miniBar" aria-label="내 새는 돈 요약 — 리포트로 이동">
+  <span class="mini-item"><small>한 달에 새는 돈</small><strong id="miniMonth">0원</strong></span>
+  <span class="mini-item year"><small>1년이면</small><strong id="miniYear">0원</strong></span>
+  <span class="mini-arrow" aria-hidden="true">리포트 ↑</span>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var WEEKS = 52 / 12;           // 한 달 평균 주 수 (4.3333...)
+  var WEEKS_LABEL = '4.33';      // 표시용
+  var ALD_PHONE_BASE = 15000;    // 알뜰폰 저가 요금제 기준(참고)
+  var STORE_KEY = 'ggulzip-money-check-v1';
+
+  var DEFAULTS = {
+    ott: 27900,
+    deliveryCount: 2, deliveryPrice: 22000,
+    cafeCount: 4, cafePrice: 5500,
+    telecom: 66000,
+    impulse: 45000,
+    rate: 30
+  };
+
+  var LIMITS = {
+    ott: [0, 120000],
+    deliveryCount: [0, 14], deliveryPrice: [0, 60000],
+    cafeCount: [0, 21], cafePrice: [0, 20000],
+    telecom: [0, 150000],
+    impulse: [0, 300000],
+    rate: [0, 60]
+  };
+
+  var CATS = [
+    { id:'ott',      name:'OTT·구독',        color:'#ffc21a' },
+    { id:'delivery', name:'배달·야식',       color:'#ff6a4d' },
+    { id:'cafe',     name:'카페·편의점',     color:'#f08a2c' },
+    { id:'telecom',  name:'통신비',          color:'#3ecfa0' },
+    { id:'impulse',  name:'충동·소액 쇼핑',  color:'#7fa8ff' }
+  ];
+
+  var state = loadState();
+  var cardUrl = null;
+  var cardTimer = null;
+
+  /* ---------- helpers ---------- */
+  function $(id){ return document.getElementById(id); }
+  function clamp(v, lo, hi){ return Math.max(lo, Math.min(hi, v)); }
+  function num(v, fallback){ var n = Number(String(v).replace(/[^\d]/g, '')); return isFinite(n) ? n : fallback; }
+  function round10(n){ return Math.round(n / 10) * 10; }
+  function fmt(n){ return Math.round(n).toLocaleString('ko-KR'); }
+  function won(n){ return fmt(n) + '원'; }
+  function pct(v, max){ if (!max) return 0; return clamp((v / max) * 100, 0, 100); }
+
+  function loadState(){
+    var s = {};
+    for (var k in DEFAULTS) s[k] = DEFAULTS[k];
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      if (raw) {
+        var o = JSON.parse(raw);
+        for (var key in DEFAULTS) {
+          if (o && typeof o[key] === 'number' && isFinite(o[key])) {
+            s[key] = clamp(o[key], LIMITS[key][0], LIMITS[key][1]);
+          }
+        }
+      }
+    } catch (e) {}
+    return s;
+  }
+  function saveState(){
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  /* ---------- calculations ---------- */
+  function monthly(){
+    var d = round10(state.deliveryCount * state.deliveryPrice * WEEKS);
+    var c = round10(state.cafeCount * state.cafePrice * WEEKS);
+    return {
+      ott: state.ott,
+      delivery: d,
+      cafe: c,
+      telecom: state.telecom,
+      impulse: state.impulse,
+      total: state.ott + d + c + state.telecom + state.impulse
+    };
+  }
+
+  /* ---------- sliders ---------- */
+  function setRangeFill(input){
+    var min = Number(input.min || 0), max = Number(input.max || 100);
+    var p = max > min ? ((Number(input.value) - min) / (max - min)) * 100 : 0;
+    input.style.setProperty('--p', p.toFixed(2) + '%');
+  }
+  function setRange(id, value){
+    var el = $(id);
+    if (!el) return;
+    el.value = value;
+    setRangeFill(el);
+  }
+
+  /* ---------- render ---------- */
+  function render(skipCard){
+    var m = monthly();
+    var total = m.total;
+    var year = total * 12;
+    var rate = state.rate;
+    var saveYear = Math.round(year * rate / 100);
+    var saveMonth = Math.round(total * rate / 100);
+
+    // inputs
+    setRange('ottRange', state.ott);
+    $('ottNum').value = fmt(state.ott);
+    $('ottTotal').textContent = won(state.ott);
+
+    setRange('deliveryCountRange', state.deliveryCount);
+    $('deliveryCountOut').textContent = '주 ' + state.deliveryCount + '회';
+    setRange('deliveryPriceRange', state.deliveryPrice);
+    $('deliveryPriceNum').value = fmt(state.deliveryPrice);
+    $('deliveryTotal').textContent = won(m.delivery);
+    $('deliveryConv').innerHTML = '주 ' + state.deliveryCount + '회 × ' + won(state.deliveryPrice) +
+      ' → 한 달 약 <b>' + won(m.delivery) + '</b> <span style="color:var(--muted);font-weight:600">(52주 ÷ 12 = ' + WEEKS_LABEL + '주 기준)</span>';
+
+    setRange('cafeCountRange', state.cafeCount);
+    $('cafeCountOut').textContent = '주 ' + state.cafeCount + '회';
+    setRange('cafePriceRange', state.cafePrice);
+    $('cafePriceNum').value = fmt(state.cafePrice);
+    $('cafeTotal').textContent = won(m.cafe);
+    $('cafeConv').innerHTML = '주 ' + state.cafeCount + '회 × ' + won(state.cafePrice) +
+      ' → 한 달 약 <b>' + won(m.cafe) + '</b>';
+
+    setRange('telecomRange', state.telecom);
+    $('telecomNum').value = fmt(state.telecom);
+    $('telecomTotal').textContent = won(state.telecom);
+
+    var cmp = $('telecomCompare');
+    if (state.telecom === 0) {
+      cmp.className = 'compare';
+      cmp.innerHTML = '월 통신 요금을 입력하면 알뜰폰 요금제와 비교해 드려요.';
+    } else if (state.telecom > ALD_PHONE_BASE) {
+      var dm = state.telecom - ALD_PHONE_BASE;
+      cmp.className = 'compare';
+      cmp.innerHTML = '알뜰폰 ' + fmt(ALD_PHONE_BASE) + '원 기준이면 월 <b>' + won(dm) + '</b>, 1년에 <b>' + won(dm * 12) + '</b> 차이가 나요.';
+    } else {
+      cmp.className = 'compare ok';
+      cmp.innerHTML = '<b>이미 알뜰폰 기준(' + fmt(ALD_PHONE_BASE) + '원) 이하</b>로 쓰고 있어요. 잘하고 있어요!';
+    }
+
+    setRange('impulseRange', state.impulse);
+    $('impulseNum').value = fmt(state.impulse);
+    $('impulseTotal').textContent = won(state.impulse);
+
+    // report totals
+    $('monthTotal').innerHTML = fmt(total) + '<small>원</small>';
+    $('yearTotal').innerHTML = fmt(year) + '<small>원</small>';
+    $('miniMonth').textContent = won(total);
+    $('miniYear').textContent = won(year);
+
+    // savings
+    setRange('saveRate', rate);
+    $('saveRateOut').textContent = rate + '%';
+    if (total <= 0) {
+      $('saveMsg').innerHTML = '값을 입력하면 절약 금액이 보여요';
+      $('saveSub').textContent = '한 달 기준 약 0원';
+    } else if (rate === 0) {
+      $('saveMsg').innerHTML = '절약 비율을 움직이면 1년에 얼마 아낄 수 있는지 보여요';
+      $('saveSub').textContent = '한 달 기준 약 0원';
+    } else {
+      $('saveMsg').innerHTML = '딱 ' + rate + '%만 줄이면 1년에 <b>' + won(saveYear) + '</b> 세이브';
+      $('saveSub').textContent = '한 달 기준 약 ' + won(saveMonth) + ' · 1년이면 ' + won(saveYear) + '을 아낄 수 있어요';
+    }
+
+    // bars
+    var bars = $('bars');
+    var max = Math.max(m.ott, m.delivery, m.cafe, m.telecom, m.impulse, 1);
+    var html = '';
+    for (var i = 0; i < CATS.length; i++) {
+      var c = CATS[i];
+      var v = m[c.id];
+      var share = total > 0 ? Math.round(v / total * 100) : 0;
+      html += '<div class="bar-row" style="--c:' + c.color + '">' +
+        '<div class="bar-top"><span class="bar-name">' + c.name + '</span>' +
+        '<span class="bar-val">' + won(v) + '<em>' + share + '%</em></span></div>' +
+        '<div class="bar-track"><div class="bar-fill" style="width:' + pct(v, max).toFixed(1) + '%"></div></div>' +
+        '</div>';
+    }
+    bars.innerHTML = html;
+
+    saveState();
+
+    if (!skipCard) {
+      clearTimeout(cardTimer);
+      cardTimer = setTimeout(function(){ drawCard(); }, 120);
+    }
+  }
+
+  /* ---------- input bindings ---------- */
+  function bindRange(rangeId, key){
+    var el = $(rangeId);
+    el.addEventListener('input', function(){
+      state[key] = Number(el.value);
+      render();
+    });
+  }
+  function bindNum(numId, key){
+    var el = $(numId);
+    el.addEventListener('input', function(){
+      var digits = el.value.replace(/[^\d]/g, '');
+      var v = clamp(digits === '' ? 0 : Number(digits), LIMITS[key][0], LIMITS[key][1]);
+      state[key] = v;
+      render();
+      // 숫자 입력 중 커서가 튀지 않도록 콤마만 반영
+      var formatted = digits === '' ? '' : fmt(v);
+      if (formatted !== el.value) {
+        var pos = el.selectionStart;
+        el.value = formatted;
+        try { el.setSelectionRange(pos, pos); } catch (e) {}
+      }
+    });
+    el.addEventListener('blur', function(){
+      el.value = fmt(state[key]);
+    });
+    el.addEventListener('focus', function(){ el.select(); });
+  }
+
+  bindRange('ottRange', 'ott');
+  bindNum('ottNum', 'ott');
+  bindRange('deliveryCountRange', 'deliveryCount');
+  bindRange('deliveryPriceRange', 'deliveryPrice');
+  bindNum('deliveryPriceNum', 'deliveryPrice');
+  bindRange('cafeCountRange', 'cafeCount');
+  bindRange('cafePriceRange', 'cafePrice');
+  bindNum('cafePriceNum', 'cafePrice');
+  bindRange('telecomRange', 'telecom');
+  bindNum('telecomNum', 'telecom');
+  bindRange('impulseRange', 'impulse');
+  bindNum('impulseNum', 'impulse');
+  bindRange('saveRate', 'rate');
+
+  $('resetBtn').addEventListener('click', function(){
+    for (var k in DEFAULTS) state[k] = DEFAULTS[k];
+    render();
+    toast('기본값으로 되돌렸어요');
+  });
+
+  $('miniBar').addEventListener('click', function(){
+    var r = $('report');
+    if (r) r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  var toastTimer = null;
+  function toast(msg){
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Canvas result card (1080 × 1350 dark gold) ---------- */
+  var CW = 1080, CH = 1350;
+  var cardCanvas = document.createElement('canvas');
+  cardCanvas.width = CW; cardCanvas.height = CH;
+  var ctx = cardCanvas.getContext('2d');
+
+  function rr(x, y, w, h, r){
+    r = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+  function F(size, weight){ return (weight || 800) + ' ' + size + 'px "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", sans-serif'; }
+
+  function drawCard(){
+    if (!ctx) return;
+    var m = monthly();
+    var total = m.total, year = total * 12, rate = state.rate;
+    var saveYear = Math.round(year * rate / 100);
+
+    // background
+    ctx.fillStyle = '#131313';
+    ctx.fillRect(0, 0, CW, CH);
+
+    // dot grid
+    ctx.fillStyle = 'rgba(255,194,26,0.075)';
+    for (var yy = 26; yy < CH; yy += 30) {
+      for (var xx = 26; xx < CW; xx += 30) {
+        ctx.beginPath(); ctx.arc(xx, yy, 1.6, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+
+    // glow
+    var g1 = ctx.createRadialGradient(CW * 0.92, 0, 10, CW * 0.92, 0, 620);
+    g1.addColorStop(0, 'rgba(255,194,26,0.20)');
+    g1.addColorStop(1, 'rgba(255,194,26,0)');
+    ctx.fillStyle = g1; ctx.fillRect(0, 0, CW, CH);
+    var g2 = ctx.createRadialGradient(0, CH, 10, 0, CH, 560);
+    g2.addColorStop(0, 'rgba(255,90,69,0.14)');
+    g2.addColorStop(1, 'rgba(255,90,69,0)');
+    ctx.fillStyle = g2; ctx.fillRect(0, 0, CW, CH);
+
+    // gold border frame
+    var borderGrad = ctx.createLinearGradient(0, 0, CW, CH);
+    borderGrad.addColorStop(0, '#ffe08a');
+    borderGrad.addColorStop(0.45, '#ffc21a');
+    borderGrad.addColorStop(1, '#b97e00');
+    ctx.strokeStyle = borderGrad;
+    ctx.lineWidth = 3;
+    rr(44, 44, CW - 88, CH - 88, 44); ctx.stroke();
+
+    var PAD = 88;
+
+    // header: logo mark + brand
+    rr(PAD, 90, 92, 92, 26);
+    var lg = ctx.createLinearGradient(PAD, 90, PAD + 92, 182);
+    lg.addColorStop(0, '#ffd257'); lg.addColorStop(1, '#f5a300');
+    ctx.fillStyle = lg; ctx.fill();
+    ctx.fillStyle = '#1b1508';
+    ctx.font = F(50, 900);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('꿀', PAD + 46, 139);
+
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#ffc21a';
+    ctx.font = F(46, 900);
+    ctx.fillText('꿀.zip', PAD + 118, 134);
+    ctx.fillStyle = '#b9b09c';
+    ctx.font = F(26, 700);
+    ctx.fillText('새는 돈 체크 계산기', PAD + 118, 172);
+
+    ctx.textAlign = 'right';
+    ctx.fillStyle = '#8b8370';
+    ctx.font = F(22, 700);
+    ctx.fillText('ggulzip.github.io/tools', CW - PAD, 144);
+    ctx.textAlign = 'left';
+
+    // divider
+    ctx.fillStyle = 'rgba(255,194,26,0.22)';
+    ctx.fillRect(PAD, 218, CW - PAD * 2, 2);
+
+    // main label
+    ctx.fillStyle = '#c9c1ae';
+    ctx.font = F(30, 700);
+    ctx.fillText('1년이면 통장에서 사라지는 돈', PAD, 282);
+
+    // big year number
+    var yearText = won(year);
+    var numSize = 108;
+    ctx.font = F(numSize, 900);
+    while (ctx.measureText(yearText).width > CW - PAD * 2 && numSize > 60) {
+      numSize -= 4;
+      ctx.font = F(numSize, 900);
+    }
+    var numGrad = ctx.createLinearGradient(PAD, 300, PAD + 700, 420);
+    numGrad.addColorStop(0, '#ffe08a');
+    numGrad.addColorStop(0.6, '#ffc21a');
+    numGrad.addColorStop(1, '#ffb000');
+    ctx.fillStyle = numGrad;
+    ctx.fillText(yearText, PAD, 396);
+
+    // month line
+    ctx.fillStyle = '#fff6e2';
+    ctx.font = F(34, 800);
+    ctx.fillText('한 달 기준  ' + won(total), PAD, 460);
+
+    // savings pill
+    var pillText = rate > 0
+      ? '딱 ' + rate + '%만 줄이면 1년에 ' + won(saveYear) + ' 세이브'
+      : '절약 비율을 정하면 1년 세이브 금액이 나와요';
+    var pillSize = 31;
+    ctx.font = F(pillSize, 800);
+    while (ctx.measureText(pillText).width > CW - PAD * 2 - 64 && pillSize > 20) {
+      pillSize -= 2;
+      ctx.font = F(pillSize, 800);
+    }
+    var pw = ctx.measureText(pillText).width + 64;
+    rr(PAD, 494, pw, 64, 32);
+    var pg = ctx.createLinearGradient(PAD, 0, PAD + pw, 0);
+    pg.addColorStop(0, '#ff6a52'); pg.addColorStop(1, '#ff4b33');
+    ctx.fillStyle = pg; ctx.fill();
+    ctx.fillStyle = '#ffffff';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(pillText, PAD + 32, 528);
+    ctx.textBaseline = 'alphabetic';
+
+    // category breakdown header
+    ctx.fillStyle = 'rgba(255,255,255,0.10)';
+    ctx.fillRect(PAD, 594, CW - PAD * 2, 2);
+    ctx.fillStyle = '#8b8370';
+    ctx.font = F(24, 700);
+    ctx.fillText('항목별 한 달 지출', PAD, 642);
+
+    // rows
+    var maxV = Math.max(m.ott, m.delivery, m.cafe, m.telecom, m.impulse, 1);
+    var rowY = 684;
+    var rowH = 86;
+    for (var i = 0; i < CATS.length; i++) {
+      var c = CATS[i];
+      var v = m[c.id];
+      var share = total > 0 ? Math.round(v / total * 100) : 0;
+
+      ctx.fillStyle = c.color;
+      ctx.beginPath(); ctx.arc(PAD + 10, rowY + 16, 8, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = '#e9e0cc';
+      ctx.font = F(28, 800);
+      ctx.fillText(c.name, PAD + 32, rowY + 26);
+
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#ffffff';
+      ctx.font = F(28, 800);
+      var valText = won(v);
+      ctx.fillText(valText, CW - PAD, rowY + 26);
+      var valW = ctx.measureText(valText).width;
+      ctx.fillStyle = '#8b8370';
+      ctx.font = F(23, 700);
+      ctx.fillText(share + '%', CW - PAD - valW - 14, rowY + 26);
+      ctx.textAlign = 'left';
+
+      // track
+      var trackX = PAD, trackY = rowY + 44, trackW = CW - PAD * 2, trackH = 12;
+      rr(trackX, trackY, trackW, trackH, 6);
+      ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.fill();
+      var bw = Math.max(8, trackW * (v / maxV));
+      if (v > 0) {
+        rr(trackX, trackY, bw, trackH, 6);
+        ctx.fillStyle = c.color; ctx.fill();
+      }
+      rowY += rowH;
+    }
+
+    // footer
+    var fy = CH - 108;
+    ctx.fillStyle = 'rgba(255,194,26,0.20)';
+    ctx.fillRect(PAD, fy - 48, CW - PAD * 2, 2);
+    ctx.fillStyle = '#ffc21a';
+    ctx.font = F(27, 800);
+    ctx.fillText('나도 계산해보기  →  ggulzip.github.io/tools', PAD, fy);
+    ctx.textAlign = 'right';
+    ctx.fillStyle = '#7e765f';
+    ctx.font = F(21, 600);
+    ctx.fillText('입력값 기준 단순 계산', CW - PAD, fy);
+    ctx.textAlign = 'left';
+
+    // preview
+    updatePreview();
+  }
+
+  function updatePreview(){
+    var img = $('cardPreview');
+    if (!img || !cardCanvas.toBlob) return;
+    cardCanvas.toBlob(function(blob){
+      if (!blob) return;
+      if (cardUrl) URL.revokeObjectURL(cardUrl);
+      cardUrl = URL.createObjectURL(blob);
+      img.src = cardUrl;
+    }, 'image/png');
+  }
+
+  function cardBlob(){
+    return new Promise(function(resolve){
+      drawCard();
+      if (cardCanvas.toBlob) cardCanvas.toBlob(function(b){ resolve(b); }, 'image/png');
+      else resolve(null);
+    });
+  }
+
+  function downloadBlob(blob){
+    if (!blob) { toast('이미지를 만들지 못했어요'); return; }
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = '꿀zip-새는돈-체크.png';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+    toast('결과 카드를 PNG로 저장했어요');
+  }
+
+  $('shareBtn').addEventListener('click', function(){
+    var btn = this;
+    btn.disabled = true;
+    cardBlob().then(function(blob){
+      var file = null;
+      try { file = new File([blob], '꿀zip-새는돈-체크.png', { type: 'image/png' }); } catch (e) {}
+      if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({
+          files: [file],
+          title: '꿀.zip 새는 돈 체크 계산기',
+          text: '내 1년 새는 돈, 함께 계산해봐요'
+        }).then(function(){
+          toast('공유 창을 열었어요');
+        }).catch(function(err){
+          if (err && err.name === 'AbortError') return;
+          downloadBlob(blob);
+        }).finally(function(){ btn.disabled = false; });
+      } else {
+        downloadBlob(blob);
+        btn.disabled = false;
+      }
+    });
+  });
+
+  /* ---------- init ---------- */
+  render(true);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function(){ drawCard(); });
+    try {
+      document.fonts.load(F(108, 900)).then(function(){ drawCard(); }).catch(function(){});
+      document.fonts.load(F(31, 800)).then(function(){ drawCard(); }).catch(function(){});
+    } catch (e) {}
+  } else {
+    drawCard();
+  }
+  setTimeout(drawCard, 600);
+})();
+</script>
+</body>
+</html>

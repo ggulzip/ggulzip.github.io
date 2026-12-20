@@ -175,6 +175,11 @@
     border-radius: 50%; background: var(--mint); color: #fff; font-size: 15px; font-weight: 800;
   }
   @media (max-width: 420px) { .deals-banner-body small { display: none; } }
+  .deals-banner + .deals-banner { margin-top: 8px; }
+  .deals-banner.tools-banner { border-left-color: #f5a300; }
+  .deals-banner.tools-banner:hover { border-color: #f5a300; }
+  .tools-banner-ico { background: #17130a; color: #ffc21a; font-size: 17px; font-weight: 900; }
+  .tools-banner-go { background: #17130a; color: #ffc21a; }
 
   /* ---------- Hero ---------- */
   .hero { padding: 30px 0 6px; }
@@ -440,6 +445,14 @@
     </span>
     <span class="deals-banner-go" aria-hidden="true">→</span>
   </a>
+  <a class="deals-banner tools-banner" href="/tools/">
+    <span class="deals-banner-ico tools-banner-ico" aria-hidden="true">₩</span>
+    <span class="deals-banner-body">
+      <strong>꿀.zip 새는 돈 체크 계산기</strong>
+      <small>내 고정비·습관 지출, 1년이면 얼마일까? 슬라이더로 10초 만에 확인</small>
+    </span>
+    <span class="deals-banner-go tools-banner-go" aria-hidden="true">→</span>
+  </a>
 </div>
 
 <section class="hero container" aria-labelledby="pageTitle">
@@ -612,6 +625,7 @@
     <div>
       <h2 class="footer-title">바로가기 · 공식 사이트</h2>
       <ul class="footer-links">
+        <li><a href="/tools/">꿀.zip 새는 돈 체크 계산기</a></li>
         <li><a href="https://plus.gov.kr" target="_blank" rel="noopener noreferrer">정부24 보조금24 ↗</a></li>
         <li><a href="https://apply.jobaba.net" target="_blank" rel="noopener noreferrer">잡아바 어플라이 ↗</a></li>
         <li><a href="https://www.work24.go.kr" target="_blank" rel="noopener noreferrer">고용24 ↗</a></li>
