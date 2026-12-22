@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-22",
+   "label": "12월 22일 (화)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/57d2_ccL6zQ",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "크리스마스",
+     "name": "홈트너 크리스마스 무장식 솔트리 전나무 대형 PE트리 자동형, 그린",
+     "shortName": "홈트너 크리스마스 전나무 PE트리",
+     "listPrice": 92900,
+     "price": 18810,
+     "regularPrice": 44800,
+     "discount": 80,
+     "point": "크리스마스 3일 전 · 대형 PE 전나무",
+     "note": "리뷰 565 · 평점 5.0 · 골드박스 첫 등장",
+     "image": "img/2026-12-22-1.jpg",
+     "url": "https://www.coupang.com/vp/products/6874834638?itemId=16458329735&vendorItemId=91393765989",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "뷰티",
+     "name": "이니스프리 에너지 마스크 스페셜 10종 x 2p 세트, 20개입, 1개",
+     "shortName": "이니스프리 에너지 마스크 20매",
+     "listPrice": 40000,
+     "price": 8900,
+     "regularPrice": 18200,
+     "discount": 78,
+     "point": "10종 x 2매 · 20매 세트",
+     "note": "리뷰 1,054 · 평점 5.0 · 8개월 만 재등장",
+     "image": "img/2026-12-22-2.jpg",
+     "url": "https://www.coupang.com/vp/products/7525816502?itemId=19748354722&vendorItemId=86851899069",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "주방",
+     "name": "글라스락 퍼플에디션 원형 도어포켓 밀폐용기, 2개, 720ml",
+     "shortName": "글라스락 도어포켓 밀폐용기 2개",
+     "listPrice": 38100,
+     "price": 8850,
+     "regularPrice": 12400,
+     "discount": 77,
+     "point": "720ml 2개 · 도어포켓 밀폐용기",
+     "note": "리뷰 7,859 · 평점 5.0 · 골드박스 첫 등장",
+     "image": "img/2026-12-22-3.jpg",
+     "url": "https://www.coupang.com/vp/products/7759237933?itemId=17492741396&vendorItemId=3775836338",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "label": "12월 21일 (월)",
