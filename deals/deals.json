@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-23",
+   "label": "12월 23일 (수)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/OfRUH4bxOGg",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "주방",
+     "name": "모던하우스 타원볼 + 미니볼 세트, 1세트, 타원볼 4p + 미니볼 2p, 화이트",
+     "shortName": "모던하우스 타원볼 미니볼 세트",
+     "listPrice": 43670,
+     "price": 11890,
+     "regularPrice": 19900,
+     "discount": 73,
+     "point": "타원볼 4p + 미니볼 2p · 화이트",
+     "note": "리뷰 1,444 · 평점 5.0 · 골드박스 3회 등장",
+     "image": "img/2026-12-23-1.jpg",
+     "url": "https://www.coupang.com/vp/products/8466495046?itemId=24496692819&vendorItemId=91509842741",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "슬리퍼",
+     "name": "밸롭 여성용 칼로링 다이어트 지압 슬리퍼 BA07012159",
+     "shortName": "밸롭 칼로링 지압 슬리퍼",
+     "listPrice": 70000,
+     "price": 22000,
+     "regularPrice": 31000,
+     "discount": 69,
+     "point": "여성용 · 칼로링 지압 슬리퍼",
+     "note": "리뷰 9,999+ · 평점 5.0 · 골드박스 첫 등장",
+     "image": "img/2026-12-23-2.jpg",
+     "url": "https://www.coupang.com/vp/products/4831579447?itemId=29012194375&vendorItemId=95940285922",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "세탁",
+     "name": "퍼실 뉴 디스크 라벤더 플러스 캡슐세제, 26개입, 1개",
+     "shortName": "퍼실 뉴 디스크 캡슐세제 26개입",
+     "listPrice": 32900,
+     "price": 10300,
+     "regularPrice": 15150,
+     "discount": 69,
+     "point": "26개입 · 라벤더 플러스",
+     "note": "리뷰 9,999+ · 평점 5.0 · 골드박스 5회 등장",
+     "image": "img/2026-12-23-3.jpg",
+     "url": "https://www.coupang.com/vp/products/8017545584?itemId=22394137594&vendorItemId=95431722464",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "label": "12월 22일 (화)",
