@@ -292,6 +292,13 @@
   }
   .btn-gold:hover{filter:brightness(1.04)}
   .btn-gold:active{transform:scale(.988)}
+  .deal-bridge{
+    display:flex; align-items:center; justify-content:center; gap:6px; min-height:46px; padding:0 12px;
+    border-radius:13px; border:1px solid rgba(255,194,26,.4); background:rgba(255,194,26,.1);
+    font-size:13px; font-weight:800; letter-spacing:-.02em; color:var(--night-gold-2); text-decoration:none;
+    transition:border-color .16s, background .16s;
+  }
+  .deal-bridge:hover{border-color:rgba(255,194,26,.72); background:rgba(255,194,26,.18)}
   .report-foot{margin:9px 0 0; text-align:center; font-size:10.5px; font-weight:600; color:#8d8572; line-height:1.55}
 
   /* ---------- inputs ---------- */
@@ -688,6 +695,7 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
         계산 결과 복사하기
       </button>
+      <a class="deal-bridge" href="https://ggulzip.kr/deals/">오늘의 쿠팡 골드박스 특가 보러 가기 <span aria-hidden="true">→</span></a>
     </div>
     <p class="report-foot">입력값 기준 단순 추정이에요 · 실제 급여·보험료·세금은 회사 급여명세서와 공공기관 안내를 확인하세요</p>
   </section>
