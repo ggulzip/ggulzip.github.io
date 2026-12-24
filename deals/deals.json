@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-24",
+   "label": "12월 24일 (목)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "주방",
+     "name": "해피콜 인덕션 넘침방지 3중 IH 스테인레스 곰솥냄비, 24cm, 1개",
+     "shortName": "해피콜 인덕션 3중 IH 곰솥냄비 24cm",
+     "listPrice": 189600,
+     "price": 41470,
+     "regularPrice": 56870,
+     "discount": 78,
+     "point": "24cm · 인덕션 겸용 3중 IH",
+     "note": "리뷰 2,886 · 평점 5.0 · 골드박스 첫 등장",
+     "image": "img/2026-12-24-1.jpg",
+     "url": "https://www.coupang.com/vp/products/1936936?itemId=382936945&vendorItemId=3000146404",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "주방",
+     "name": "락앤락 비스프리 모듈러 직사각 밀폐용기, 2개, 1.5L",
+     "shortName": "락앤락 비스프리 모듈러 밀폐용기 2개",
+     "listPrice": 36900,
+     "price": 9900,
+     "regularPrice": 13200,
+     "discount": 73,
+     "point": "1.5L 2개 · 직사각 모듈러",
+     "note": "리뷰 9,999+ · 평점 5.0 · 골드박스 5회 등장",
+     "image": "img/2026-12-24-2.jpg",
+     "url": "https://www.coupang.com/vp/products/132992369?itemId=390906974&vendorItemId=3951261570",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "가전",
+     "name": "신일 세라믹 히터, SEH-GD200CR, 화이트",
+     "shortName": "신일 세라믹 히터 SEH-GD200CR",
+     "listPrice": 110000,
+     "price": 39890,
+     "regularPrice": 53890,
+     "discount": 64,
+     "point": "세라믹 히터 · 화이트 · SEH-GD200CR",
+     "note": "리뷰 1,035 · 평점 4.5 · 역대 최저가",
+     "image": "img/2026-12-24-3.jpg",
+     "url": "https://www.coupang.com/vp/products/8413258839?itemId=24327521013&vendorItemId=91343180267",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "label": "12월 23일 (수)",
