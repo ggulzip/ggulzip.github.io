@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-26",
+   "label": "12월 26일 (토)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "세탁",
+     "name": "퍼실 엑스퍼트 냄새제거 실내건조 드럼용 액체세제 리필, 1.8L, 1개",
+     "shortName": "퍼실 엑스퍼트 액체세제 리필 1.8L",
+     "listPrice": 22400,
+     "price": 6840,
+     "regularPrice": 10700,
+     "discount": 69,
+     "point": "실내건조 드럼용 · 1.8L",
+     "note": "리뷰 6,248 · 평점 5.0 · 골드박스 역대 최저가",
+     "image": "img/2026-12-26-1.jpg",
+     "url": "https://www.coupang.com/vp/products/9437241269?itemId=27975458329&vendorItemId=94933306899",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "주방",
+     "name": "스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개",
+     "shortName": "스웨이 식기세척기 캡슐 세제 55입",
+     "listPrice": 31400,
+     "price": 9900,
+     "regularPrice": 15000,
+     "discount": 68,
+     "point": "레몬향 · 55입 440g",
+     "note": "리뷰 9,999+ · 평점 5.0 · 골드박스 역대 최저가",
+     "image": "img/2026-12-26-2.jpg",
+     "url": "https://www.coupang.com/vp/products/7727988637?itemId=20758442517&vendorItemId=87828658979",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "욕실",
+     "name": "부케가르니 모이스처 바디워시 화이트머스크향, 1L, 2개",
+     "shortName": "부케가르니 모이스처 바디워시 1L 2개",
+     "listPrice": 32000,
+     "price": 10870,
+     "regularPrice": 14900,
+     "discount": 66,
+     "point": "화이트머스크향 · 1L 2개",
+     "note": "리뷰 9,999+ · 평점 4.5 · 골드박스 13회 등장",
+     "image": "img/2026-12-26-3.jpg",
+     "url": "https://www.coupang.com/vp/products/7632525267?itemId=19593101917&vendorItemId=87028293287",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "label": "12월 25일 (금)",
