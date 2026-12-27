@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-27",
+   "label": "12월 27일 (일)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/j1mVVIDt0Nw",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "구강",
+     "name": "덴티본조르노 딥다이브 듀얼 액션 이중미세모 칫솔, 16개입, 1세트",
+     "shortName": "덴티본조르노 딥다이브 칫솔 16개입",
+     "listPrice": 25000,
+     "price": 7870,
+     "regularPrice": 10500,
+     "discount": 69,
+     "point": "16개입 · 1세트",
+     "note": "리뷰 2,510 · 평점 5.0 · 골드박스 역대 최저가",
+     "image": "img/2026-12-27-1.jpg",
+     "url": "https://www.coupang.com/vp/products/9594052538?itemId=28640257688&vendorItemId=95583003917",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "건강",
+     "name": "세브란스케어 연세대학교 당밸런스 구수한맛 미니, 24개, 150ml",
+     "shortName": "세브란스케어 당밸런스 구수한맛 미니 24개",
+     "listPrice": 59900,
+     "price": 20930,
+     "regularPrice": 29900,
+     "discount": 65,
+     "point": "구수한맛 미니 · 24개",
+     "note": "리뷰 1,305 · 평점 5.0 · 골드박스 2회 등장",
+     "image": "img/2026-12-27-2.jpg",
+     "url": "https://www.coupang.com/vp/products/9716296635?itemId=29074252754&vendorItemId=96000326376",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "위생",
+     "name": "쏘픽 일회용 마스크 대형, 50매입, 3개, 블랙",
+     "shortName": "쏘픽 일회용 마스크 50매입 3개",
+     "listPrice": 19500,
+     "price": 7000,
+     "regularPrice": 14010,
+     "discount": 64,
+     "point": "대형 · 50매입 3개",
+     "note": "리뷰 5,548 · 평점 5.0 · 골드박스 역대 최저가",
+     "image": "img/2026-12-27-3.jpg",
+     "url": "https://www.coupang.com/vp/products/8971750729?itemId=26268075319&vendorItemId=93246276485",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "label": "12월 26일 (토)",
