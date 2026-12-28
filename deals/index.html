@@ -153,6 +153,14 @@
   .day-head[aria-expanded="true"] .day-chevron{transform:rotate(180deg)}
   .day-body{display:grid; gap:10px; padding-bottom:2px}
   .day-body[hidden]{display:none}
+  .day-shorts{
+    display:inline-flex; align-items:center; gap:6px; justify-self:start;
+    min-height:44px; padding:8px 14px; border-radius:999px;
+    background:var(--surface); border:1px solid var(--line-strong);
+    font-size:12.5px; font-weight:800; color:var(--ink-2); letter-spacing:-.01em;
+  }
+  .day-shorts b{color:#ff2d55; font-weight:900}
+  .day-shorts:hover{border-color:#ff2d55; color:var(--ink)}
 
   /* ---------- item card ---------- */
   .item{
@@ -383,6 +391,7 @@
   function dayHTML(day, idx, open) {
     const n = (day.items || []).length;
     const isToday = day.date === todayISO();
+    const shorts = day.shortsUrl ? String(day.shortsUrl).trim() : '';
     return `
       <section class="day" id="d-${esc(day.date)}" data-date="${esc(day.date)}">
         <button class="day-head" type="button" aria-expanded="${open}" aria-controls="body-${esc(day.date)}">
@@ -392,6 +401,7 @@
           <svg class="day-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <div class="day-body" id="body-${esc(day.date)}" ${open ? '' : 'hidden'}>
+          ${shorts ? `<a class="day-shorts" href="${esc(shorts)}" target="_blank" rel="noopener"><b aria-hidden="true">▶</b> 이날 꿀템 3종 쇼츠 영상 보기</a>` : ''}
           ${(day.items || []).map(it => itemHTML(it, day.date)).join('')}
         </div>
       </section>`;
