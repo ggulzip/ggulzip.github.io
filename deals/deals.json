@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-28",
+   "label": "12월 28일 (월)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/IFCZ4CDpDEY",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "뷰티",
+     "name": "메디필 멜라논 엑스 크림, 30ml, 1개",
+     "shortName": "메디필 멜라논 엑스 크림 30ml",
+     "listPrice": 32000,
+     "price": 7120,
+     "regularPrice": 8900,
+     "discount": 78,
+     "point": "30ml · 1개",
+     "note": "리뷰 9,999+ · 평점 4.5 · 골드박스 14회 등장",
+     "image": "img/2026-12-28-1.jpg",
+     "url": "https://www.coupang.com/vp/products/7694655931?itemId=20585501560&vendorItemId=3458241306",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "육아",
+     "name": "리빙메이트 국산 젖병소재 트라이탄 식판세트, 투명, 1세트, 식판 + 볼",
+     "shortName": "리빙메이트 국산 젖병소재 트라이탄 식판세트",
+     "listPrice": 52470,
+     "price": 14540,
+     "regularPrice": 20000,
+     "discount": 72,
+     "point": "식판 + 볼 · 1세트",
+     "note": "리뷰 626 · 평점 5.0 · 골드박스 5회 중 역대 최저가",
+     "image": "img/2026-12-28-2.jpg",
+     "url": "https://www.coupang.com/vp/products/9127118279?itemId=26852433064&vendorItemId=93822173526",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "청소용품",
+     "name": "스카치브라이트 올인원 점착식 청소포 80매, 1개",
+     "shortName": "스카치브라이트 점착식 청소포 80매",
+     "listPrice": 25860,
+     "price": 9460,
+     "regularPrice": 16900,
+     "discount": 63,
+     "point": "80매 · 1개",
+     "note": "리뷰 6,455 · 평점 5.0 · 골드박스 7회 등장",
+     "image": "img/2026-12-28-3.jpg",
+     "url": "https://www.coupang.com/vp/products/168497732?itemId=482393098&vendorItemId=4213233491",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "label": "12월 27일 (일)",
