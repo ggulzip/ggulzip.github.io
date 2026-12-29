@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-29",
+   "label": "12월 29일 (화)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/a0rwI5phs2k",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "전자기기",
+     "name": "브리츠 블루투스 스테레오 헤드폰 BT4000 멀티단자",
+     "shortName": "브리츠 블루투스 헤드폰 BT4000",
+     "listPrice": 335750,
+     "price": 69900,
+     "regularPrice": 84900,
+     "discount": 79,
+     "point": "BT4000 · 멀티단자",
+     "note": "리뷰 5,306 · 평점 5.0 · 골드박스 6회 중 역대 최저가",
+     "image": "img/2026-12-29-1.jpg",
+     "url": "https://www.coupang.com/vp/products/8774143981?itemId=25524323621&vendorItemId=91733357205",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "생활용품",
+     "name": "피죤 드릴펑, 2L, 3개",
+     "shortName": "피죤 드릴펑 배수구 세정제 2L 3개",
+     "listPrice": 44400,
+     "price": 10400,
+     "regularPrice": 13510,
+     "discount": 77,
+     "point": "2L · 3개",
+     "note": "리뷰 9,999+ · 평점 5.0 · 골드박스 9회 등장",
+     "image": "img/2026-12-29-2.jpg",
+     "url": "https://www.coupang.com/vp/products/8560881515?itemId=6714459680&vendorItemId=86150785365",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "헤어케어",
+     "name": "메디슈어 탈모 증상 완화 기능성 샴푸, 1L, 2개",
+     "shortName": "메디슈어 탈모 증상 완화 샴푸 1L 2개",
+     "listPrice": 48000,
+     "price": 13230,
+     "regularPrice": 18900,
+     "discount": 72,
+     "point": "1L · 2개",
+     "note": "리뷰 9,999+ · 평점 5.0 · 골드박스 15회 중 역대 최저가",
+     "image": "img/2026-12-29-3.jpg",
+     "url": "https://www.coupang.com/vp/products/5232246763?itemId=18763842701&vendorItemId=74660242342",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "label": "12월 28일 (월)",
