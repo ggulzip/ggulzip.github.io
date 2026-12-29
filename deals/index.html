@@ -444,21 +444,28 @@
     });
   }
 
+  function openDay(id, smooth) {
+    const sec = document.getElementById('d-' + id);
+    if (!sec) return false;
+    const head = sec.querySelector('.day-head');
+    const body = sec.querySelector('.day-body');
+    if (head && head.getAttribute('aria-expanded') !== 'true') { head.setAttribute('aria-expanded', 'true'); if (body) body.hidden = false; }
+    chipsEl.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-current', String(c.getAttribute('data-jump') === id)));
+    sec.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+    return true;
+  }
+
+  function hashDate() {
+    const m = /^#d-(\d{4}-\d{2}-\d{2})$/.exec(location.hash || '');
+    return m ? m[1] : null;
+  }
+
   function renderChips() {
     chipsEl.innerHTML = DAYS.map((d, i) =>
       `<button class="chip" type="button" data-jump="${esc(d.date)}" aria-current="${i === 0}">${esc(chipLabel(d.date))}</button>`
     ).join('');
     chipsEl.querySelectorAll('.chip').forEach(chip => {
-      chip.addEventListener('click', () => {
-        const id = chip.getAttribute('data-jump');
-        const sec = document.getElementById('d-' + id);
-        if (!sec) return;
-        const head = sec.querySelector('.day-head');
-        const body = sec.querySelector('.day-body');
-        if (head && head.getAttribute('aria-expanded') !== 'true') { head.setAttribute('aria-expanded', 'true'); if (body) body.hidden = false; }
-        chipsEl.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-current', String(c === chip)));
-        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
+      chip.addEventListener('click', () => openDay(chip.getAttribute('data-jump'), true));
     });
   }
 
@@ -490,6 +497,9 @@
       headCopy(data);
       renderChips();
       render('');
+      const hd = hashDate();
+      if (hd) openDay(hd, false);
+      window.addEventListener('hashchange', () => { const d = hashDate(); if (d) openDay(d, true); });
       let t;
       qEl.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => render(qEl.value), 110); });
     } catch (err) {
