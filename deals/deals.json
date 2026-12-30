@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-30",
+   "label": "12월 30일 (수)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/UROuHFq1-Mg",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "주방",
+     "name": "휘슬러 인덕션 카타니아 프라이팬, 24cm, 1개",
+     "shortName": "휘슬러 인덕션 카타니아 프라이팬 24cm",
+     "listPrice": 194000,
+     "price": 49900,
+     "regularPrice": 68470,
+     "discount": 74,
+     "point": "24cm · 1개",
+     "note": "리뷰 1,091 · 평점 4.5 · 골드박스 2회 등장",
+     "image": "img/2026-12-30-1.jpg",
+     "url": "https://www.coupang.com/vp/products/6550033429?itemId=14618818936&vendorItemId=81860496601",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "음료",
+     "name": "어메이징오트 언스위트, 190ml, 24개",
+     "shortName": "어메이징오트 언스위트 190ml 24개",
+     "listPrice": 36000,
+     "price": 10650,
+     "regularPrice": 14200,
+     "discount": 70,
+     "point": "190ml · 24개",
+     "note": "리뷰 9,999+ · 평점 5.0 · 골드박스 13회 등장",
+     "image": "img/2026-12-30-2.jpg",
+     "url": "https://www.coupang.com/vp/products/7234890895?itemId=18631933209&vendorItemId=79330982955",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "휴대폰 액세서리",
+     "name": "하이온 힌지 슬립 맥세이프 하드 후면 휴대폰 케이스",
+     "shortName": "하이온 힌지 슬립 맥세이프 휴대폰 케이스",
+     "listPrice": 35900,
+     "price": 9900,
+     "regularPrice": 14150,
+     "discount": 72,
+     "point": "맥세이프 · 힌지 슬립",
+     "note": "리뷰 1,456 · 평점 4.5 · 골드박스 3회 중 역대 최저가",
+     "image": "img/2026-12-30-3.jpg",
+     "url": "https://www.coupang.com/vp/products/8835262253?itemId=25746376082&vendorItemId=92734719797",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "label": "12월 29일 (화)",
