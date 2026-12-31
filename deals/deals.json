@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2026-12-31",
+   "label": "12월 31일 (목)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/MigjYZT1zx8",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "뷰티",
+     "name": "ELLE PARIS PDRN 콜라겐 녹는실 탄력 앰플, 1개, 100ml",
+     "shortName": "ELLE PARIS PDRN 콜라겐 앰플 100ml",
+     "listPrice": 36000,
+     "price": 9490,
+     "regularPrice": 9990,
+     "discount": 74,
+     "point": "100ml · 1개",
+     "note": "리뷰 9,999+ · 평점 4.5 · 골드박스 18회 중 역대 최저가",
+     "image": "img/2026-12-31-1.jpg",
+     "url": "https://www.coupang.com/vp/products/8391282858?itemId=24256268879&vendorItemId=91273048294",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "전자기기",
+     "name": "홈플래닛 HDMI v2.1 UHD 8K 케이블, 1개, 5m",
+     "shortName": "홈플래닛 HDMI v2.1 UHD 8K 케이블 5m",
+     "listPrice": 34000,
+     "price": 10490,
+     "regularPrice": 11490,
+     "discount": 69,
+     "point": "5m · 1개",
+     "note": "리뷰 8,458 · 평점 5.0 · 골드박스 첫 등장",
+     "image": "img/2026-12-31-2.jpg",
+     "url": "https://www.coupang.com/vp/products/6326733230?itemId=25566661475&vendorItemId=92557853175",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "주방가전",
+     "name": "필립스 3000시리즈 에그 쿠커 계란찜기, HD9137/90",
+     "shortName": "필립스 3000시리즈 에그 쿠커 HD9137/90",
+     "listPrice": 57500,
+     "price": 19920,
+     "regularPrice": 26570,
+     "discount": 65,
+     "point": "HD9137/90 · 1개",
+     "note": "리뷰 7,172 · 평점 4.5 · 골드박스 9회 중 역대 최저가",
+     "image": "img/2026-12-31-3.jpg",
+     "url": "https://www.coupang.com/vp/products/7863259411?itemId=21463163145&vendorItemId=88517593829",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "label": "12월 30일 (수)",
