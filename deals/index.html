@@ -49,6 +49,37 @@
         { "@type": "ListItem", "position": 1, "name": "오늘의 알짜 혜택 모음", "item": "https://ggulzip.kr/" },
         { "@type": "ListItem", "position": 2, "name": "오늘의 꿀템 모음", "item": "https://ggulzip.kr/deals/" }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ggulzip.kr/deals/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "오늘의 꿀템은 어떻게 고르나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "쿠팡 골드박스에 올라온 상품 중 리뷰 수와 평점, 브랜드, 그동안의 골드박스 등장 이력과 최저가 여부를 확인해 하루 3종을 고릅니다. 할인율만 높고 리뷰가 적은 상품은 되도록 넣지 않습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "가격과 할인율은 어떤 기준인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "소개한 날짜의 쿠팡 와우회원가 기준이며, 할인율은 정상가 대비 와우회원가로 계산합니다. 일반 회원가는 더 비쌀 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "링크를 통해 사면 가격이 더 비싸지나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 링크를 통해 구매해도 결제 가격은 같고 꿀.zip이 일정액의 수수료를 제공받습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "얼마나 자주 업데이트되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "하루 3종씩 날짜별로 쌓입니다. 유튜브 @Ggul_zip 쇼츠에서 소개한 상품을 같은 날 순서대로 정리합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "품절되었거나 가격이 바뀌었나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "가격과 재고는 작성 시점 기준이라 수시로 바뀔 수 있습니다. 결제 전에 쿠팡 상품 페이지에서 최종 가격을 확인해 주세요. 지난 날짜의 꿀템은 그날의 기록으로 남아 있습니다." }
+        }
+      ]
     }
   ]
 }
@@ -231,6 +262,21 @@
   .foot-note b{color:var(--ink-2); font-weight:800}
   .foot-note p{margin:0}
   .foot-note p + p{margin-top:8px}
+  .faq{margin:18px 0 0}
+  .faq h2{font-size:15px; font-weight:900; letter-spacing:-.02em; margin:0 0 8px}
+  .faq details{
+    background:var(--surface); border:1px solid var(--line); border-radius:14px;
+    padding:12px 14px; font-size:12.5px; line-height:1.65; color:var(--ink-2); font-weight:600;
+  }
+  .faq details + details{margin-top:8px}
+  .faq summary{
+    cursor:pointer; font-weight:800; color:var(--ink); list-style:none;
+    display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:24px;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:'+'; font-size:16px; font-weight:800; color:var(--mint-dark); flex:none}
+  .faq details[open] summary::after{content:'−'}
+  .faq details p{margin:8px 0 0}
   footer.site-foot{
     margin:20px 0 0; padding:18px 0 34px; border-top:1px solid var(--line);
     font-size:12px; color:var(--muted); font-weight:600;
@@ -301,6 +347,30 @@
   <section class="foot-note" aria-label="안내">
     <p id="bottomDisclosure"><b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b></p>
     <p id="priceNote">가격은 작성 시점 기준 쿠팡 와우회원가이며, 일반 회원가는 조금 더 비쌀 수 있어요. 재고·가격은 수시로 바뀌니 결제 전에 꼭 확인해 주세요.</p>
+  </section>
+
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">자주 묻는 질문</h2>
+    <details>
+      <summary>오늘의 꿀템은 어떻게 고르나요?</summary>
+      <p>쿠팡 골드박스에 올라온 상품 중 리뷰 수와 평점, 브랜드, 그동안의 골드박스 등장 이력과 최저가 여부를 확인해 하루 3종을 고릅니다. 할인율만 높고 리뷰가 적은 상품은 되도록 넣지 않습니다.</p>
+    </details>
+    <details>
+      <summary>가격과 할인율은 어떤 기준인가요?</summary>
+      <p>소개한 날짜의 쿠팡 와우회원가 기준이며, 할인율은 정상가 대비 와우회원가로 계산합니다. 일반 회원가는 더 비쌀 수 있습니다.</p>
+    </details>
+    <details>
+      <summary>링크를 통해 사면 가격이 더 비싸지나요?</summary>
+      <p>아닙니다. 이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 링크를 통해 구매해도 결제 가격은 같고 꿀.zip이 일정액의 수수료를 제공받습니다.</p>
+    </details>
+    <details>
+      <summary>얼마나 자주 업데이트되나요?</summary>
+      <p>하루 3종씩 날짜별로 쌓입니다. 유튜브 @Ggul_zip 쇼츠에서 소개한 상품을 같은 날 순서대로 정리합니다.</p>
+    </details>
+    <details>
+      <summary>품절되었거나 가격이 바뀌었나요?</summary>
+      <p>가격과 재고는 작성 시점 기준이라 수시로 바뀔 수 있습니다. 결제 전에 쿠팡 상품 페이지에서 최종 가격을 확인해 주세요. 지난 날짜의 꿀템은 그날의 기록으로 남아 있습니다.</p>
+    </details>
   </section>
 
   <footer class="site-foot">
