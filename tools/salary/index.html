@@ -304,6 +304,17 @@
     transition:border-color .16s, background .16s;
   }
   .deal-bridge:hover{border-color:rgba(255,194,26,.72); background:rgba(255,194,26,.18)}
+  /* ---------- 오늘의 골드박스 1위 카드 (deals.json fetch) ---------- */
+  .deal-top{display:flex; align-items:center; gap:10px; margin-top:10px; padding:10px 12px; border-radius:14px; border:1px solid rgba(255,194,26,.4); background:rgba(255,194,26,.1); text-decoration:none; color:var(--night-gold-2); transition:border-color .16s, background .16s}
+  .deal-top:hover{border-color:rgba(255,194,26,.72); background:rgba(255,194,26,.18)}
+  .deal-top[hidden]{display:none}
+  .deal-top-img{flex:0 0 auto; width:52px; height:52px; border-radius:10px; object-fit:cover; background:#fff}
+  .deal-top-body{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:1px}
+  .deal-top-kicker{font-size:10px; font-weight:800; letter-spacing:.06em; color:var(--night-muted)}
+  .deal-top-name{font-size:13px; font-weight:900; letter-spacing:-.02em; color:var(--night-gold-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .deal-top-price{font-size:12px; font-weight:800; color:var(--night-cream)}
+  .deal-top-price em{font-style:normal; font-weight:900; color:var(--night-gold); margin-right:4px}
+  .deal-top-go{flex:0 0 auto; width:26px; height:26px; display:grid; place-items:center; border-radius:50%; background:var(--night-gold); color:#1b1508; font-size:14px; font-weight:900}
   .report-foot{margin:9px 0 0; text-align:center; font-size:10.5px; font-weight:600; color:#8d8572; line-height:1.55}
 
   /* ---------- inputs ---------- */
@@ -702,6 +713,16 @@
       </button>
       <a class="deal-bridge" href="https://ggulzip.kr/deals/">오늘의 쿠팡 골드박스 특가 보러 가기 <span aria-hidden="true">→</span></a>
     </div>
+
+    <a class="deal-top" id="dealTop" href="https://ggulzip.kr/deals/" hidden>
+      <img class="deal-top-img" id="dealTopImg" alt="" width="52" height="52" loading="lazy" />
+      <span class="deal-top-body">
+        <span class="deal-top-kicker">오늘의 쿠팡 골드박스 1위</span>
+        <strong class="deal-top-name" id="dealTopName"></strong>
+        <span class="deal-top-price" id="dealTopPrice"></span>
+      </span>
+      <span class="deal-top-go" aria-hidden="true">→</span>
+    </a>
     <p class="report-foot">입력값 기준 단순 추정이에요 · 실제 급여·보험료·세금은 회사 급여명세서와 공공기관 안내를 확인하세요</p>
   </section>
 
@@ -1485,6 +1506,29 @@
 
   /* ---------- init ---------- */
   render();
+})();
+</script>
+
+<script>
+/* 오늘의 골드박스 1위 카드: /deals/deals.json의 최신 날짜 1위 상품을 계산 결과 아래에 표시 (실패 시 숨김 유지) */
+(function(){
+  var box = document.getElementById('dealTop');
+  if (!box || !window.fetch) return;
+  fetch('/deals/deals.json', { cache: 'no-store' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if (!d || !Array.isArray(d.days) || !d.days.length) return;
+    var day = d.days[0], items = day.items || [];
+    var it = items.filter(function(x){ return x.rank === 1; })[0] || items[0];
+    if (!it) return;
+    var img = document.getElementById('dealTopImg');
+    if (it.image) { img.src = '/deals/' + String(it.image).replace(/^\/+/, ''); img.alt = it.shortName || it.name || ''; }
+    document.getElementById('dealTopName').textContent = it.shortName || it.name || '';
+    var price = document.getElementById('dealTopPrice');
+    price.textContent = '';
+    if (it.discount) { var em = document.createElement('em'); em.textContent = it.discount + '%↓'; price.appendChild(em); }
+    price.appendChild(document.createTextNode(Number(it.price || 0).toLocaleString('ko-KR') + '원'));
+    if (day.date) box.href = 'https://ggulzip.kr/deals/#d-' + day.date;
+    box.hidden = false;
+  }).catch(function(){});
 })();
 </script>
 </body>
