@@ -1,10 +1,63 @@
 {
  "channel": "@Ggul_zip",
  "site": "오늘의 꿀템 모음",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
  "days": [
+  {
+   "date": "2027-01-02",
+   "label": "1월 2일 (토)",
+   "title": "오늘의 쿠팡 골드박스",
+   "shortsUrl": "https://youtube.com/shorts/Hy0vzOdjDyQ",
+   "items": [
+    {
+     "rank": 1,
+     "tag": "주방용품",
+     "name": "에델코첸 통3중 이지프리즘 스텐 웍팬 + 뚜껑, 24cm, 1세트",
+     "shortName": "에델코첸 통3중 스텐 웍팬 24cm",
+     "listPrice": 94200,
+     "price": 22900,
+     "regularPrice": 29900,
+     "discount": 76,
+     "point": "24cm · 뚜껑 포함",
+     "note": "리뷰 875 · 평점 4.5 · 49일 만의 재등장",
+     "image": "img/2027-01-02-1.jpg",
+     "url": "https://www.coupang.com/vp/products/4854841262?itemId=6289716481&vendorItemId=4950104944",
+     "shortUrl": ""
+    },
+    {
+     "rank": 2,
+     "tag": "겨울 침구",
+     "name": "한일의료기 전기요 HL-203D(22), 그레이, L (135 x 180 cm)",
+     "shortName": "한일의료기 전기요 HL-203D(22) 그레이 L",
+     "listPrice": 87300,
+     "price": 22860,
+     "regularPrice": 26900,
+     "discount": 74,
+     "point": "그레이 · 135 x 180cm",
+     "note": "리뷰 9,999+ · 평점 4.5 · 일반가 기준 역대 최저가",
+     "image": "img/2027-01-02-2.jpg",
+     "url": "https://www.coupang.com/vp/products/7040731941?itemId=17410976184&vendorItemId=70645461041",
+     "shortUrl": ""
+    },
+    {
+     "rank": 3,
+     "tag": "위생용품",
+     "name": "화이트 제로필 날개형 생리대, 특대형, 15개입, 2개",
+     "shortName": "화이트 제로필 날개형 생리대 특대형 15개입 2개",
+     "listPrice": 19800,
+     "price": 5900,
+     "regularPrice": 9900,
+     "discount": 70,
+     "point": "특대형 · 15개입 2개",
+     "note": "리뷰 9,386 · 평점 5.0 · 골드박스 첫 등장",
+     "image": "img/2027-01-02-3.jpg",
+     "url": "https://www.coupang.com/vp/products/9108708995?itemId=26877045656&vendorItemId=93846601850",
+     "shortUrl": ""
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "label": "1월 1일 (금)",
